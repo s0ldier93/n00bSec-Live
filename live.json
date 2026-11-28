@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T22:29:38Z",
+  "updated": "2026-11-28T22:39:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "coworking focus no talking [sick + lost my voice]",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 334
+      "viewers": 351
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 345,
+  "viewers_total": 362,
   "videos": [
     {
       "video_id": "6Fp-eI13O_Q",
