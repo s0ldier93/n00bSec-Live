@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:09:38Z",
+  "updated": "2026-11-28T21:19:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "panekopanko",
       "title": "cold man dies from cold",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 15
+      "viewers": 14
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "bdxOraU59vA",
