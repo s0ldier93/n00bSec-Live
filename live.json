@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T21:59:38Z",
+  "updated": "2026-11-28T22:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "coworking focus no talking [sick + lost my voice]",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 221
+      "viewers": 288
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -30,8 +30,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 231,
+  "viewers_total": 300,
   "videos": [
+    {
+      "video_id": "6Fp-eI13O_Q",
+      "channel": "pebl3",
+      "title": "A 75 cent error in a computer bill led one astronomer to a spy.",
+      "link": "https://www.youtube.com/watch?v=6Fp-eI13O_Q",
+      "published_at": "2026-11-28T22:01:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6Fp-eI13O_Q/hqdefault.jpg"
+    },
     {
       "video_id": "D5m1h_J6mzk",
       "channel": "ProfitzTV",
@@ -186,14 +194,6 @@
       "published_at": "2026-11-27T20:54:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nrvyZFV9-E4/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "6vUNM7XWy6U",
-      "channel": "CyberWarriorStudios",
-      "title": "Your Kids Won't Remember the Gifts. They'll Remember THIS. \ud83c\udf84 #Shorts",
-      "link": "https://www.youtube.com/watch?v=6vUNM7XWy6U",
-      "published_at": "2026-11-27T18:05:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6vUNM7XWy6U/hqdefault.jpg"
     }
   ]
 }
