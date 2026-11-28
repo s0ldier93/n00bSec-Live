@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-28T21:39:38Z",
+  "updated": "2026-11-28T21:49:38Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "bashbunni",
+      "title": "coworking focus no talking [sick + lost my voice]",
+      "link": "https://twitch.tv/bashbunni",
+      "viewers": 122
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -10,17 +17,10 @@
     },
     {
       "platform": "twitch",
-      "name": "panekopanko",
-      "title": "cold man dies from cold",
-      "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
-    },
-    {
-      "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 132,
   "videos": [
     {
       "video_id": "D5m1h_J6mzk",
