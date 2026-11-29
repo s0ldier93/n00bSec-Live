@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29T02:49:39Z",
+  "updated": "2026-11-29T02:59:39Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 18
+      "viewers": 21
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 256
+      "viewers": 296
     },
     {
       "platform": "twitch",
@@ -48,10 +48,10 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 295,
+  "viewers_total": 338,
   "videos": [
     {
       "video_id": "3pjbAbCcZ4Q",
