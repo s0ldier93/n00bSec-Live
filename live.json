@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29T14:29:37Z",
+  "updated": "2026-11-29T14:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
       "link": "https://twitch.tv/topklean",
-      "viewers": 54
+      "viewers": 56
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 63,
+  "viewers_total": 66,
   "videos": [
     {
       "video_id": "bVRA9QkZJAs",
