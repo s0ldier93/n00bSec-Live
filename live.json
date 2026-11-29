@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:49:37Z",
+  "updated": "2026-11-29T00:59:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,15 @@
   ],
   "viewers_total": 15,
   "videos": [
+    {
+      "video_id": "kpJHAwuGYy4",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
+      "link": "https://www.youtube.com/watch?v=kpJHAwuGYy4",
+      "published_at": "2026-11-29T00:43:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kpJHAwuGYy4/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "6Fp-eI13O_Q",
       "channel": "pebl3",
@@ -177,15 +186,6 @@
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
       "published_at": "2026-11-27T21:27:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/E7MLLviqNlk/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "nrvyZFV9-E4",
-      "channel": "TheShyHat",
-      "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
-      "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "published_at": "2026-11-27T20:54:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nrvyZFV9-E4/hqdefault.jpg",
       "upcoming": true
     }
   ]
