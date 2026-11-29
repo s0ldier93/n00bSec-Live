@@ -1,54 +1,40 @@
 {
-  "updated": "2026-11-29T17:09:18Z",
+  "updated": "2026-11-29T17:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 6
+      "viewers": 56
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
-    },
-    {
-      "platform": "twitch",
-      "name": "Khaos_Farbauti",
-      "title": "Je discute avec ma sauvegarde | State of Mind #5",
-      "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 10
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 10
-    },
-    {
-      "platform": "twitch",
-      "name": "topklean",
-      "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
-      "link": "https://twitch.tv/topklean",
-      "viewers": 69
+      "viewers": 18
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -62,11 +48,19 @@
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
       "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
-      "viewers": 40
+      "viewers": 48
     }
   ],
-  "viewers_total": 167,
+  "viewers_total": 154,
   "videos": [
+    {
+      "video_id": "4ZqYy64QsEs",
+      "channel": "Cyber_Insecurity",
+      "title": "Grok couldn't run my stream",
+      "link": "https://www.youtube.com/watch?v=4ZqYy64QsEs",
+      "published_at": "2026-11-29T16:59:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4ZqYy64QsEs/hqdefault.jpg"
+    },
     {
       "video_id": "2kj7GbrsD9o",
       "channel": "TheLaluka",
@@ -219,14 +213,6 @@
       "link": "https://www.youtube.com/watch?v=vbkwHJX3giw",
       "published_at": "2026-11-27T23:00:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vbkwHJX3giw/hqdefault.jpg"
-    },
-    {
-      "video_id": "-dAFANTQUaE",
-      "channel": "mbcrump",
-      "title": "What's real about the PS5 GTA6 JB Release?",
-      "link": "https://www.youtube.com/watch?v=-dAFANTQUaE",
-      "published_at": "2026-11-27T22:45:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-dAFANTQUaE/hqdefault.jpg"
     }
   ]
 }
