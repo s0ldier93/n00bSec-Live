@@ -1,40 +1,40 @@
 {
-  "updated": "2026-11-29T18:39:38Z",
+  "updated": "2026-11-29T18:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 44
+      "viewers": 48
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 26
+      "viewers": 31
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 36
+      "viewers": 42
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -48,24 +48,24 @@
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 12
+      "viewers": 11
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
       "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
-      "viewers": 62
+      "viewers": 59
     }
   ],
-  "viewers_total": 192,
+  "viewers_total": 202,
   "videos": [
     {
       "video_id": "D1wqvjrSHik",
