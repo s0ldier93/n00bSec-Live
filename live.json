@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29T16:49:39Z",
+  "updated": "2026-11-29T16:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Je discute avec ma sauvegarde | State of Mind #5",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 18
+      "viewers": 23
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 100,
+  "viewers_total": 104,
   "videos": [
     {
       "video_id": "2kj7GbrsD9o",
