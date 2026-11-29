@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-29T16:29:38Z",
+  "updated": "2026-11-29T16:39:39Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Je discute avec ma sauvegarde | State of Mind #5",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 2
+      "viewers": 20
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
       "link": "https://twitch.tv/topklean",
-      "viewers": 64
+      "viewers": 66
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 77,
+  "viewers_total": 97,
   "videos": [
     {
       "video_id": "2kj7GbrsD9o",
