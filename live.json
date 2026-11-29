@@ -1,33 +1,40 @@
 {
-  "updated": "2026-11-29T17:39:38Z",
+  "updated": "2026-11-29T17:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 55
+      "viewers": 51
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 27
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 26
+      "viewers": 28
+    },
+    {
+      "platform": "twitch",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://twitch.tv/ProfitzTV",
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -41,17 +48,17 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
       "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
-      "viewers": 60
+      "viewers": 54
     }
   ],
-  "viewers_total": 179,
+  "viewers_total": 168,
   "videos": [
     {
       "video_id": "4ZqYy64QsEs",
