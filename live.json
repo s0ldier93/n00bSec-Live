@@ -1,65 +1,73 @@
 {
-  "updated": "2026-11-29T19:09:38Z",
+  "updated": "2026-11-29T19:19:40Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 45
+      "viewers": 44
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 42
+      "viewers": 39
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 2
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 10
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
       "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
-      "viewers": 54
+      "viewers": 50
     }
   ],
-  "viewers_total": 187,
+  "viewers_total": 188,
   "videos": [
+    {
+      "video_id": "GaZYaqXq2Jc",
+      "channel": "Whimmery",
+      "title": "VelCel - Ithuriel Cuban Pete",
+      "link": "https://www.youtube.com/watch?v=GaZYaqXq2Jc",
+      "published_at": "2026-11-29T19:10:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GaZYaqXq2Jc/hqdefault.jpg"
+    },
     {
       "video_id": "D1wqvjrSHik",
       "channel": "Hackavis",
@@ -212,14 +220,6 @@
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
       "published_at": "2026-11-28T06:23:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/zzf47p6WI8Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "o-X6tKWBdBU",
-      "channel": "TheShyHat",
-      "title": "CYBERSECURITY GAMING - Antivirus Survivors 2003 Professional Edition",
-      "link": "https://www.youtube.com/watch?v=o-X6tKWBdBU",
-      "published_at": "2026-11-28T03:32:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o-X6tKWBdBU/hqdefault.jpg"
     }
   ]
 }
