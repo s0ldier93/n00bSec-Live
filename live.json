@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T21:29:38Z",
+  "updated": "2026-11-29T21:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 9
+      "viewers": 11
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "YKVXDNuoXzM",
