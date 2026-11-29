@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:19:38Z",
+  "updated": "2026-11-29T18:29:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 27
     },
     {
       "platform": "twitch",
@@ -34,21 +34,21 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "team_whoami",
       "title": "Exploiting Buffer Overflow Lenguaje C",
       "link": "https://twitch.tv/team_whoami",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -65,7 +65,7 @@
       "viewers": 62
     }
   ],
-  "viewers_total": 185,
+  "viewers_total": 189,
   "videos": [
     {
       "video_id": "D1wqvjrSHik",
