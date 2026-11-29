@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T06:09:05Z",
+  "updated": "2026-11-29T06:09:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "freshforensics",
       "title": "\ud83d\udc27The Power of Linux: Analyzing Mobile Apps & Frameworks",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "bVRA9QkZJAs",
