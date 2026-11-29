@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29T20:29:38Z",
+  "updated": "2026-11-29T20:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 9
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 43,
   "videos": [
     {
       "video_id": "YKVXDNuoXzM",
