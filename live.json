@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29T15:59:39Z",
+  "updated": "2026-11-29T16:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Je discute avec ma sauvegarde | State of Mind #5",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 1
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
       "link": "https://twitch.tv/topklean",
-      "viewers": 64
+      "viewers": 57
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 73,
+  "viewers_total": 68,
   "videos": [
     {
       "video_id": "2kj7GbrsD9o",
