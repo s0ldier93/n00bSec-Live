@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:49:38Z",
+  "updated": "2026-11-29T19:59:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,32 +13,40 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 15
+      "viewers": 9
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 5
+      "viewers": 3
     }
   ],
-  "viewers_total": 60,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "lLRWQhordlg",
+      "channel": "mbcrump",
+      "title": "GTA 6 on Jailbroken PS5: Import Saves + VI-Patch v1.7",
+      "link": "https://www.youtube.com/watch?v=lLRWQhordlg",
+      "published_at": "2026-11-29T19:44:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lLRWQhordlg/hqdefault.jpg"
+    },
     {
       "video_id": "GaZYaqXq2Jc",
       "channel": "Whimmery",
@@ -191,14 +199,6 @@
       "link": "https://www.youtube.com/watch?v=72yOO0CwJeA",
       "published_at": "2026-11-28T10:52:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/72yOO0CwJeA/hqdefault.jpg"
-    },
-    {
-      "video_id": "zzf47p6WI8Y",
-      "channel": "censoredHacker",
-      "title": "Study with me - No Talk",
-      "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "published_at": "2026-11-28T06:23:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zzf47p6WI8Y/hqdefault.jpg"
     }
   ]
 }
