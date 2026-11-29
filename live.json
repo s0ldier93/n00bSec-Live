@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:09:38Z",
+  "updated": "2026-11-29T20:19:39Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 34
+      "viewers": 30
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 6
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -34,11 +34,19 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 53,
+  "viewers_total": 50,
   "videos": [
+    {
+      "video_id": "YKVXDNuoXzM",
+      "channel": "Whimmery",
+      "title": "VelCel - Skrunkly Ithuriel meme #animation #velcel",
+      "link": "https://www.youtube.com/watch?v=YKVXDNuoXzM",
+      "published_at": "2026-11-29T20:03:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YKVXDNuoXzM/hqdefault.jpg"
+    },
     {
       "video_id": "lLRWQhordlg",
       "channel": "mbcrump",
@@ -191,14 +199,6 @@
       "link": "https://www.youtube.com/watch?v=VZGbmR3zfvo",
       "published_at": "2026-11-28T13:24:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VZGbmR3zfvo/hqdefault.jpg"
-    },
-    {
-      "video_id": "72yOO0CwJeA",
-      "channel": "HackTricks_LIVE",
-      "title": "Kubernetes Red Team Expert (KRTE) - HackTricks Training Presentation",
-      "link": "https://www.youtube.com/watch?v=72yOO0CwJeA",
-      "published_at": "2026-11-28T10:52:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/72yOO0CwJeA/hqdefault.jpg"
     }
   ]
 }
