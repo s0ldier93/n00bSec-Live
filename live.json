@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:49:39Z",
+  "updated": "2026-11-29T20:59:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 27
+      "viewers": 28
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "youtube",
