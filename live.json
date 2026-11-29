@@ -1,43 +1,43 @@
 {
-  "updated": "2026-11-29T05:49:37Z",
+  "updated": "2026-11-29T05:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 31
+      "viewers": 34
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc27The Power of Linux: Analyzing Mobile Apps & Frameworks",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=3pjbAbCcZ4Q",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 45,
+  "viewers_total": 47,
   "videos": [
     {
       "video_id": "Bj5wvVkNZkE",
