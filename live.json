@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:49:37Z",
+  "updated": "2026-11-29T01:59:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 198
+      "viewers": 220
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 4
     }
   ],
-  "viewers_total": 215,
+  "viewers_total": 238,
   "videos": [
     {
       "video_id": "kpJHAwuGYy4",
