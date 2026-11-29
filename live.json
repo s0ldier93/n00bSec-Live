@@ -1,33 +1,40 @@
 {
-  "updated": "2026-11-29T02:19:03Z",
+  "updated": "2026-11-29T02:19:37Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://twitch.tv/BlaiseBits",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 226
+      "viewers": 225
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc27The Power of Linux: Analyzing Mobile Apps & Frameworks",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -44,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 242,
+  "viewers_total": 243,
   "videos": [
     {
       "video_id": "3pjbAbCcZ4Q",
