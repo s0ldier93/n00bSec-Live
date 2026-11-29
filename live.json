@@ -1,26 +1,40 @@
 {
-  "updated": "2026-11-29T16:59:37Z",
+  "updated": "2026-11-29T17:09:18Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "ahp_nils",
+      "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
+      "link": "https://twitch.tv/ahp_nils",
+      "viewers": 6
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Je discute avec ma sauvegarde | State of Mind #5",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 5
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 23
+      "viewers": 24
+    },
+    {
+      "platform": "twitch",
+      "name": "pebl3",
+      "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
+      "link": "https://twitch.tv/pebl3",
+      "viewers": 10
     },
     {
       "platform": "twitch",
@@ -30,14 +44,28 @@
       "viewers": 69
     },
     {
+      "platform": "twitch",
+      "name": "yourcyberdoctor",
+      "title": "Who hacks a fridge?! What the heck is going on in cyber",
+      "link": "https://twitch.tv/yourcyberdoctor",
+      "viewers": 2
+    },
+    {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "pebl3",
+      "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
+      "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
+      "viewers": 40
     }
   ],
-  "viewers_total": 104,
+  "viewers_total": 167,
   "videos": [
     {
       "video_id": "2kj7GbrsD9o",
