@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T17:59:39Z",
+  "updated": "2026-11-29T18:09:39Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 53
+      "viewers": 50
     },
     {
       "platform": "twitch",
@@ -20,46 +20,54 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 25
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 33
+      "viewers": 42
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Pebble Labs Live Launch | Hacking a Whole Company Network Live",
       "link": "https://www.youtube.com/watch?v=GBWMHj5aWhY",
-      "viewers": 61
+      "viewers": 58
     }
   ],
-  "viewers_total": 186,
+  "viewers_total": 192,
   "videos": [
+    {
+      "video_id": "D1wqvjrSHik",
+      "channel": "Hackavis",
+      "title": "\u00bfQu\u00e9 es m\u00e1s peligroso, un ordenador o un m\u00f3vil?",
+      "link": "https://www.youtube.com/watch?v=D1wqvjrSHik",
+      "published_at": "2026-11-29T18:02:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D1wqvjrSHik/hqdefault.jpg"
+    },
     {
       "video_id": "4ZqYy64QsEs",
       "channel": "Cyber_Insecurity",
@@ -212,14 +220,6 @@
       "link": "https://www.youtube.com/watch?v=o-X6tKWBdBU",
       "published_at": "2026-11-28T03:32:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/o-X6tKWBdBU/hqdefault.jpg"
-    },
-    {
-      "video_id": "vbkwHJX3giw",
-      "channel": "SecurityWeekly",
-      "title": "Rinoa Poison: Hacking Scammers Can Backfire",
-      "link": "https://www.youtube.com/watch?v=vbkwHJX3giw",
-      "published_at": "2026-11-27T23:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vbkwHJX3giw/hqdefault.jpg"
     }
   ]
 }
