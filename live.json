@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:09:03Z",
+  "updated": "2026-11-29T01:09:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,10 +10,17 @@
     },
     {
       "platform": "twitch",
+      "name": "ej_sa",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
+      "link": "https://twitch.tv/ej_sa",
+      "viewers": 104
+    },
+    {
+      "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 9
+      "viewers": 12
     },
     {
       "platform": "youtube",
@@ -21,16 +28,9 @@
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
       "viewers": 3
-    },
-    {
-      "platform": "youtube",
-      "name": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
-      "link": "https://www.youtube.com/watch?v=kpJHAwuGYy4",
-      "viewers": 23
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 122,
   "videos": [
     {
       "video_id": "kpJHAwuGYy4",
