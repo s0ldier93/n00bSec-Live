@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:59:38Z",
+  "updated": "2026-11-29T20:09:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,21 +13,21 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 34
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Who hacks a fridge?! What the heck is going on in cyber",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 9
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 53,
   "videos": [
     {
       "video_id": "lLRWQhordlg",
