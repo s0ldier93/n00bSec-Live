@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T04:39:37Z",
+  "updated": "2026-11-29T04:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 26
+      "viewers": 24
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 43,
   "videos": [
     {
       "video_id": "Bj5wvVkNZkE",
