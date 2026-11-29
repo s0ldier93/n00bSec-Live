@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:09:38Z",
+  "updated": "2026-11-29T16:19:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "Khaos_Farbauti",
       "title": "Je discute avec ma sauvegarde | State of Mind #5",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
       "link": "https://twitch.tv/topklean",
-      "viewers": 57
+      "viewers": 64
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 68,
+  "viewers_total": 76,
   "videos": [
     {
       "video_id": "2kj7GbrsD9o",
