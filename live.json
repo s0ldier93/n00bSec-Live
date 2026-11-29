@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T03:59:37Z",
+  "updated": "2026-11-29T04:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 27
+      "viewers": 25
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 308
+      "viewers": 306
     },
     {
       "platform": "twitch",
@@ -41,7 +41,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=3pjbAbCcZ4Q",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 357,
+  "viewers_total": 354,
   "videos": [
     {
       "video_id": "Bj5wvVkNZkE",
