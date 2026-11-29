@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:59:37Z",
+  "updated": "2026-11-29T02:09:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,21 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 220
+      "viewers": 226
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udc27The Power of Linux: Analyzing Mobile Apps & Frameworks",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 0
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 11
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -30,7 +37,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 238,
+  "viewers_total": 243,
   "videos": [
     {
       "video_id": "kpJHAwuGYy4",
