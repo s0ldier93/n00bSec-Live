@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T03:09:38Z",
+  "updated": "2026-11-29T03:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 20
+      "viewers": 23
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 291
+      "viewers": 289
     },
     {
       "platform": "twitch",
@@ -34,14 +34,14 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 8
+      "viewers": 11
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=3pjbAbCcZ4Q",
-      "viewers": 4
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -51,8 +51,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 330,
+  "viewers_total": 338,
   "videos": [
+    {
+      "video_id": "Bj5wvVkNZkE",
+      "channel": "mbcrump",
+      "title": "GTA 6 for JB Users: DLC Update and How to Install Patches and FPS Counters",
+      "link": "https://www.youtube.com/watch?v=Bj5wvVkNZkE",
+      "published_at": "2026-11-29T03:02:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Bj5wvVkNZkE/hqdefault.jpg"
+    },
     {
       "video_id": "3pjbAbCcZ4Q",
       "channel": "BlaiseBits",
@@ -205,14 +213,6 @@
       "link": "https://www.youtube.com/watch?v=c2w6TbA6sNw",
       "published_at": "2026-11-27T22:01:54+00:00",
       "thumbnail": "https://i.ytimg.com/vi/c2w6TbA6sNw/hqdefault.jpg"
-    },
-    {
-      "video_id": "QyFL1lgHHZ4",
-      "channel": "SecurityWeekly",
-      "title": "Rinoa Poison: The Repoisoning Part 2 - SWN #637",
-      "link": "https://www.youtube.com/watch?v=QyFL1lgHHZ4",
-      "published_at": "2026-11-27T22:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QyFL1lgHHZ4/hqdefault.jpg"
     }
   ]
 }
