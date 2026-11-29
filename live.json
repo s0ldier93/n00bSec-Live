@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:19:37Z",
+  "updated": "2026-11-29T13:29:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "topklean",
       "title": "live du dimanche, papotage tech et l\u00e8che vitrine",
       "link": "https://twitch.tv/topklean",
-      "viewers": 21
+      "viewers": 28
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 30,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "bVRA9QkZJAs",
