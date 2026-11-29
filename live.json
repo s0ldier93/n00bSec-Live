@@ -1,26 +1,19 @@
 {
-  "updated": "2026-11-29T00:19:37Z",
+  "updated": "2026-11-29T00:29:38Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "bashbunni",
-      "title": "coworking focus no talking [sick + lost my voice]",
-      "link": "https://twitch.tv/bashbunni",
-      "viewers": 307
-    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -30,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 322,
+  "viewers_total": 17,
   "videos": [
     {
       "video_id": "6Fp-eI13O_Q",
