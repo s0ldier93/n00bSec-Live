@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:39:37Z",
+  "updated": "2026-11-30T07:49:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproflowyo",
       "title": "short strim | ty: @daegonmist",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 10
+      "viewers": 14
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "UF-V2b5gJ1I",
