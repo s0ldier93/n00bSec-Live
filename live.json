@@ -1,33 +1,33 @@
 {
-  "updated": "2026-11-30T02:29:37Z",
+  "updated": "2026-11-30T02:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 13
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "I have been security testing AI | TES3 Morrowind Cybersecurity,Rants,Gaming on Linux &Chill|11-29-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 17
+      "viewers": 16
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=eeRdxmE8UbU",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 45,
+  "viewers_total": 47,
   "videos": [
     {
       "video_id": "eeRdxmE8UbU",
