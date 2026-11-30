@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:09:41Z",
+  "updated": "2026-11-30T17:19:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 23
+      "viewers": 20
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 30,
   "videos": [
+    {
+      "video_id": "oJDMo8SdW_Q",
+      "channel": "gerald_auger_simplycyber",
+      "title": "AI Agents Need Zero Trust - Here\u2019s the Control That Works",
+      "link": "https://www.youtube.com/watch?v=oJDMo8SdW_Q",
+      "published_at": "2026-11-30T17:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oJDMo8SdW_Q/hqdefault.jpg"
+    },
     {
       "video_id": "dfeX7S4_Zpg",
       "channel": "Cyber_Insecurity",
@@ -177,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=4ZqYy64QsEs",
       "published_at": "2026-11-29T16:59:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4ZqYy64QsEs/hqdefault.jpg"
-    },
-    {
-      "video_id": "2kj7GbrsD9o",
-      "channel": "TheLaluka",
-      "title": "When Does Another Prompt Make It Worse? #shorts",
-      "link": "https://www.youtube.com/watch?v=2kj7GbrsD9o",
-      "published_at": "2026-11-29T15:21:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2kj7GbrsD9o/hqdefault.jpg"
     }
   ]
 }
