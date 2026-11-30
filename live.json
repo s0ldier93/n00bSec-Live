@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:09:38Z",
+  "updated": "2026-11-30T09:29:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproflowyo",
       "title": "short strim | ty: @djhallowed @daegonmist",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 86
+      "viewers": 81
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 96,
+  "viewers_total": 91,
   "videos": [
     {
       "video_id": "UF-V2b5gJ1I",
