@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:59:38Z",
+  "updated": "2026-11-30T17:09:41Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,26 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 22
+      "viewers": 23
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 4
+      "viewers": 5
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 33,
   "videos": [
+    {
+      "video_id": "dfeX7S4_Zpg",
+      "channel": "Cyber_Insecurity",
+      "title": "There's no course. You just start.",
+      "link": "https://www.youtube.com/watch?v=dfeX7S4_Zpg",
+      "published_at": "2026-11-30T16:59:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dfeX7S4_Zpg/hqdefault.jpg"
+    },
     {
       "video_id": "YC8Bd7adoeY",
       "channel": "Critical_Thinking",
@@ -177,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=2kj7GbrsD9o",
       "published_at": "2026-11-29T15:21:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2kj7GbrsD9o/hqdefault.jpg"
-    },
-    {
-      "video_id": "bVRA9QkZJAs",
-      "channel": "hack_smarter",
-      "title": "Hacking Linux (GitOops - Part 3)",
-      "link": "https://www.youtube.com/watch?v=bVRA9QkZJAs",
-      "published_at": "2026-11-29T06:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bVRA9QkZJAs/hqdefault.jpg"
     }
   ]
 }
