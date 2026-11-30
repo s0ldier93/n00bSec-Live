@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:09:39Z",
+  "updated": "2026-11-30T22:19:07Z",
   "streams": [
     {
       "platform": "twitch",
@@ -166,8 +166,7 @@
       "title": "SPACE NERD PLAYS GTA VI! (PART 11) 11/28/26",
       "link": "https://www.youtube.com/watch?v=UF-V2b5gJ1I",
       "published_at": "2026-11-30T03:47:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UF-V2b5gJ1I/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/UF-V2b5gJ1I/hqdefault.jpg"
     },
     {
       "video_id": "eeRdxmE8UbU",
