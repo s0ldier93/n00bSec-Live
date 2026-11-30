@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T18:59:38Z",
+  "updated": "2026-11-30T19:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "acloudsecninja",
-      "title": "Signing up for jobs! Lets gooo! Come Join me! #cybersecurity #aisecurity #cloud #security #engineering",
+      "title": "Left my jobs and now Signing up for jobs and grading! Lets gooo! Come Join me! #cybersecurity #aisecurity #cloud #security #engineering",
       "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -14,6 +14,13 @@
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
       "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "nthsec",
+      "title": "I'M BACK! -- LIVE Ethical Hacking & CTFs !lab",
+      "link": "https://twitch.tv/nthsec",
+      "viewers": 2
     },
     {
       "platform": "youtube",
