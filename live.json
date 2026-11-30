@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30T20:09:38Z",
+  "updated": "2026-11-30T20:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "I'M BACK! -- LIVE Ethical Hacking & CTFs !lab",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 17
+      "viewers": 14
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "zG7mDCbMf5o",
