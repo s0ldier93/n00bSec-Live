@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T19:39:38Z",
+  "updated": "2026-11-30T19:49:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "nthsec",
       "title": "I'M BACK! -- LIVE Ethical Hacking & CTFs !lab",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 12
+      "viewers": 11
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "krgdjSqt7Ww",
