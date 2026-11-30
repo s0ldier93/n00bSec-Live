@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T10:59:38Z",
+  "updated": "2026-11-30T11:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "sFU_kKGaGt0",
+      "channel": "DCCyberSec",
+      "title": "AI's Biggest Threat Is Not What You Think",
+      "link": "https://www.youtube.com/watch?v=sFU_kKGaGt0",
+      "published_at": "2026-11-30T11:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sFU_kKGaGt0/hqdefault.jpg"
+    },
     {
       "video_id": "jE8lmGeV3kk",
       "channel": "SecurityWeekly",
@@ -171,14 +179,6 @@
       "link": "https://www.youtube.com/watch?v=n8V1TlUGGc4",
       "published_at": "2026-11-28T17:46:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/n8V1TlUGGc4/hqdefault.jpg"
-    },
-    {
-      "video_id": "CXuXCJYVh0Y",
-      "channel": "Cyber_Insecurity",
-      "title": "Mythos found tens of thousands of vulns. Almost none of them matter.",
-      "link": "https://www.youtube.com/watch?v=CXuXCJYVh0Y",
-      "published_at": "2026-11-28T17:06:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CXuXCJYVh0Y/hqdefault.jpg"
     }
   ]
 }
