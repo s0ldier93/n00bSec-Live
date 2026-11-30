@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T19:29:38Z",
+  "updated": "2026-11-30T19:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "krgdjSqt7Ww",
