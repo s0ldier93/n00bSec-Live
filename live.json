@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30T17:29:38Z",
+  "updated": "2026-11-30T17:39:39Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 30
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "oJDMo8SdW_Q",
