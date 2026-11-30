@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30T17:39:39Z",
+  "updated": "2026-11-30T17:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 21
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 31,
   "videos": [
+    {
+      "video_id": "wuyLulJvIRE",
+      "channel": "CyberWarriorStudios",
+      "title": "Stop Waiting for New Year's. Start NOW. \ud83d\udd25 #Shorts",
+      "link": "https://www.youtube.com/watch?v=wuyLulJvIRE",
+      "published_at": "2026-11-30T17:41:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wuyLulJvIRE/hqdefault.jpg"
+    },
     {
       "video_id": "oJDMo8SdW_Q",
       "channel": "gerald_auger_simplycyber",
@@ -177,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=D1wqvjrSHik",
       "published_at": "2026-11-29T18:02:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/D1wqvjrSHik/hqdefault.jpg"
-    },
-    {
-      "video_id": "4ZqYy64QsEs",
-      "channel": "Cyber_Insecurity",
-      "title": "Grok couldn't run my stream",
-      "link": "https://www.youtube.com/watch?v=4ZqYy64QsEs",
-      "published_at": "2026-11-29T16:59:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4ZqYy64QsEs/hqdefault.jpg"
     }
   ]
 }
