@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:09:37Z",
+  "updated": "2026-11-30T08:19:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "goproflowyo",
       "title": "short strim | ty: @daegonmist",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 11
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 1
+      "viewers": 4
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "UF-V2b5gJ1I",
