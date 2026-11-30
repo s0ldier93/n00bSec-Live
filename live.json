@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30T16:19:38Z",
+  "updated": "2026-11-30T16:29:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 0
+      "viewers": 16
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 22,
   "videos": [
+    {
+      "video_id": "YC8Bd7adoeY",
+      "channel": "Critical_Thinking",
+      "title": "Never assume you're secure if your system has neighbours",
+      "link": "https://www.youtube.com/watch?v=YC8Bd7adoeY",
+      "published_at": "2026-11-30T16:15:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YC8Bd7adoeY/hqdefault.jpg"
+    },
     {
       "video_id": "abDF1dmWFdE",
       "channel": "JohnHammond010",
@@ -177,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=bVRA9QkZJAs",
       "published_at": "2026-11-29T06:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bVRA9QkZJAs/hqdefault.jpg"
-    },
-    {
-      "video_id": "Bj5wvVkNZkE",
-      "channel": "mbcrump",
-      "title": "GTA 6 for JB Users: DLC Update and How to Install Patches and FPS Counters",
-      "link": "https://www.youtube.com/watch?v=Bj5wvVkNZkE",
-      "published_at": "2026-11-29T03:02:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Bj5wvVkNZkE/hqdefault.jpg"
     }
   ]
 }
