@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30T00:39:37Z",
+  "updated": "2026-11-30T00:49:37Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "c04tl",
+      "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
+      "link": "https://twitch.tv/c04tl",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -13,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "I have been security testing AI | TES3 Morrowind Cybersecurity,Rants,Gaming on Linux &Chill|11-29-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 22
+      "viewers": 27
     },
     {
       "platform": "youtube",
@@ -23,7 +30,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "dT5gwuP2Yj0",
