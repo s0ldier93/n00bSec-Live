@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:09:38Z",
+  "updated": "2026-11-30T15:19:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "jeF-0da8CAY",
+      "channel": "SecurityWeekly",
+      "title": "Stop Chasing Zero-Days. Shrink Your Attack Surface.",
+      "link": "https://www.youtube.com/watch?v=jeF-0da8CAY",
+      "published_at": "2026-11-30T15:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jeF-0da8CAY/hqdefault.jpg"
+    },
     {
       "video_id": "nDebHiktgjU",
       "channel": "or0to",
@@ -170,14 +178,6 @@
       "link": "https://www.youtube.com/watch?v=kpJHAwuGYy4",
       "published_at": "2026-11-29T00:43:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kpJHAwuGYy4/hqdefault.jpg"
-    },
-    {
-      "video_id": "6Fp-eI13O_Q",
-      "channel": "pebl3",
-      "title": "A 75 cent error in a computer bill led one astronomer to a spy.",
-      "link": "https://www.youtube.com/watch?v=6Fp-eI13O_Q",
-      "published_at": "2026-11-28T22:01:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6Fp-eI13O_Q/hqdefault.jpg"
     }
   ]
 }
