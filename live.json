@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-30T18:39:38Z",
+  "updated": "2026-11-30T18:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "acloudsecninja",
       "title": "Signing up for jobs! Lets gooo! Come Join me! #cybersecurity #aisecurity #cloud #security #engineering",
       "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "panekopanko",
       "title": "panko",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 25
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 32,
   "videos": [
     {
       "video_id": "DegBfYNC440",
