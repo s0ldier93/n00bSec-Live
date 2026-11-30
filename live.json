@@ -1,26 +1,19 @@
 {
-  "updated": "2026-11-30T18:49:38Z",
+  "updated": "2026-11-30T18:59:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "acloudsecninja",
       "title": "Signing up for jobs! Lets gooo! Come Join me! #cybersecurity #aisecurity #cloud #security #engineering",
       "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 1
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
-      "name": "panekopanko",
-      "title": "panko",
-      "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -30,8 +23,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 13,
   "videos": [
+    {
+      "video_id": "krgdjSqt7Ww",
+      "channel": "ElPinguinoDeMario",
+      "title": "C\u00f3mo CIFRAR un USB para PROTEGER su INFORMACI\u00d3N",
+      "link": "https://www.youtube.com/watch?v=krgdjSqt7Ww",
+      "published_at": "2026-11-30T18:54:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/krgdjSqt7Ww/hqdefault.jpg"
+    },
     {
       "video_id": "DegBfYNC440",
       "channel": "Hackavis",
@@ -184,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=lLRWQhordlg",
       "published_at": "2026-11-29T19:44:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lLRWQhordlg/hqdefault.jpg"
-    },
-    {
-      "video_id": "GaZYaqXq2Jc",
-      "channel": "Whimmery",
-      "title": "VelCel - Ithuriel Cuban Pete",
-      "link": "https://www.youtube.com/watch?v=GaZYaqXq2Jc",
-      "published_at": "2026-11-29T19:10:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GaZYaqXq2Jc/hqdefault.jpg"
     }
   ]
 }
