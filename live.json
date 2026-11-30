@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:59:38Z",
+  "updated": "2026-11-30T12:09:39Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 5
+      "viewers": 4
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "sFU_kKGaGt0",
