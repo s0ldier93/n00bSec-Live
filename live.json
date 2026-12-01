@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:19:37Z",
+  "updated": "2026-12-01T01:29:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "chiefgyk3d",
       "title": "I've been pentesting AI and rebuilding the lab| Cybersecurity,Rants, &Chill|11-30-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 31
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "EJ's Space and Rocket Revue! 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 472
+      "viewers": 458
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 513,
+  "viewers_total": 497,
   "videos": [
     {
       "video_id": "zG7mDCbMf5o",
