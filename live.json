@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:29:38Z",
+  "updated": "2026-12-01T22:39:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 5
+      "viewers": 9
     }
   ],
-  "viewers_total": 358,
+  "viewers_total": 362,
   "videos": [
     {
       "video_id": "QQ-xhdnpBaE",
