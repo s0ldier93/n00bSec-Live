@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-01T23:29:38Z",
+  "updated": "2026-12-01T23:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 366
+      "viewers": 361
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 7
+      "viewers": 8
     }
   ],
-  "viewers_total": 377,
+  "viewers_total": 376,
   "videos": [
+    {
+      "video_id": "xtrd9-1Vyio",
+      "channel": "CyberWarriorStudios",
+      "title": "Be a Fire That Creates, Not One That Destroys \ud83d\udd25 #Shorts",
+      "link": "https://www.youtube.com/watch?v=xtrd9-1Vyio",
+      "published_at": "2026-12-01T23:33:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xtrd9-1Vyio/hqdefault.jpg"
+    },
     {
       "video_id": "XB_MlrSEdls",
       "channel": "SecurityWeekly",
@@ -181,14 +189,6 @@
       "link": "https://www.youtube.com/watch?v=HjpOjMdxCyU",
       "published_at": "2026-12-01T16:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HjpOjMdxCyU/hqdefault.jpg"
-    },
-    {
-      "video_id": "Gg7OITSl6eg",
-      "channel": "TheLaluka",
-      "title": "The Half Hour You Never Get Back #shorts",
-      "link": "https://www.youtube.com/watch?v=Gg7OITSl6eg",
-      "published_at": "2026-12-01T15:21:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Gg7OITSl6eg/hqdefault.jpg"
     }
   ]
 }
