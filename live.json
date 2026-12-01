@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:59:04Z",
+  "updated": "2026-12-01T01:59:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,9 +18,9 @@
     {
       "platform": "twitch",
       "name": "ej_sa",
-      "title": "EJ's Space and Rocket Revue! 11/30/26",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 457
+      "viewers": 372
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 494,
+  "viewers_total": 409,
   "videos": [
     {
       "video_id": "SMPRvQqggCg",
