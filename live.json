@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-01T22:39:38Z",
+  "updated": "2026-12-01T22:49:40Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 353
+      "viewers": 360
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 9
+      "viewers": 11
     }
   ],
-  "viewers_total": 362,
+  "viewers_total": 371,
   "videos": [
     {
       "video_id": "QQ-xhdnpBaE",
