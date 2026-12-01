@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-01T15:09:39Z",
+  "updated": "2026-12-01T15:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 13
+      "viewers": 16
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
-      "viewers": 53
+      "viewers": 66
     }
   ],
-  "viewers_total": 66,
+  "viewers_total": 82,
   "videos": [
+    {
+      "video_id": "B-xLp1pA_Bg",
+      "channel": "SecurityWeekly",
+      "title": "10 Years of Acceptable Failures",
+      "link": "https://www.youtube.com/watch?v=B-xLp1pA_Bg",
+      "published_at": "2026-12-01T15:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/B-xLp1pA_Bg/hqdefault.jpg"
+    },
     {
       "video_id": "aPWePVX5toM",
       "channel": "hack_smarter",
@@ -170,14 +178,6 @@
       "link": "https://www.youtube.com/watch?v=jeF-0da8CAY",
       "published_at": "2026-11-30T15:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jeF-0da8CAY/hqdefault.jpg"
-    },
-    {
-      "video_id": "nDebHiktgjU",
-      "channel": "or0to",
-      "title": "Meet Alphacode \u2014 The FREE Open-Source AI Coding Agent for Your Terminal",
-      "link": "https://www.youtube.com/watch?v=nDebHiktgjU",
-      "published_at": "2026-11-30T14:36:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nDebHiktgjU/hqdefault.jpg"
     }
   ]
 }
