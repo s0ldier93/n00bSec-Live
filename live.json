@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:39:37Z",
+  "updated": "2026-12-01T00:49:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "chiefgyk3d",
       "title": "I've been pentesting AI and rebuilding the lab| Cybersecurity,Rants, &Chill|11-30-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 4
+      "viewers": 20
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "EJ's Space and Rocket Revue! 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 502
+      "viewers": 488
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 515,
+  "viewers_total": 516,
   "videos": [
     {
       "video_id": "zG7mDCbMf5o",
