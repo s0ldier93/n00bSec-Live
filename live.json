@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-01T17:49:37Z",
+  "updated": "2026-12-01T17:59:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 130
+      "viewers": 165
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #16",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 15
+      "viewers": 20
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> absolute, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 151,
+  "viewers_total": 192,
   "videos": [
     {
       "video_id": "sCsC0Yu0rNo",
@@ -32,6 +32,15 @@
       "link": "https://www.youtube.com/watch?v=sCsC0Yu0rNo",
       "published_at": "2026-12-01T17:36:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sCsC0Yu0rNo/hqdefault.jpg"
+    },
+    {
+      "video_id": "costr8WewGw",
+      "channel": "CyberWarriorStudios",
+      "title": "Hacking for Everyone: Internal Pentesting Explained with Mark Wharton | Security Happy Hour",
+      "link": "https://www.youtube.com/watch?v=costr8WewGw",
+      "published_at": "2026-12-01T17:32:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/costr8WewGw/hqdefault.jpg",
+      "upcoming": true
     },
     {
       "video_id": "e_SNIPbae1M",
@@ -178,14 +187,6 @@
       "link": "https://www.youtube.com/watch?v=krgdjSqt7Ww",
       "published_at": "2026-11-30T18:54:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/krgdjSqt7Ww/hqdefault.jpg"
-    },
-    {
-      "video_id": "DegBfYNC440",
-      "channel": "Hackavis",
-      "title": "Tier list de plataformas para aprender ciberseguridad",
-      "link": "https://www.youtube.com/watch?v=DegBfYNC440",
-      "published_at": "2026-11-30T18:05:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DegBfYNC440/hqdefault.jpg"
     }
   ]
 }
