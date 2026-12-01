@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T00:19:37Z",
+  "updated": "2026-12-01T00:29:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "ej_sa",
       "title": "EJ's Space and Rocket Revue! 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 507
+      "viewers": 516
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 516,
+  "viewers_total": 524,
   "videos": [
     {
       "video_id": "zG7mDCbMf5o",
