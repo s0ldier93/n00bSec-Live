@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:49:37Z",
+  "updated": "2026-12-01T01:59:04Z",
   "streams": [
     {
       "platform": "twitch",
@@ -32,6 +32,15 @@
   ],
   "viewers_total": 494,
   "videos": [
+    {
+      "video_id": "SMPRvQqggCg",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
+      "link": "https://www.youtube.com/watch?v=SMPRvQqggCg",
+      "published_at": "2026-12-01T01:49:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SMPRvQqggCg/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "zG7mDCbMf5o",
       "channel": "SecurityWeekly",
@@ -183,14 +192,6 @@
       "link": "https://www.youtube.com/watch?v=dT5gwuP2Yj0",
       "published_at": "2026-11-29T22:02:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dT5gwuP2Yj0/hqdefault.jpg"
-    },
-    {
-      "video_id": "YKVXDNuoXzM",
-      "channel": "Whimmery",
-      "title": "VelCel - Skrunkly Ithuriel meme #animation #velcel",
-      "link": "https://www.youtube.com/watch?v=YKVXDNuoXzM",
-      "published_at": "2026-11-29T20:03:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YKVXDNuoXzM/hqdefault.jpg"
     }
   ]
 }
