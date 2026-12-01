@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-01T13:59:37Z",
+  "updated": "2026-12-01T14:09:39Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 1's Top Cyber News NOW! - Ep 1298",
       "link": "https://www.youtube.com/watch?v=CIgKN8Nw5MM",
-      "viewers": 433
+      "viewers": 343
     }
   ],
-  "viewers_total": 433,
+  "viewers_total": 343,
   "videos": [
+    {
+      "video_id": "EfLZD-YZ9ro",
+      "channel": "CyberWarriorStudios",
+      "title": "Contract Work Pays More, But What's the Catch? #shorts",
+      "link": "https://www.youtube.com/watch?v=EfLZD-YZ9ro",
+      "published_at": "2026-12-01T14:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EfLZD-YZ9ro/hqdefault.jpg"
+    },
     {
       "video_id": "VCXpAdBt4hA",
       "channel": "TheShyHat",
@@ -163,14 +171,6 @@
       "link": "https://www.youtube.com/watch?v=5gnEF8Qx2qU",
       "published_at": "2026-11-30T14:33:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5gnEF8Qx2qU/hqdefault.jpg"
-    },
-    {
-      "video_id": "q47f-_81dM0",
-      "channel": "Khaos_Farbauti",
-      "title": "FAUX DEPART | State of Mind #5",
-      "link": "https://www.youtube.com/watch?v=q47f-_81dM0",
-      "published_at": "2026-11-30T12:39:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/q47f-_81dM0/hqdefault.jpg"
     }
   ]
 }
