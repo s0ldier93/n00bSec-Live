@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T02:49:37Z",
+  "updated": "2026-12-01T02:59:04Z",
   "streams": [
     {
       "platform": "twitch",
@@ -42,9 +42,16 @@
       "title": "Alpha Cybersecurity: Intro to Linux Workshop",
       "link": "https://www.youtube.com/watch?v=MmIPc4M6ZSw",
       "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
+      "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
+      "viewers": 7
     }
   ],
-  "viewers_total": 399,
+  "viewers_total": 406,
   "videos": [
     {
       "video_id": "MmIPc4M6ZSw",
