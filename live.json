@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:49:36Z",
+  "updated": "2026-12-01T03:59:36Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,28 +13,28 @@
       "name": "djax_1",
       "title": "Alpha Cybersecurity: Intro to Linux Workshop",
       "link": "https://twitch.tv/djax_1",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 350
+      "viewers": 343
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "Android HACKING Frameworks: What Actually Works? | Live Testing",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 20
+      "viewers": 21
     },
     {
       "platform": "youtube",
@@ -48,17 +48,17 @@
       "name": "djax_1",
       "title": "Alpha Cybersecurity: Intro to Linux Workshop",
       "link": "https://www.youtube.com/watch?v=MmIPc4M6ZSw",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "viewers": 11
+      "viewers": 8
     }
   ],
-  "viewers_total": 394,
+  "viewers_total": 389,
   "videos": [
     {
       "video_id": "MmIPc4M6ZSw",
