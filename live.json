@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-01T22:09:38Z",
+  "updated": "2026-12-01T22:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 360
+      "viewers": 365
+    },
+    {
+      "platform": "twitch",
+      "name": "nthsec",
+      "title": "Sick Stream | ethical hacking to study & chill to",
+      "link": "https://twitch.tv/nthsec",
+      "viewers": 1
     }
   ],
-  "viewers_total": 360,
+  "viewers_total": 366,
   "videos": [
+    {
+      "video_id": "QQ-xhdnpBaE",
+      "channel": "mbcrump",
+      "title": "Making sense out of the PS5 14.23 Jailbreak and Kstuff-NG Released!",
+      "link": "https://www.youtube.com/watch?v=QQ-xhdnpBaE",
+      "published_at": "2026-12-01T22:16:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QQ-xhdnpBaE/hqdefault.jpg"
+    },
     {
       "video_id": "T5pQ510QUOk",
       "channel": "pebl3",
@@ -167,14 +182,6 @@
       "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
       "published_at": "2026-12-01T14:47:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/aPWePVX5toM/hqdefault.jpg"
-    },
-    {
-      "video_id": "EfLZD-YZ9ro",
-      "channel": "CyberWarriorStudios",
-      "title": "Contract Work Pays More, But What's the Catch? #shorts",
-      "link": "https://www.youtube.com/watch?v=EfLZD-YZ9ro",
-      "published_at": "2026-12-01T14:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EfLZD-YZ9ro/hqdefault.jpg"
     }
   ]
 }
