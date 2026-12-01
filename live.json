@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-01T21:19:37Z",
+  "updated": "2026-12-01T21:29:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 351
+      "viewers": 338
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #16 | ty: @icedestus @djhallowed @daegonmist",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 54
+      "viewers": 56
     }
   ],
-  "viewers_total": 405,
+  "viewers_total": 394,
   "videos": [
     {
       "video_id": "Hwkx0G76aU8",
