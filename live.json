@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-01T22:19:38Z",
+  "updated": "2026-12-01T22:29:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 365
+      "viewers": 353
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 1
+      "viewers": 5
     }
   ],
-  "viewers_total": 366,
+  "viewers_total": 358,
   "videos": [
     {
       "video_id": "QQ-xhdnpBaE",
@@ -33,6 +33,14 @@
       "link": "https://www.youtube.com/watch?v=T5pQ510QUOk",
       "published_at": "2026-12-01T22:02:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/T5pQ510QUOk/hqdefault.jpg"
+    },
+    {
+      "video_id": "DCPUlSCJafM",
+      "channel": "SecurityWeekly",
+      "title": "Robo Sex Bots, Rejetto, College Board, Godfather, Baldr, H\u00f6\u00f0r, Cheats Codes and More - SWN #638",
+      "link": "https://www.youtube.com/watch?v=DCPUlSCJafM",
+      "published_at": "2026-12-01T22:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DCPUlSCJafM/hqdefault.jpg"
     },
     {
       "video_id": "E4I57ZkvLAE",
@@ -174,14 +182,6 @@
       "link": "https://www.youtube.com/watch?v=B-xLp1pA_Bg",
       "published_at": "2026-12-01T15:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/B-xLp1pA_Bg/hqdefault.jpg"
-    },
-    {
-      "video_id": "aPWePVX5toM",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
-      "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
-      "published_at": "2026-12-01T14:47:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aPWePVX5toM/hqdefault.jpg"
     }
   ]
 }
