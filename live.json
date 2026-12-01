@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-01T07:19:36Z",
+  "updated": "2026-12-01T07:29:36Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX (Intro Compute, Storage & Networking)",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 254
+      "viewers": 245
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 266,
+  "viewers_total": 256,
   "videos": [
     {
       "video_id": "1X2Tzbzj7_g",
