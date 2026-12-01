@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:39:38Z",
+  "updated": "2026-12-01T23:49:04Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,14 @@
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 7
+      "viewers": 9
+    },
+    {
+      "platform": "twitch",
+      "name": "msec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
+      "link": "https://twitch.tv/msec",
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -21,10 +28,25 @@
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
       "viewers": 8
+    },
+    {
+      "platform": "youtube",
+      "name": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
+      "viewers": 1
     }
   ],
-  "viewers_total": 376,
+  "viewers_total": 380,
   "videos": [
+    {
+      "video_id": "xm7L6xgoxaA",
+      "channel": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
+      "published_at": "2026-12-01T23:43:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xm7L6xgoxaA/hqdefault.jpg"
+    },
     {
       "video_id": "xtrd9-1Vyio",
       "channel": "CyberWarriorStudios",
@@ -181,14 +203,6 @@
       "published_at": "2026-12-01T16:27:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/c9PXZNY2zQ8/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "HjpOjMdxCyU",
-      "channel": "LuNiZz",
-      "title": "\u201cAbi AI Kontrol Etti, G\u00fcvenli\u201d Diyorsan Bu Video Sana!",
-      "link": "https://www.youtube.com/watch?v=HjpOjMdxCyU",
-      "published_at": "2026-12-01T16:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HjpOjMdxCyU/hqdefault.jpg"
     }
   ]
 }
