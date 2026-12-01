@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-01T06:19:06Z",
+  "updated": "2026-12-01T06:19:35Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "censoredHacker",
+      "title": "Defending AWS path on TryHackMe MAX (Intro Compute, Storage & Networking)",
+      "link": "https://twitch.tv/censoredHacker",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 266
-    },
-    {
-      "platform": "twitch",
-      "name": "freshforensics",
-      "title": "Android HACKING Frameworks: What Actually Works? | Live Testing",
-      "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 252
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 22
+      "viewers": 23
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 11
     }
   ],
-  "viewers_total": 301,
+  "viewers_total": 289,
   "videos": [
     {
       "video_id": "1X2Tzbzj7_g",
