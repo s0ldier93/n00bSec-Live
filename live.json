@@ -1,23 +1,40 @@
 {
-  "updated": "2026-12-01T16:29:38Z",
+  "updated": "2026-12-01T16:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 24
+      "viewers": 22
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
-      "viewers": 57
+      "viewers": 59
     }
   ],
   "viewers_total": 81,
   "videos": [
+    {
+      "video_id": "7FUmUMH4BTo",
+      "channel": "Critical_Thinking",
+      "title": "Blowing up your Minecraft server with XSS like a creeper",
+      "link": "https://www.youtube.com/watch?v=7FUmUMH4BTo",
+      "published_at": "2026-12-01T16:30:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7FUmUMH4BTo/hqdefault.jpg"
+    },
+    {
+      "video_id": "c9PXZNY2zQ8",
+      "channel": "JohnHammond010",
+      "title": "Payload Podcast 013 - Catchup",
+      "link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+      "published_at": "2026-12-01T16:27:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/c9PXZNY2zQ8/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "HjpOjMdxCyU",
       "channel": "LuNiZz",
@@ -162,22 +179,6 @@
       "link": "https://www.youtube.com/watch?v=dfeX7S4_Zpg",
       "published_at": "2026-11-30T16:59:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dfeX7S4_Zpg/hqdefault.jpg"
-    },
-    {
-      "video_id": "YC8Bd7adoeY",
-      "channel": "Critical_Thinking",
-      "title": "Never assume you're secure if your system has neighbours",
-      "link": "https://www.youtube.com/watch?v=YC8Bd7adoeY",
-      "published_at": "2026-11-30T16:15:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YC8Bd7adoeY/hqdefault.jpg"
-    },
-    {
-      "video_id": "abDF1dmWFdE",
-      "channel": "JohnHammond010",
-      "title": "We Hacked a Water Tower",
-      "link": "https://www.youtube.com/watch?v=abDF1dmWFdE",
-      "published_at": "2026-11-30T16:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/abDF1dmWFdE/hqdefault.jpg"
     }
   ]
 }
