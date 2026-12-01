@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-01T17:38:43Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-01T17:39:37Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "ej_sa",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
+      "link": "https://twitch.tv/ej_sa",
+      "viewers": 0
+    },
+    {
+      "platform": "twitch",
+      "name": "goproflowyo",
+      "title": "Regularly Scheduled Shenanigans #16",
+      "link": "https://twitch.tv/goproflowyo",
+      "viewers": 3
+    },
+    {
+      "platform": "twitch",
+      "name": "hadzah_fr",
+      "title": "hackthebox insane -> absolute, no ia",
+      "link": "https://twitch.tv/hadzah_fr",
+      "viewers": 2
+    }
+  ],
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "sCsC0Yu0rNo",
