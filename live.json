@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-01T06:59:36Z",
+  "updated": "2026-12-01T07:09:36Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX (Intro Compute, Storage & Networking)",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 255
+      "viewers": 251
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "viewers": 11
+      "viewers": 12
     }
   ],
-  "viewers_total": 296,
+  "viewers_total": 294,
   "videos": [
     {
       "video_id": "1X2Tzbzj7_g",
