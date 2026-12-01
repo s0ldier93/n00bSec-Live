@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:59:36Z",
+  "updated": "2026-12-01T05:09:36Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 12) 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 320
+      "viewers": 318
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 22
+      "viewers": 24
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "viewers": 12
+      "viewers": 9
     }
   ],
-  "viewers_total": 365,
+  "viewers_total": 362,
   "videos": [
     {
       "video_id": "MmIPc4M6ZSw",
