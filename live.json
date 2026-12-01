@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-01T15:19:38Z",
+  "updated": "2026-12-01T15:29:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 16
+      "viewers": 21
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
-      "viewers": 66
+      "viewers": 51
     }
   ],
-  "viewers_total": 82,
+  "viewers_total": 72,
   "videos": [
+    {
+      "video_id": "Gg7OITSl6eg",
+      "channel": "TheLaluka",
+      "title": "The Half Hour You Never Get Back #shorts",
+      "link": "https://www.youtube.com/watch?v=Gg7OITSl6eg",
+      "published_at": "2026-12-01T15:21:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gg7OITSl6eg/hqdefault.jpg"
+    },
     {
       "video_id": "B-xLp1pA_Bg",
       "channel": "SecurityWeekly",
@@ -170,14 +178,6 @@
       "link": "https://www.youtube.com/watch?v=anhCFaN68ps",
       "published_at": "2026-11-30T15:21:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/anhCFaN68ps/hqdefault.jpg"
-    },
-    {
-      "video_id": "jeF-0da8CAY",
-      "channel": "SecurityWeekly",
-      "title": "Stop Chasing Zero-Days. Shrink Your Attack Surface.",
-      "link": "https://www.youtube.com/watch?v=jeF-0da8CAY",
-      "published_at": "2026-11-30T15:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jeF-0da8CAY/hqdefault.jpg"
     }
   ]
 }
