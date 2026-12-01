@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T04:29:35Z",
+  "updated": "2026-12-01T04:39:04Z",
   "streams": [
     {
       "platform": "twitch",
@@ -41,24 +41,17 @@
       "name": "censoredHacker",
       "title": "Study with me - No Talk",
       "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 6
-    },
-    {
-      "platform": "youtube",
-      "name": "djax_1",
-      "title": "Alpha Cybersecurity: Intro to Linux Workshop",
-      "link": "https://www.youtube.com/watch?v=MmIPc4M6ZSw",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "viewers": 7
+      "viewers": 14
     }
   ],
-  "viewers_total": 370,
+  "viewers_total": 374,
   "videos": [
     {
       "video_id": "MmIPc4M6ZSw",
