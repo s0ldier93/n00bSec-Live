@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:49:37Z",
+  "updated": "2026-12-01T15:59:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 25 Free Labs (Hack Smarter Christmas!!)",
       "link": "https://www.youtube.com/watch?v=aPWePVX5toM",
-      "viewers": 63
+      "viewers": 67
     }
   ],
-  "viewers_total": 88,
+  "viewers_total": 92,
   "videos": [
     {
       "video_id": "Gg7OITSl6eg",
