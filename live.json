@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T23:09:38Z",
+  "updated": "2026-12-01T23:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 370
+      "viewers": 365
     },
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 8
+      "viewers": 7
     }
   ],
-  "viewers_total": 383,
+  "viewers_total": 377,
   "videos": [
+    {
+      "video_id": "XB_MlrSEdls",
+      "channel": "SecurityWeekly",
+      "title": "What Happens When Google Locks You Out?",
+      "link": "https://www.youtube.com/watch?v=XB_MlrSEdls",
+      "published_at": "2026-12-01T23:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XB_MlrSEdls/hqdefault.jpg"
+    },
     {
       "video_id": "QQ-xhdnpBaE",
       "channel": "mbcrump",
@@ -181,14 +189,6 @@
       "link": "https://www.youtube.com/watch?v=Gg7OITSl6eg",
       "published_at": "2026-12-01T15:21:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Gg7OITSl6eg/hqdefault.jpg"
-    },
-    {
-      "video_id": "B-xLp1pA_Bg",
-      "channel": "SecurityWeekly",
-      "title": "10 Years of Acceptable Failures",
-      "link": "https://www.youtube.com/watch?v=B-xLp1pA_Bg",
-      "published_at": "2026-12-01T15:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/B-xLp1pA_Bg/hqdefault.jpg"
     }
   ]
 }
