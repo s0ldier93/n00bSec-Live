@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-01T21:49:37Z",
+  "updated": "2026-12-01T21:59:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 345
+      "viewers": 359
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #16 | ty: @icedestus",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 60
+      "viewers": 69
     }
   ],
-  "viewers_total": 405,
+  "viewers_total": 428,
   "videos": [
+    {
+      "video_id": "E4I57ZkvLAE",
+      "channel": "HaxrByte",
+      "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
+      "link": "https://www.youtube.com/watch?v=E4I57ZkvLAE",
+      "published_at": "2026-12-01T21:52:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/E4I57ZkvLAE/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Hwkx0G76aU8",
       "channel": "gerald_auger_simplycyber",
@@ -173,14 +182,6 @@
       "link": "https://www.youtube.com/watch?v=VCXpAdBt4hA",
       "published_at": "2026-12-01T12:00:40+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VCXpAdBt4hA/hqdefault.jpg"
-    },
-    {
-      "video_id": "vnsM7L1hu0s",
-      "channel": "SecurityWeekly",
-      "title": "AppSec News Roundup on Secure Architectures, Vulns, and Migrating Code - ASW #411",
-      "link": "https://www.youtube.com/watch?v=vnsM7L1hu0s",
-      "published_at": "2026-12-01T10:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vnsM7L1hu0s/hqdefault.jpg"
     }
   ]
 }
