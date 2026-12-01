@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-01T20:49:39Z",
+  "updated": "2026-12-01T20:59:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 336
+      "viewers": 338
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #16 | ty: @icedestus @djhallowed @daegonmist",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 54
+      "viewers": 53
     }
   ],
-  "viewers_total": 390,
+  "viewers_total": 391,
   "videos": [
+    {
+      "video_id": "Hwkx0G76aU8",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 11's Top Cyber News NOW! - Ep 1306",
+      "link": "https://www.youtube.com/watch?v=Hwkx0G76aU8",
+      "published_at": "2026-12-01T20:52:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hwkx0G76aU8/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "I-3Y9qUm50E",
       "channel": "SecurityWeekly",
@@ -172,15 +181,6 @@
       "link": "https://www.youtube.com/watch?v=vnsM7L1hu0s",
       "published_at": "2026-12-01T10:00:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vnsM7L1hu0s/hqdefault.jpg"
-    },
-    {
-      "video_id": "K-JVH3Oeiy4",
-      "channel": "censoredHacker",
-      "title": "Defending AWS path on TryHackMe MAX (Intro Compute, Storage & Networking)",
-      "link": "https://www.youtube.com/watch?v=K-JVH3Oeiy4",
-      "published_at": "2026-12-01T08:35:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K-JVH3Oeiy4/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
