@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:09:36Z",
+  "updated": "2026-12-01T05:19:03Z",
   "streams": [
     {
       "platform": "twitch",
@@ -31,20 +31,13 @@
     },
     {
       "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Study with me - No Talk",
-      "link": "https://www.youtube.com/watch?v=zzf47p6WI8Y",
-      "viewers": 6
-    },
-    {
-      "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY CO-WORKING - Learning Android Dev for Future Hacking",
       "link": "https://www.youtube.com/watch?v=nrvyZFV9-E4",
-      "viewers": 9
+      "viewers": 11
     }
   ],
-  "viewers_total": 362,
+  "viewers_total": 358,
   "videos": [
     {
       "video_id": "MmIPc4M6ZSw",
