@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:39:37Z",
+  "updated": "2026-12-01T01:49:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ej_sa",
       "title": "EJ's Space and Rocket Revue! 11/30/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 461
+      "viewers": 457
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 498,
+  "viewers_total": 494,
   "videos": [
     {
       "video_id": "zG7mDCbMf5o",
