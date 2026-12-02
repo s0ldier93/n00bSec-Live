@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02T01:19:38Z",
+  "updated": "2026-12-02T01:29:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "rubbing two braincells together to make software",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 398
+      "viewers": 451
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 392
+      "viewers": 396
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
       "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 801,
+  "viewers_total": 857,
   "videos": [
     {
       "video_id": "35BQBV3bYaI",
