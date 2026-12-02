@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T15:49:38Z",
+  "updated": "2026-12-02T15:59:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
       "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
-      "viewers": 44
+      "viewers": 50
     }
   ],
-  "viewers_total": 55,
+  "viewers_total": 61,
   "videos": [
     {
       "video_id": "mqqAAAr8BDM",
