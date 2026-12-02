@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T03:39:38Z",
+  "updated": "2026-12-02T03:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 329
+      "viewers": 330
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 338,
+  "viewers_total": 340,
   "videos": [
     {
       "video_id": "O3bpBNLKI3c",
