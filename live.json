@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-02T16:39:37Z",
+  "updated": "2026-12-02T16:49:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 39
+      "viewers": 96
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 32
+      "viewers": 31
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 16
+      "viewers": 23
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
       "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
-      "viewers": 57
+      "viewers": 48
     }
   ],
-  "viewers_total": 148,
+  "viewers_total": 205,
   "videos": [
     {
       "video_id": "5ZysmA0dhrw",
