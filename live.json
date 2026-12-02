@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T17:39:38Z",
+  "updated": "2026-12-02T17:49:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 22
+      "viewers": 19
     }
   ],
-  "viewers_total": 262,
+  "viewers_total": 258,
   "videos": [
     {
       "video_id": "jvMYF9qngXw",
