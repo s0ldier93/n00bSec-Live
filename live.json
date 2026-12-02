@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-02T00:59:37Z",
+  "updated": "2026-12-02T01:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "rubbing two braincells together to make software",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 418
+      "viewers": 313
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 387
+      "viewers": 393
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
-    },
-    {
-      "platform": "twitch",
-      "name": "nthsec",
-      "title": "Sick Stream | ethical hacking to study & chill to",
-      "link": "https://twitch.tv/nthsec",
-      "viewers": 10
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -44,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 826,
+  "viewers_total": 720,
   "videos": [
     {
       "video_id": "35BQBV3bYaI",
