@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:49:37Z",
+  "updated": "2026-12-02T17:59:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 251
+      "viewers": 264
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 19
+      "viewers": 17
     }
   ],
-  "viewers_total": 274,
+  "viewers_total": 285,
   "videos": [
     {
       "video_id": "jvMYF9qngXw",
