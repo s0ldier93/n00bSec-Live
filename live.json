@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-02T14:49:14Z",
+  "updated": "2026-12-02T15:18:45Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-Kr59g3DmVM",
+      "channel": "SecurityWeekly",
+      "title": "AI Agents Exploit Every Security Gap",
+      "link": "https://www.youtube.com/watch?v=-Kr59g3DmVM",
+      "published_at": "2026-12-02T15:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-Kr59g3DmVM/hqdefault.jpg"
+    },
     {
       "video_id": "OZqaIH65zyI",
       "channel": "Khaos_Farbauti",
@@ -158,14 +166,6 @@
       "published_at": "2026-12-01T18:04:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "QkyIFiHD_8w",
-      "channel": "CyberWarriorStudios",
-      "title": "30 Days Left in 2026. Finish What You Started. \ud83c\udfaf #Shorts",
-      "link": "https://www.youtube.com/watch?v=QkyIFiHD_8w",
-      "published_at": "2026-12-01T18:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QkyIFiHD_8w/hqdefault.jpg"
     }
   ]
 }
