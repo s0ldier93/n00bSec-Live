@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-02T21:49:37Z",
+  "updated": "2026-12-02T21:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 341
+      "viewers": 350
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "Hey, it's been a while.",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 30
+      "viewers": 31
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Do you want to build a snowman? | Live Ethical Hacking",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 1
+      "viewers": 3
     }
   ],
-  "viewers_total": 372,
+  "viewers_total": 384,
   "videos": [
     {
       "video_id": "tWIv2mgeLxw",
