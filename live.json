@@ -1,8 +1,31 @@
 {
-  "updated": "2026-12-02T15:18:45Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-02T15:29:17Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 5
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
+      "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
+      "viewers": 26
+    }
+  ],
+  "viewers_total": 31,
   "videos": [
+    {
+      "video_id": "dFOen7EmukM",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
+      "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
+      "published_at": "2026-12-02T15:20:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dFOen7EmukM/hqdefault.jpg"
+    },
     {
       "video_id": "-Kr59g3DmVM",
       "channel": "SecurityWeekly",
@@ -157,15 +180,6 @@
       "link": "https://www.youtube.com/watch?v=mLfVvU8otXc",
       "published_at": "2026-12-01T18:04:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mLfVvU8otXc/hqdefault.jpg"
-    },
-    {
-      "video_id": "cmRi26X8i00",
-      "channel": "JohnHammond010",
-      "title": "ContinuumCon in 2027!",
-      "link": "https://www.youtube.com/watch?v=cmRi26X8i00",
-      "published_at": "2026-12-01T18:04:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cmRi26X8i00/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
