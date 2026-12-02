@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-01T23:59:37Z",
+  "updated": "2026-12-02T00:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 389
+      "viewers": 369
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "nthsec",
       "title": "Sick Stream | ethical hacking to study & chill to",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 407,
+  "viewers_total": 389,
   "videos": [
     {
       "video_id": "xm7L6xgoxaA",
