@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-02T08:59:38Z",
+  "updated": "2026-12-02T10:18:43Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "Kie7bN5QUV0",
+      "channel": "SecurityWeekly",
+      "title": "Best Practices for Agent Access as Threats Increase and Leaders Lost in Delegation - BSW #476",
+      "link": "https://www.youtube.com/watch?v=Kie7bN5QUV0",
+      "published_at": "2026-12-02T10:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Kie7bN5QUV0/hqdefault.jpg"
+    },
     {
       "video_id": "FfBH75nQ-T8",
       "channel": "EJSA",
@@ -158,15 +166,6 @@
       "link": "https://www.youtube.com/watch?v=sCsC0Yu0rNo",
       "published_at": "2026-12-01T17:36:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sCsC0Yu0rNo/hqdefault.jpg"
-    },
-    {
-      "video_id": "costr8WewGw",
-      "channel": "CyberWarriorStudios",
-      "title": "Hacking for Everyone: Internal Pentesting Explained with Mark Wharton | Security Happy Hour",
-      "link": "https://www.youtube.com/watch?v=costr8WewGw",
-      "published_at": "2026-12-01T17:32:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/costr8WewGw/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
