@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T01:29:37Z",
+  "updated": "2026-12-02T01:39:06Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "rubbing two braincells together to make software",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 451
+      "viewers": 455
     },
     {
       "platform": "twitch",
@@ -20,24 +20,10 @@
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 6
-    },
-    {
-      "platform": "twitch",
-      "name": "msec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
-      "link": "https://twitch.tv/msec",
-      "viewers": 3
-    },
-    {
-      "platform": "youtube",
-      "name": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
-      "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
-      "viewers": 1
+      "viewers": 11
     }
   ],
-  "viewers_total": 857,
+  "viewers_total": 862,
   "videos": [
     {
       "video_id": "35BQBV3bYaI",
