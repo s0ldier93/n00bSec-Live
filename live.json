@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T08:09:37Z",
+  "updated": "2026-12-02T08:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX - Intro to Compute",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 10
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX - Intro to Compute",
       "link": "https://www.youtube.com/watch?v=K-JVH3Oeiy4",
-      "viewers": 5
+      "viewers": 6
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "FfBH75nQ-T8",
