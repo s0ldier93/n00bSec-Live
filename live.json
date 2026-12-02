@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-02T01:59:37Z",
+  "updated": "2026-12-02T02:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "rubbing two braincells together to make software",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 445
+      "viewers": 362
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 375
+      "viewers": 376
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "Testing Android RATs: The Results May Surprise You",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 11
     }
   ],
-  "viewers_total": 828,
+  "viewers_total": 750,
   "videos": [
     {
       "video_id": "35BQBV3bYaI",
