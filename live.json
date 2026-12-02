@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02T02:39:38Z",
+  "updated": "2026-12-02T02:49:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "rubbing two braincells together to make software",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 395
+      "viewers": 302
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 367
+      "viewers": 368
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 7
     }
   ],
-  "viewers_total": 772,
+  "viewers_total": 679,
   "videos": [
     {
       "video_id": "35BQBV3bYaI",
