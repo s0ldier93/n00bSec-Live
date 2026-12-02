@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-02T10:18:43Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-02T13:09:17Z",
+  "streams": [
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 2's Top Cyber News NOW! - Ep 1299",
+      "link": "https://www.youtube.com/watch?v=UYMQQOA-nLM",
+      "viewers": 218
+    }
+  ],
+  "viewers_total": 218,
   "videos": [
     {
       "video_id": "Kie7bN5QUV0",
