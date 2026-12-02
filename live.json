@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:59:38Z",
+  "updated": "2026-12-02T17:09:33Z",
   "streams": [
     {
       "platform": "twitch",
@@ -16,29 +16,23 @@
       "viewers": 150
     },
     {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 31
-    },
-    {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 24
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
-      "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
-      "viewers": 50
+      "viewers": 27
     }
   ],
-  "viewers_total": 259,
+  "viewers_total": 181,
   "videos": [
+    {
+      "video_id": "M2poiB90V8c",
+      "channel": "Cyber_Insecurity",
+      "title": "Your prompts were routed to Chinese labs",
+      "link": "https://www.youtube.com/watch?v=M2poiB90V8c",
+      "published_at": "2026-12-02T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M2poiB90V8c/hqdefault.jpg"
+    },
     {
       "video_id": "5ZysmA0dhrw",
       "channel": "Critical_Thinking",
@@ -192,14 +186,6 @@
       "published_at": "2026-12-01T20:52:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Hwkx0G76aU8/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "I-3Y9qUm50E",
-      "channel": "SecurityWeekly",
-      "title": "Secure by Design, Not Afterthought",
-      "link": "https://www.youtube.com/watch?v=I-3Y9qUm50E",
-      "published_at": "2026-12-01T20:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I-3Y9qUm50E/hqdefault.jpg"
     }
   ]
 }
