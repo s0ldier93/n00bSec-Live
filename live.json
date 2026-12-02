@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02T23:29:36Z",
+  "updated": "2026-12-02T23:39:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 383
+      "viewers": 378
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 386,
+  "viewers_total": 382,
   "videos": [
+    {
+      "video_id": "1ChIZFWuNM4",
+      "channel": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=1ChIZFWuNM4",
+      "published_at": "2026-12-02T23:25:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1ChIZFWuNM4/hqdefault.jpg"
+    },
     {
       "video_id": "iouY20tU0ik",
       "channel": "pebl3",
@@ -176,14 +184,6 @@
       "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
       "published_at": "2026-12-01T23:43:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xm7L6xgoxaA/hqdefault.jpg"
-    },
-    {
-      "video_id": "xtrd9-1Vyio",
-      "channel": "CyberWarriorStudios",
-      "title": "Be a Fire That Creates, Not One That Destroys \ud83d\udd25 #Shorts",
-      "link": "https://www.youtube.com/watch?v=xtrd9-1Vyio",
-      "published_at": "2026-12-01T23:33:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xtrd9-1Vyio/hqdefault.jpg"
     }
   ]
 }
