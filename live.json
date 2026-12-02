@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-02T21:19:37Z",
+  "updated": "2026-12-02T21:29:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 348
+      "viewers": 330
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 31
     }
   ],
-  "viewers_total": 379,
+  "viewers_total": 361,
   "videos": [
     {
       "video_id": "tWIv2mgeLxw",
