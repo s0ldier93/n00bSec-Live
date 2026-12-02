@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-02T20:29:37Z",
+  "updated": "2026-12-02T20:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 299
+      "viewers": 315
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "Hey, it's been a while.",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 29
+      "viewers": 28
     }
   ],
-  "viewers_total": 328,
+  "viewers_total": 343,
   "videos": [
     {
       "video_id": "tWIv2mgeLxw",
