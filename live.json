@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:19:37Z",
+  "updated": "2026-12-02T23:29:03Z",
   "streams": [
     {
       "platform": "twitch",
@@ -14,9 +14,23 @@
       "title": "\u0295\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022 Researching! Come tell me about your feelings on education! \u0295\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0295\u2022\u032b\u0361\u2022\u0294\u2022\u032b\u0361\u2022",
       "link": "https://twitch.tv/jexxofalltrades",
       "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "msec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
+      "link": "https://twitch.tv/msec",
+      "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=1ChIZFWuNM4",
+      "viewers": 1
     }
   ],
-  "viewers_total": 392,
+  "viewers_total": 395,
   "videos": [
     {
       "video_id": "iouY20tU0ik",
