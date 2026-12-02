@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-02T17:19:38Z",
+  "updated": "2026-12-02T17:29:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 193
+      "viewers": 220
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "CMMC Level 1: Show Me the Evidence",
       "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 21
+      "viewers": 19
     }
   ],
-  "viewers_total": 219,
+  "viewers_total": 243,
   "videos": [
+    {
+      "video_id": "jvMYF9qngXw",
+      "channel": "hack_smarter",
+      "title": "[Day 2] - Hack Smarter Christmas!!! (25 Free Labs)",
+      "link": "https://www.youtube.com/watch?v=jvMYF9qngXw",
+      "published_at": "2026-12-02T17:17:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jvMYF9qngXw/hqdefault.jpg"
+    },
     {
       "video_id": "M2poiB90V8c",
       "channel": "Cyber_Insecurity",
@@ -176,15 +184,6 @@
       "link": "https://www.youtube.com/watch?v=E4I57ZkvLAE",
       "published_at": "2026-12-01T21:52:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/E4I57ZkvLAE/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "Hwkx0G76aU8",
-      "channel": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 11's Top Cyber News NOW! - Ep 1306",
-      "link": "https://www.youtube.com/watch?v=Hwkx0G76aU8",
-      "published_at": "2026-12-01T20:52:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hwkx0G76aU8/hqdefault.jpg",
       "upcoming": true
     }
   ]
