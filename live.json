@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-02T05:39:04Z",
+  "updated": "2026-12-02T05:39:36Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "ej_sa",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
-      "link": "https://twitch.tv/ej_sa",
-      "viewers": 286
-    },
-    {
-      "platform": "twitch",
-      "name": "freshforensics",
-      "title": "Testing Android RATs: The Results May Surprise You",
-      "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
-    },
     {
       "platform": "twitch",
       "name": "goproslowyo",
@@ -23,7 +9,7 @@
       "viewers": 8
     }
   ],
-  "viewers_total": 297,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "O3bpBNLKI3c",
