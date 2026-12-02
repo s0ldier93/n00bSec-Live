@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-02T07:59:37Z",
+  "updated": "2026-12-02T08:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX - Intro to Compute",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Defending AWS path on TryHackMe MAX - Intro to Compute",
       "link": "https://www.youtube.com/watch?v=K-JVH3Oeiy4",
-      "viewers": 7
+      "viewers": 5
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "FfBH75nQ-T8",
