@@ -1,30 +1,24 @@
 {
-  "updated": "2026-12-02T17:59:38Z",
+  "updated": "2026-12-02T18:09:17Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "antisyphon",
-      "title": "CMMC Level 1: Show Me the Evidence",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
-    },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
       "viewers": 264
-    },
-    {
-      "platform": "youtube",
-      "name": "antisyphon",
-      "title": "CMMC Level 1: Show Me the Evidence",
-      "link": "https://www.youtube.com/watch?v=zyBSeXoBH_w",
-      "viewers": 17
     }
   ],
-  "viewers_total": 285,
+  "viewers_total": 264,
   "videos": [
+    {
+      "video_id": "8D-ctS1wqPk",
+      "channel": "Hackavis",
+      "title": "La app de mensajer\u00eda que no te pide ni tel\u00e9fono ni correo",
+      "link": "https://www.youtube.com/watch?v=8D-ctS1wqPk",
+      "published_at": "2026-12-02T18:04:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8D-ctS1wqPk/hqdefault.jpg"
+    },
     {
       "video_id": "jvMYF9qngXw",
       "channel": "hack_smarter",
@@ -176,15 +170,6 @@
       "link": "https://www.youtube.com/watch?v=DCPUlSCJafM",
       "published_at": "2026-12-01T22:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DCPUlSCJafM/hqdefault.jpg"
-    },
-    {
-      "video_id": "E4I57ZkvLAE",
-      "channel": "HaxrByte",
-      "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
-      "link": "https://www.youtube.com/watch?v=E4I57ZkvLAE",
-      "published_at": "2026-12-01T21:52:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/E4I57ZkvLAE/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
