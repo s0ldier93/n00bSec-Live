@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02T06:29:37Z",
+  "updated": "2026-12-02T06:39:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "a little gaming? twilight princess",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 13
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 13,
   "videos": [
     {
       "video_id": "FfBH75nQ-T8",
