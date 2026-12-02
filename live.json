@@ -1,30 +1,46 @@
 {
-  "updated": "2026-12-02T21:59:37Z",
+  "updated": "2026-12-02T22:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 350
+      "viewers": 346
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "Hey, it's been a while.",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 31
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Do you want to build a snowman? | Live Ethical Hacking",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 3
+      "viewers": 6
     }
   ],
-  "viewers_total": 384,
+  "viewers_total": 379,
   "videos": [
+    {
+      "video_id": "iouY20tU0ik",
+      "channel": "pebl3",
+      "title": "He was offered a million dollars to run one program at work.",
+      "link": "https://www.youtube.com/watch?v=iouY20tU0ik",
+      "published_at": "2026-12-02T22:02:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iouY20tU0ik/hqdefault.jpg"
+    },
+    {
+      "video_id": "mor1onxV_sY",
+      "channel": "SecurityWeekly",
+      "title": "Always Tactical, Never Strategic",
+      "link": "https://www.youtube.com/watch?v=mor1onxV_sY",
+      "published_at": "2026-12-02T22:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mor1onxV_sY/hqdefault.jpg"
+    },
     {
       "video_id": "tWIv2mgeLxw",
       "channel": "JohnHammond010",
@@ -168,22 +184,6 @@
       "link": "https://www.youtube.com/watch?v=xtrd9-1Vyio",
       "published_at": "2026-12-01T23:33:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xtrd9-1Vyio/hqdefault.jpg"
-    },
-    {
-      "video_id": "XB_MlrSEdls",
-      "channel": "SecurityWeekly",
-      "title": "What Happens When Google Locks You Out?",
-      "link": "https://www.youtube.com/watch?v=XB_MlrSEdls",
-      "published_at": "2026-12-01T23:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XB_MlrSEdls/hqdefault.jpg"
-    },
-    {
-      "video_id": "QQ-xhdnpBaE",
-      "channel": "mbcrump",
-      "title": "Making sense out of the PS5 14.23 Jailbreak and Kstuff-NG Released!",
-      "link": "https://www.youtube.com/watch?v=QQ-xhdnpBaE",
-      "published_at": "2026-12-01T22:16:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QQ-xhdnpBaE/hqdefault.jpg"
     }
   ]
 }
