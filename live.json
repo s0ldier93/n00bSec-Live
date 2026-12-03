@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T15:48:42Z",
+  "updated": "2026-12-03T16:18:42Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "QV5RuaBeoVw",
+      "channel": "Critical_Thinking",
+      "title": "Capturing flags with only a phone and AI",
+      "link": "https://www.youtube.com/watch?v=QV5RuaBeoVw",
+      "published_at": "2026-12-03T16:15:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QV5RuaBeoVw/hqdefault.jpg"
+    },
     {
       "video_id": "UaBrccdmUaA",
       "channel": "TheLaluka",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
       "published_at": "2026-12-02T15:20:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dFOen7EmukM/hqdefault.jpg"
-    },
-    {
-      "video_id": "-Kr59g3DmVM",
-      "channel": "SecurityWeekly",
-      "title": "AI Agents Exploit Every Security Gap",
-      "link": "https://www.youtube.com/watch?v=-Kr59g3DmVM",
-      "published_at": "2026-12-02T15:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-Kr59g3DmVM/hqdefault.jpg"
     }
   ]
 }
