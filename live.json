@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-03T22:09:38Z",
+  "updated": "2026-12-03T22:19:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 340
+      "viewers": 354
     },
     {
       "platform": "twitch",
       "name": "mchow01",
       "title": "Forensics (Episode 11, Season 13)",
       "link": "https://twitch.tv/mchow01",
-      "viewers": 14
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 27
     }
   ],
-  "viewers_total": 382,
+  "viewers_total": 398,
   "videos": [
     {
       "video_id": "VYYHeUGHrXU",
@@ -32,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=VYYHeUGHrXU",
       "published_at": "2026-12-03T22:02:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VYYHeUGHrXU/hqdefault.jpg"
+    },
+    {
+      "video_id": "e1DWzotedt0",
+      "channel": "SecurityWeekly",
+      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
+      "link": "https://www.youtube.com/watch?v=e1DWzotedt0",
+      "published_at": "2026-12-03T22:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
     },
     {
       "video_id": "ww2lD09auEI",
@@ -176,14 +184,6 @@
       "link": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
       "published_at": "2026-12-02T19:27:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tWIv2mgeLxw/hqdefault.jpg"
-    },
-    {
-      "video_id": "8D-ctS1wqPk",
-      "channel": "Hackavis",
-      "title": "La app de mensajer\u00eda que no te pide ni tel\u00e9fono ni correo",
-      "link": "https://www.youtube.com/watch?v=8D-ctS1wqPk",
-      "published_at": "2026-12-02T18:04:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8D-ctS1wqPk/hqdefault.jpg"
     }
   ]
 }
