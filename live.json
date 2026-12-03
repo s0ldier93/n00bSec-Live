@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T23:19:38Z",
+  "updated": "2026-12-03T23:29:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 339
+      "viewers": 370
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 34
     }
   ],
-  "viewers_total": 383,
+  "viewers_total": 416,
   "videos": [
     {
       "video_id": "b6PIeKlZUH4",
@@ -32,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=b6PIeKlZUH4",
       "published_at": "2026-12-03T23:11:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/b6PIeKlZUH4/hqdefault.jpg"
+    },
+    {
+      "video_id": "Lj27muUAkPU",
+      "channel": "SecurityWeekly",
+      "title": "How AI Turns Code Fixes Into Detection",
+      "link": "https://www.youtube.com/watch?v=Lj27muUAkPU",
+      "published_at": "2026-12-03T23:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Lj27muUAkPU/hqdefault.jpg"
     },
     {
       "video_id": "bCdA5C-guOo",
@@ -177,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=1ChIZFWuNM4",
       "published_at": "2026-12-02T23:25:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1ChIZFWuNM4/hqdefault.jpg"
-    },
-    {
-      "video_id": "iouY20tU0ik",
-      "channel": "pebl3",
-      "title": "He was offered a million dollars to run one program at work.",
-      "link": "https://www.youtube.com/watch?v=iouY20tU0ik",
-      "published_at": "2026-12-02T22:02:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iouY20tU0ik/hqdefault.jpg"
     }
   ]
 }
