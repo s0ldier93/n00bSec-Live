@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T11:38:42Z",
+  "updated": "2026-12-03T12:08:41Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "DdzfwdAxvqo",
+      "channel": "TheShyHat",
+      "title": "Hack The Web - Characters - Machine Translation Tools - Easy Challenges",
+      "link": "https://www.youtube.com/watch?v=DdzfwdAxvqo",
+      "published_at": "2026-12-03T12:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DdzfwdAxvqo/hqdefault.jpg"
+    },
     {
       "video_id": "CqiGzHSWJHY",
       "channel": "IC_null",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=Kie7bN5QUV0",
       "published_at": "2026-12-02T10:00:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Kie7bN5QUV0/hqdefault.jpg"
-    },
-    {
-      "video_id": "FfBH75nQ-T8",
-      "channel": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
-      "link": "https://www.youtube.com/watch?v=FfBH75nQ-T8",
-      "published_at": "2026-12-02T05:37:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FfBH75nQ-T8/hqdefault.jpg"
     }
   ]
 }
