@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-03T17:29:37Z",
+  "updated": "2026-12-03T17:39:38Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "antisyphon",
+      "title": "Close the Year Clean: Six Security Jobs to Finish Before January",
+      "link": "https://twitch.tv/antisyphon",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 63
+      "viewers": 134
     }
   ],
-  "viewers_total": 63,
+  "viewers_total": 136,
   "videos": [
     {
       "video_id": "TRp1TyHHvoI",
@@ -18,6 +25,14 @@
       "link": "https://www.youtube.com/watch?v=TRp1TyHHvoI",
       "published_at": "2026-12-03T17:16:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg"
+    },
+    {
+      "video_id": "Cn9uF_iv9BI",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
+      "link": "https://www.youtube.com/watch?v=Cn9uF_iv9BI",
+      "published_at": "2026-12-03T17:10:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cn9uF_iv9BI/hqdefault.jpg"
     },
     {
       "video_id": "lkZrIbjTyok",
@@ -162,14 +177,6 @@
       "link": "https://www.youtube.com/watch?v=5ZysmA0dhrw",
       "published_at": "2026-12-02T16:15:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5ZysmA0dhrw/hqdefault.jpg"
-    },
-    {
-      "video_id": "ulGXGXP1lwM",
-      "channel": "CyberWarriorStudios",
-      "title": "Work Will Be There Tomorrow. Your Kids Won't Wait. \ud83d\udc68\u200d\ud83d\udc67\u200d\ud83d\udc66 #Shorts",
-      "link": "https://www.youtube.com/watch?v=ulGXGXP1lwM",
-      "published_at": "2026-12-02T16:02:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ulGXGXP1lwM/hqdefault.jpg"
     }
   ]
 }
