@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-03T00:09:39Z",
+  "updated": "2026-12-03T00:19:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 366
+      "viewers": 361
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 371,
+  "viewers_total": 368,
   "videos": [
     {
       "video_id": "1ChIZFWuNM4",
