@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-03T02:59:03Z",
+  "updated": "2026-12-03T02:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "20 Years for AI dev Old Man is Yelling at Clouds | AI Security  Cybersecurity,Rants, &Chill|12-2-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 29
+      "viewers": 31
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 331
+      "viewers": 325
     },
     {
       "platform": "twitch",
@@ -30,6 +30,13 @@
       "viewers": 2
     },
     {
+      "platform": "twitch",
+      "name": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
+      "link": "https://twitch.tv/TheShyHat",
+      "viewers": 5
+    },
+    {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
@@ -37,7 +44,7 @@
       "viewers": 6
     }
   ],
-  "viewers_total": 377,
+  "viewers_total": 378,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
