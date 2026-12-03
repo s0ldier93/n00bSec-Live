@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T09:59:37Z",
+  "updated": "2026-12-03T11:08:46Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "uiXqfa2FQdI",
+      "channel": "IC_null",
+      "title": "BANANA! | #zersiax on #Twitch",
+      "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
+      "published_at": "2026-12-03T11:08:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
+    },
     {
       "video_id": "PTZZFvXjRPI",
       "channel": "overgrowncarrot1",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=obCz3BeJCmA",
       "published_at": "2026-12-02T02:59:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/obCz3BeJCmA/hqdefault.jpg"
-    },
-    {
-      "video_id": "35BQBV3bYaI",
-      "channel": "HackerMentor",
-      "title": "Detecta vulnerabilidades con Nmap sin depender de Nessus",
-      "link": "https://www.youtube.com/watch?v=35BQBV3bYaI",
-      "published_at": "2026-12-02T00:16:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/35BQBV3bYaI/hqdefault.jpg"
     }
   ]
 }
