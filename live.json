@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-03T20:19:38Z",
+  "updated": "2026-12-03T20:29:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 284
+      "viewers": 281
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 32
     }
   ],
   "viewers_total": 313,
   "videos": [
+    {
+      "video_id": "ww2lD09auEI",
+      "channel": "antisyphon",
+      "title": "What in the Actual Cyber?! 2026 in Review | Free Virtual Summit",
+      "link": "https://www.youtube.com/watch?v=ww2lD09auEI",
+      "published_at": "2026-12-03T20:19:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ww2lD09auEI/hqdefault.jpg"
+    },
     {
       "video_id": "s27egy3B8U0",
       "channel": "Hackavis",
@@ -169,14 +177,6 @@
       "link": "https://www.youtube.com/watch?v=dSEte2_qf5M",
       "published_at": "2026-12-02T18:00:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dSEte2_qf5M/hqdefault.jpg"
-    },
-    {
-      "video_id": "jvMYF9qngXw",
-      "channel": "hack_smarter",
-      "title": "[Day 2] - Hack Smarter Christmas!!! (25 Free Labs)",
-      "link": "https://www.youtube.com/watch?v=jvMYF9qngXw",
-      "published_at": "2026-12-02T17:17:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jvMYF9qngXw/hqdefault.jpg"
     }
   ]
 }
