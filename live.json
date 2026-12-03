@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-03T21:39:38Z",
+  "updated": "2026-12-03T21:49:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 293
+      "viewers": 315
     },
     {
       "platform": "twitch",
       "name": "mchow01",
       "title": "Forensics (Episode 11, Season 13)",
       "link": "https://twitch.tv/mchow01",
-      "viewers": 17
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 20
     }
   ],
-  "viewers_total": 339,
+  "viewers_total": 351,
   "videos": [
     {
       "video_id": "ww2lD09auEI",
