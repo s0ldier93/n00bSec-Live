@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-03T02:19:37Z",
+  "updated": "2026-12-03T02:29:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "20 Years for AI dev Old Man is Yelling at Clouds | AI Security  Cybersecurity,Rants, &Chill|12-2-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 39
+      "viewers": 35
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 348
+      "viewers": 349
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 9
+      "viewers": 11
     }
   ],
-  "viewers_total": 396,
+  "viewers_total": 395,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
