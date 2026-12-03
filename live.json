@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-03T21:59:37Z",
+  "updated": "2026-12-03T22:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 325
+      "viewers": 340
     },
     {
       "platform": "twitch",
       "name": "mchow01",
       "title": "Forensics (Episode 11, Season 13)",
       "link": "https://twitch.tv/mchow01",
-      "viewers": 16
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 28
     }
   ],
-  "viewers_total": 365,
+  "viewers_total": 382,
   "videos": [
+    {
+      "video_id": "VYYHeUGHrXU",
+      "channel": "pebl3",
+      "title": "Spies inside nine US agencies were caught by one extra phone.",
+      "link": "https://www.youtube.com/watch?v=VYYHeUGHrXU",
+      "published_at": "2026-12-03T22:02:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VYYHeUGHrXU/hqdefault.jpg"
+    },
     {
       "video_id": "ww2lD09auEI",
       "channel": "antisyphon",
@@ -176,14 +184,6 @@
       "link": "https://www.youtube.com/watch?v=8D-ctS1wqPk",
       "published_at": "2026-12-02T18:04:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8D-ctS1wqPk/hqdefault.jpg"
-    },
-    {
-      "video_id": "dSEte2_qf5M",
-      "channel": "SecurityWeekly",
-      "title": "The Forgotten Server Threatening Your Network",
-      "link": "https://www.youtube.com/watch?v=dSEte2_qf5M",
-      "published_at": "2026-12-02T18:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dSEte2_qf5M/hqdefault.jpg"
     }
   ]
 }
