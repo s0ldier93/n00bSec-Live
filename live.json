@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:29:37Z",
+  "updated": "2026-12-03T06:39:37Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 20
+      "viewers": 27
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://www.youtube.com/watch?v=rqbNtOqnxuA",
-      "viewers": 13
+      "viewers": 14
     }
   ],
-  "viewers_total": 36,
+  "viewers_total": 44,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
