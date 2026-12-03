@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-03T02:09:37Z",
+  "updated": "2026-12-03T02:19:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "20 Years for AI dev Old Man is Yelling at Clouds | AI Security  Cybersecurity,Rants, &Chill|12-2-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 37
+      "viewers": 39
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 344
+      "viewers": 348
     },
     {
       "platform": "twitch",
@@ -23,8 +23,16 @@
       "viewers": 9
     }
   ],
-  "viewers_total": 390,
+  "viewers_total": 396,
   "videos": [
+    {
+      "video_id": "PTZZFvXjRPI",
+      "channel": "overgrowncarrot1",
+      "title": "HackSmarter: MartiniAD",
+      "link": "https://www.youtube.com/watch?v=PTZZFvXjRPI",
+      "published_at": "2026-12-03T02:01:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PTZZFvXjRPI/hqdefault.jpg"
+    },
     {
       "video_id": "1ChIZFWuNM4",
       "channel": "MSec",
@@ -176,14 +184,6 @@
       "link": "https://www.youtube.com/watch?v=35BQBV3bYaI",
       "published_at": "2026-12-02T00:16:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/35BQBV3bYaI/hqdefault.jpg"
-    },
-    {
-      "video_id": "xm7L6xgoxaA",
-      "channel": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
-      "link": "https://www.youtube.com/watch?v=xm7L6xgoxaA",
-      "published_at": "2026-12-01T23:43:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xm7L6xgoxaA/hqdefault.jpg"
     }
   ]
 }
