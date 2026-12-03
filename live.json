@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03T07:49:37Z",
+  "updated": "2026-12-03T07:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Hyrule Warriors Age of Imprisonment w/ @datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 1
+      "viewers": 7
     }
   ],
-  "viewers_total": 1,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
