@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-03T23:29:37Z",
+  "updated": "2026-12-03T23:39:04Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BrakeSec",
+      "title": "AI has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
+      "link": "https://twitch.tv/BrakeSec",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "ej_sa",
@@ -13,7 +20,7 @@
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
+      "viewers": 14
     },
     {
       "platform": "twitch",
@@ -21,10 +28,32 @@
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 34
+    },
+    {
+      "platform": "twitch",
+      "name": "pwncollege",
+      "title": "CSE466 - Week 13 - Sandboxing",
+      "link": "https://twitch.tv/pwncollege",
+      "viewers": 7
+    },
+    {
+      "platform": "youtube",
+      "name": "BrakeSec",
+      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
+      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
+      "viewers": 1
     }
   ],
-  "viewers_total": 416,
+  "viewers_total": 427,
   "videos": [
+    {
+      "video_id": "6Oyeme96bTo",
+      "channel": "BrakeSec",
+      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
+      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
+      "published_at": "2026-12-03T23:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6Oyeme96bTo/hqdefault.jpg"
+    },
     {
       "video_id": "b6PIeKlZUH4",
       "channel": "mbcrump",
@@ -177,14 +206,6 @@
       "link": "https://www.youtube.com/watch?v=PTZZFvXjRPI",
       "published_at": "2026-12-03T02:01:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PTZZFvXjRPI/hqdefault.jpg"
-    },
-    {
-      "video_id": "1ChIZFWuNM4",
-      "channel": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
-      "link": "https://www.youtube.com/watch?v=1ChIZFWuNM4",
-      "published_at": "2026-12-02T23:25:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1ChIZFWuNM4/hqdefault.jpg"
     }
   ]
 }
