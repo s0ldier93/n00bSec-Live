@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T17:59:37Z",
+  "updated": "2026-12-03T18:09:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Close the Year Clean: Six Security Jobs to Finish Before January",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -14,10 +14,32 @@
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
       "viewers": 198
+    },
+    {
+      "platform": "twitch",
+      "name": "johnhammond010",
+      "title": "ContinuumCon in 2027!",
+      "link": "https://twitch.tv/johnhammond010",
+      "viewers": 17
+    },
+    {
+      "platform": "youtube",
+      "name": "JohnHammond010",
+      "title": "ContinuumCon in 2027!",
+      "link": "https://www.youtube.com/watch?v=cmRi26X8i00",
+      "viewers": 35
     }
   ],
-  "viewers_total": 201,
+  "viewers_total": 256,
   "videos": [
+    {
+      "video_id": "KGXZaHc6qd8",
+      "channel": "CyberWarriorStudios",
+      "title": "What's Your Purpose? (Not Your Goals) \u26a1 Thor's Day #Shorts",
+      "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
+      "published_at": "2026-12-03T17:59:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
+    },
     {
       "video_id": "TRp1TyHHvoI",
       "channel": "LowLevelTV",
@@ -169,14 +191,6 @@
       "link": "https://www.youtube.com/watch?v=M2poiB90V8c",
       "published_at": "2026-12-02T17:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/M2poiB90V8c/hqdefault.jpg"
-    },
-    {
-      "video_id": "5ZysmA0dhrw",
-      "channel": "Critical_Thinking",
-      "title": "Make S3 serve your PNG as HTML",
-      "link": "https://www.youtube.com/watch?v=5ZysmA0dhrw",
-      "published_at": "2026-12-02T16:15:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5ZysmA0dhrw/hqdefault.jpg"
     }
   ]
 }
