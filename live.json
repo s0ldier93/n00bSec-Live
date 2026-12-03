@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T14:58:44Z",
+  "updated": "2026-12-03T15:48:42Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "UaBrccdmUaA",
+      "channel": "TheLaluka",
+      "title": "Going Live Without Showing Your Face #shorts",
+      "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
+      "published_at": "2026-12-03T15:20:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
+    },
     {
       "video_id": "VCJ0tp95QVw",
       "channel": "KeonBowman",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=-Kr59g3DmVM",
       "published_at": "2026-12-02T15:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-Kr59g3DmVM/hqdefault.jpg"
-    },
-    {
-      "video_id": "OZqaIH65zyI",
-      "channel": "Khaos_Farbauti",
-      "title": "Le myst\u00e8re du nom de la machine",
-      "link": "https://www.youtube.com/watch?v=OZqaIH65zyI",
-      "published_at": "2026-12-02T13:35:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OZqaIH65zyI/hqdefault.jpg"
     }
   ]
 }
