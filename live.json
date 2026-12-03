@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-03T20:29:38Z",
+  "updated": "2026-12-03T20:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 281
+      "viewers": 291
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 28
     }
   ],
-  "viewers_total": 313,
+  "viewers_total": 319,
   "videos": [
     {
       "video_id": "ww2lD09auEI",
