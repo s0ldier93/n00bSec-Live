@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:08:46Z",
+  "updated": "2026-12-03T11:18:43Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
@@ -10,6 +10,14 @@
       "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
       "published_at": "2026-12-03T11:08:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
+    },
+    {
+      "video_id": "IOv-4OipdBg",
+      "channel": "NahamSec",
+      "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
+      "link": "https://www.youtube.com/watch?v=IOv-4OipdBg",
+      "published_at": "2026-12-03T11:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IOv-4OipdBg/hqdefault.jpg"
     },
     {
       "video_id": "PTZZFvXjRPI",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=O3bpBNLKI3c",
       "published_at": "2026-12-02T03:38:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/O3bpBNLKI3c/hqdefault.jpg"
-    },
-    {
-      "video_id": "obCz3BeJCmA",
-      "channel": "hack_smarter",
-      "title": "Hacking Linux (GitOops - Part 4)",
-      "link": "https://www.youtube.com/watch?v=obCz3BeJCmA",
-      "published_at": "2026-12-02T02:59:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/obCz3BeJCmA/hqdefault.jpg"
     }
   ]
 }
