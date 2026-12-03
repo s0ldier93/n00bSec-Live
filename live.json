@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T07:39:37Z",
+  "updated": "2026-12-03T07:49:07Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Hyrule Warriors Age of Imprisonment w/ @datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -14,16 +14,9 @@
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://twitch.tv/TheShyHat",
       "viewers": 27
-    },
-    {
-      "platform": "youtube",
-      "name": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
-      "link": "https://www.youtube.com/watch?v=rqbNtOqnxuA",
-      "viewers": 17
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
