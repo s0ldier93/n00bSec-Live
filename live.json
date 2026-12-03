@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T16:59:28Z",
+  "updated": "2026-12-03T17:08:43Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "lkZrIbjTyok",
+      "channel": "Cyber_Insecurity",
+      "title": "Self-hosting keeps your data in your building",
+      "link": "https://www.youtube.com/watch?v=lkZrIbjTyok",
+      "published_at": "2026-12-03T16:59:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lkZrIbjTyok/hqdefault.jpg"
+    },
     {
       "video_id": "QV5RuaBeoVw",
       "channel": "Critical_Thinking",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=mqqAAAr8BDM",
       "published_at": "2026-12-02T15:21:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mqqAAAr8BDM/hqdefault.jpg"
-    },
-    {
-      "video_id": "dFOen7EmukM",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - Hack Smarter Christmas!! (12/2/26)",
-      "link": "https://www.youtube.com/watch?v=dFOen7EmukM",
-      "published_at": "2026-12-02T15:20:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dFOen7EmukM/hqdefault.jpg"
     }
   ]
 }
