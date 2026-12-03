@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-03T02:59:37Z",
+  "updated": "2026-12-03T03:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "20 Years for AI dev Old Man is Yelling at Clouds | AI Security  Cybersecurity,Rants, &Chill|12-2-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 31
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 325
+      "viewers": 319
     },
     {
       "platform": "twitch",
@@ -27,24 +27,24 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Hyrule Warriors Age of Imprisonment w/ @datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://www.youtube.com/watch?v=rqbNtOqnxuA",
-      "viewers": 6
+      "viewers": 8
     }
   ],
-  "viewers_total": 378,
+  "viewers_total": 370,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
