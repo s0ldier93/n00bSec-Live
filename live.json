@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T17:08:43Z",
+  "updated": "2026-12-03T17:18:43Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "TRp1TyHHvoI",
+      "channel": "LowLevelTV",
+      "title": "Did AI Just Crack Encryption?",
+      "link": "https://www.youtube.com/watch?v=TRp1TyHHvoI",
+      "published_at": "2026-12-03T17:16:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg"
+    },
     {
       "video_id": "lkZrIbjTyok",
       "channel": "Cyber_Insecurity",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=ulGXGXP1lwM",
       "published_at": "2026-12-02T16:02:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ulGXGXP1lwM/hqdefault.jpg"
-    },
-    {
-      "video_id": "mqqAAAr8BDM",
-      "channel": "TheLaluka",
-      "title": "Can You Force a Remote Team to Talk? #shorts",
-      "link": "https://www.youtube.com/watch?v=mqqAAAr8BDM",
-      "published_at": "2026-12-02T15:21:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mqqAAAr8BDM/hqdefault.jpg"
     }
   ]
 }
