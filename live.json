@@ -1,37 +1,52 @@
 {
-  "updated": "2026-12-03T18:09:37Z",
+  "updated": "2026-12-03T18:19:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Close the Year Clean: Six Security Jobs to Finish Before January",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 6
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 219
+      "viewers": 240
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "ContinuumCon in 2027!",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 17
+      "viewers": 11
+    },
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "new outfit?? larping as a vtuber",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "ContinuumCon in 2027!",
       "link": "https://www.youtube.com/watch?v=cmRi26X8i00",
-      "viewers": 35
+      "viewers": 32
     }
   ],
-  "viewers_total": 277,
+  "viewers_total": 292,
   "videos": [
+    {
+      "video_id": "s27egy3B8U0",
+      "channel": "Hackavis",
+      "title": "Hacer OSINT no es ilegal: una web gratis para empezar",
+      "link": "https://www.youtube.com/watch?v=s27egy3B8U0",
+      "published_at": "2026-12-03T18:07:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s27egy3B8U0/hqdefault.jpg"
+    },
     {
       "video_id": "KGXZaHc6qd8",
       "channel": "CyberWarriorStudios",
@@ -183,14 +198,6 @@
       "link": "https://www.youtube.com/watch?v=jvMYF9qngXw",
       "published_at": "2026-12-02T17:17:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jvMYF9qngXw/hqdefault.jpg"
-    },
-    {
-      "video_id": "M2poiB90V8c",
-      "channel": "Cyber_Insecurity",
-      "title": "Your prompts were routed to Chinese labs",
-      "link": "https://www.youtube.com/watch?v=M2poiB90V8c",
-      "published_at": "2026-12-02T17:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M2poiB90V8c/hqdefault.jpg"
     }
   ]
 }
