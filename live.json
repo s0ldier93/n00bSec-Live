@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-03T11:18:43Z",
+  "updated": "2026-12-03T11:38:42Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "CqiGzHSWJHY",
+      "channel": "IC_null",
+      "title": "This is not how I remember Buzz reacting :-O | #zersiax on #Twitch",
+      "link": "https://www.youtube.com/watch?v=CqiGzHSWJHY",
+      "published_at": "2026-12-03T11:27:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CqiGzHSWJHY/hqdefault.jpg"
+    },
     {
       "video_id": "uiXqfa2FQdI",
       "channel": "IC_null",
@@ -154,14 +162,6 @@
       "link": "https://www.youtube.com/watch?v=FfBH75nQ-T8",
       "published_at": "2026-12-02T05:37:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FfBH75nQ-T8/hqdefault.jpg"
-    },
-    {
-      "video_id": "O3bpBNLKI3c",
-      "channel": "Whimmery",
-      "title": "TADC December 1st",
-      "link": "https://www.youtube.com/watch?v=O3bpBNLKI3c",
-      "published_at": "2026-12-02T03:38:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O3bpBNLKI3c/hqdefault.jpg"
     }
   ]
 }
