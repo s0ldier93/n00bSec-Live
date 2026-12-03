@@ -1,23 +1,39 @@
 {
-  "updated": "2026-12-03T22:59:37Z",
+  "updated": "2026-12-03T23:09:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 365
+      "viewers": 340
+    },
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "moar gaming",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ASMR: NSA Security Advisory",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 25
     }
   ],
-  "viewers_total": 395,
+  "viewers_total": 374,
   "videos": [
+    {
+      "video_id": "bCdA5C-guOo",
+      "channel": "gerald_auger_simplycyber",
+      "title": "One Reorg Away: What a Layoff Taught Cyber's Security Awareness Guy",
+      "link": "https://www.youtube.com/watch?v=bCdA5C-guOo",
+      "published_at": "2026-12-03T22:28:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bCdA5C-guOo/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "VYYHeUGHrXU",
       "channel": "pebl3",
@@ -169,14 +185,6 @@
       "link": "https://www.youtube.com/watch?v=mor1onxV_sY",
       "published_at": "2026-12-02T22:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mor1onxV_sY/hqdefault.jpg"
-    },
-    {
-      "video_id": "tWIv2mgeLxw",
-      "channel": "JohnHammond010",
-      "title": "Hey, it's been a while.",
-      "link": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
-      "published_at": "2026-12-02T19:27:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tWIv2mgeLxw/hqdefault.jpg"
     }
   ]
 }
