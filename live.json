@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:29:37Z",
+  "updated": "2026-12-03T01:39:06Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,20 +17,13 @@
     },
     {
       "platform": "twitch",
-      "name": "msec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
-      "link": "https://twitch.tv/msec",
-      "viewers": 7
-    },
-    {
-      "platform": "youtube",
-      "name": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough",
-      "link": "https://www.youtube.com/watch?v=1ChIZFWuNM4",
-      "viewers": 1
+      "name": "goproslowyo",
+      "title": "moar gaming",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 2
     }
   ],
-  "viewers_total": 417,
+  "viewers_total": 411,
   "videos": [
     {
       "video_id": "1ChIZFWuNM4",
