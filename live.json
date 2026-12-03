@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-03T18:59:37Z",
+  "updated": "2026-12-03T19:09:37Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "antisyphon",
-      "title": "Close the Year Clean: Six Security Jobs to Finish Before January",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
-    },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 272
+      "viewers": 279
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "overanalysing onkey",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 13
+      "viewers": 18
     }
   ],
-  "viewers_total": 288,
+  "viewers_total": 297,
   "videos": [
     {
       "video_id": "s27egy3B8U0",
