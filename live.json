@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T03:49:37Z",
+  "updated": "2026-12-03T03:59:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/2/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 329
+      "viewers": 325
     },
     {
       "platform": "twitch",
@@ -27,17 +27,17 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 26
+      "viewers": 22
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe, HackSmarter & Linux Hacking",
       "link": "https://www.youtube.com/watch?v=rqbNtOqnxuA",
-      "viewers": 14
+      "viewers": 18
     }
   ],
-  "viewers_total": 380,
+  "viewers_total": 376,
   "videos": [
     {
       "video_id": "PTZZFvXjRPI",
