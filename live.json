@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:02:57Z",
+  "updated": "2026-12-04T20:06:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 6
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 39
+      "viewers": 35
     }
   ],
-  "viewers_total": 310,
+  "viewers_total": 309,
   "videos": [
     {
       "video_id": "fe5p8OwNa7s",
