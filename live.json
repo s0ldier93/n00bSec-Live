@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-04T04:48:08Z",
+  "updated": "2026-12-04T05:08:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09 Android Hacking LIVE! Exploiting Vulnerable Apps with Kali Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 5
+      "viewers": 4
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "uyAmVjrq86g",
+      "channel": "0xTib3rius",
+      "title": "Hack Smarter Christmas! - Day 4 (Hunter)",
+      "link": "https://www.youtube.com/watch?v=uyAmVjrq86g",
+      "published_at": "2026-12-04T05:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uyAmVjrq86g/hqdefault.jpg"
+    },
     {
       "video_id": "fq9zEgchwHo",
       "channel": "EJSA",
@@ -165,14 +173,6 @@
       "link": "https://www.youtube.com/watch?v=DdzfwdAxvqo",
       "published_at": "2026-12-03T12:00:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DdzfwdAxvqo/hqdefault.jpg"
-    },
-    {
-      "video_id": "CqiGzHSWJHY",
-      "channel": "IC_null",
-      "title": "This is not how I remember Buzz reacting :-O | #zersiax on #Twitch",
-      "link": "https://www.youtube.com/watch?v=CqiGzHSWJHY",
-      "published_at": "2026-12-03T11:27:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CqiGzHSWJHY/hqdefault.jpg"
     }
   ]
 }
