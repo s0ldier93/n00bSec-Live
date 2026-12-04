@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-04T16:28:07Z",
+  "updated": "2026-12-04T16:38:08Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "antisyphon",
+      "title": "BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?",
+      "link": "https://twitch.tv/antisyphon",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "panekopanko",
@@ -9,8 +16,16 @@
       "viewers": 31
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "K1zaGRQXw8E",
+      "channel": "shenetworks",
+      "title": "AI cyber attacks are on the rise, and companies are defending against them. #cybersecurity",
+      "link": "https://www.youtube.com/watch?v=K1zaGRQXw8E",
+      "published_at": "2026-12-04T16:26:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/K1zaGRQXw8E/hqdefault.jpg"
+    },
     {
       "video_id": "k771zwBSACM",
       "channel": "ElPinguinoDeMario",
@@ -165,14 +180,6 @@
       "link": "https://www.youtube.com/watch?v=s27egy3B8U0",
       "published_at": "2026-12-03T18:07:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/s27egy3B8U0/hqdefault.jpg"
-    },
-    {
-      "video_id": "KGXZaHc6qd8",
-      "channel": "CyberWarriorStudios",
-      "title": "What's Your Purpose? (Not Your Goals) \u26a1 Thor's Day #Shorts",
-      "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
-      "published_at": "2026-12-03T17:59:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
     }
   ]
 }
