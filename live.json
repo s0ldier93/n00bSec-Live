@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-04T22:43:24Z",
+  "updated": "2026-12-04T22:53:26Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 292
-    },
-    {
-      "platform": "twitch",
-      "name": "FloraTheExplorer_cyber",
-      "title": "Orwell - We are the state and we are watching YOU",
-      "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 8
+      "viewers": 291
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -34,10 +27,10 @@
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
       "link": "https://www.youtube.com/watch?v=uDMHZ0X3eDU",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 343,
+  "viewers_total": 336,
   "videos": [
     {
       "video_id": "5EVvJjiAAu8",
