@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:58:07Z",
+  "updated": "2026-12-04T17:08:09Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 39,
   "videos": [
+    {
+      "video_id": "2SHzlS_ers0",
+      "channel": "CyberWarriorStudios",
+      "title": "Can ANYONE Become a Hacker? \ud83d\udd13 LIVE Tonight 7 PM ET #securityhappyhour",
+      "link": "https://www.youtube.com/watch?v=2SHzlS_ers0",
+      "published_at": "2026-12-04T17:06:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2SHzlS_ers0/hqdefault.jpg"
+    },
     {
       "video_id": "GX-jicl6zig",
       "channel": "JohnHammond010",
@@ -172,14 +180,6 @@
       "link": "https://www.youtube.com/watch?v=e1DWzotedt0",
       "published_at": "2026-12-03T22:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
-    },
-    {
-      "video_id": "ww2lD09auEI",
-      "channel": "antisyphon",
-      "title": "What in the Actual Cyber?! 2026 in Review | Free Virtual Summit",
-      "link": "https://www.youtube.com/watch?v=ww2lD09auEI",
-      "published_at": "2026-12-03T20:19:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ww2lD09auEI/hqdefault.jpg"
     }
   ]
 }
