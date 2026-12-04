@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-04T17:28:07Z",
+  "updated": "2026-12-04T17:38:09Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 11
+      "viewers": 25
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 34
+      "viewers": 40
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
       "link": "https://www.youtube.com/watch?v=ZY2u4ZO2zxQ",
-      "viewers": 46
+      "viewers": 39
     }
   ],
-  "viewers_total": 95,
+  "viewers_total": 109,
   "videos": [
     {
       "video_id": "ZY2u4ZO2zxQ",
