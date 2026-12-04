@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-04T02:22:05Z",
+  "updated": "2026-12-04T02:22:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 354
+      "viewers": 343
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09 Android Hacking LIVE! Exploiting Vulnerable Apps with Kali Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
-      "name": "HaxrByte",
-      "title": "[LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
-      "link": "https://twitch.tv/HaxrByte",
-      "viewers": 10
+      "viewers": 7
     }
   ],
-  "viewers_total": 367,
+  "viewers_total": 350,
   "videos": [
     {
       "video_id": "pMLqnktENec",
