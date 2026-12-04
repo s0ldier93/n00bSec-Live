@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T23:13:26Z",
+  "updated": "2026-12-04T23:23:25Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 375
+      "viewers": 392
     },
     {
       "platform": "twitch",
@@ -18,9 +18,9 @@
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "whispering for no reason at all",
+      "title": "pronouncing the letter e",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 38
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 418,
+  "viewers_total": 428,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
