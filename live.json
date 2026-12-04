@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:48:06Z",
+  "updated": "2026-12-04T07:57:41Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,16 +7,9 @@
       "title": "Advent of Cyber 2026 \u2014 Day 2: Key Under the Mat",
       "link": "https://twitch.tv/censoredHacker",
       "viewers": 5
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2014 Day 2: Key Under the Mat",
-      "link": "https://www.youtube.com/watch?v=LNxIivK9WdY",
-      "viewers": 5
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "LNxIivK9WdY",
