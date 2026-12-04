@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:06:49Z",
+  "updated": "2026-12-04T20:13:05Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,26 @@
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 9
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
+      "viewers": 36
     }
   ],
-  "viewers_total": 332,
+  "viewers_total": 330,
   "videos": [
+    {
+      "video_id": "CoTbtlyOqxQ",
+      "channel": "CosmodiumCS",
+      "title": "Hacking Is Expensive: How to Get Flipper & Hak5 Gear for Less | The CCS Podcast",
+      "link": "https://www.youtube.com/watch?v=CoTbtlyOqxQ",
+      "published_at": "2026-12-04T20:04:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CoTbtlyOqxQ/hqdefault.jpg"
+    },
     {
       "video_id": "fe5p8OwNa7s",
       "channel": "TheShyHat",
@@ -340,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
       "published_at": "2026-12-03T11:08:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
-    },
-    {
-      "video_id": "IOv-4OipdBg",
-      "channel": "NahamSec",
-      "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
-      "link": "https://www.youtube.com/watch?v=IOv-4OipdBg",
-      "published_at": "2026-12-03T11:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IOv-4OipdBg/hqdefault.jpg"
     }
   ]
 }
