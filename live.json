@@ -1,44 +1,52 @@
 {
-  "updated": "2026-12-03T23:59:38Z",
+  "updated": "2026-12-04T00:09:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "AI has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 377
+      "viewers": 370
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 16
+      "viewers": 15
     },
     {
       "platform": "twitch",
       "name": "pwncollege",
       "title": "CSE466 - Week 13 - Sandboxing",
       "link": "https://twitch.tv/pwncollege",
-      "viewers": 10
+      "viewers": 14
     },
     {
       "platform": "youtube",
       "name": "BrakeSec",
       "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
       "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
-      "viewers": 1
+      "viewers": 3
     }
   ],
-  "viewers_total": 406,
+  "viewers_total": 403,
   "videos": [
+    {
+      "video_id": "mrbv8NKv2aY",
+      "channel": "InvokeReversing",
+      "title": "x64 Pointer and Base64 Analysis in Binary Ninja (AMBT Course Preview)",
+      "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
+      "published_at": "2026-12-04T00:07:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
+    },
     {
       "video_id": "6Oyeme96bTo",
       "channel": "BrakeSec",
@@ -191,14 +199,6 @@
       "link": "https://www.youtube.com/watch?v=IOv-4OipdBg",
       "published_at": "2026-12-03T11:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IOv-4OipdBg/hqdefault.jpg"
-    },
-    {
-      "video_id": "PTZZFvXjRPI",
-      "channel": "overgrowncarrot1",
-      "title": "HackSmarter: MartiniAD",
-      "link": "https://www.youtube.com/watch?v=PTZZFvXjRPI",
-      "published_at": "2026-12-03T02:01:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PTZZFvXjRPI/hqdefault.jpg"
     }
   ]
 }
