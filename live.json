@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T22:13:26Z",
+  "updated": "2026-12-04T22:23:25Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 339
+      "viewers": 345
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 40
+      "viewers": 38
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 393,
+  "viewers_total": 397,
   "videos": [
     {
       "video_id": "6qKF-SKdDu0",
