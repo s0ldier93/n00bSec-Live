@@ -1,22 +1,29 @@
 {
-  "updated": "2026-12-04T15:07:48Z",
+  "updated": "2026-12-04T15:18:09Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 56
+      "viewers": 49
+    },
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "whispering for no reason at all",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
-      "viewers": 3
+      "viewers": 7
     }
   ],
-  "viewers_total": 59,
+  "viewers_total": 68,
   "videos": [
     {
       "video_id": "8b7gmmOTI24",
@@ -25,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=8b7gmmOTI24",
       "published_at": "2026-12-04T15:04:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8b7gmmOTI24/hqdefault.jpg"
+    },
+    {
+      "video_id": "-DsQwpHyZFg",
+      "channel": "SecurityWeekly",
+      "title": "What Happens When AI Gets Hardware Wrong?",
+      "link": "https://www.youtube.com/watch?v=-DsQwpHyZFg",
+      "published_at": "2026-12-04T15:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-DsQwpHyZFg/hqdefault.jpg"
     },
     {
       "video_id": "6ih6SLPWevA",
@@ -172,14 +187,6 @@
       "link": "https://www.youtube.com/watch?v=Cn9uF_iv9BI",
       "published_at": "2026-12-03T17:10:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Cn9uF_iv9BI/hqdefault.jpg"
-    },
-    {
-      "video_id": "lkZrIbjTyok",
-      "channel": "Cyber_Insecurity",
-      "title": "Self-hosting keeps your data in your building",
-      "link": "https://www.youtube.com/watch?v=lkZrIbjTyok",
-      "published_at": "2026-12-03T16:59:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lkZrIbjTyok/hqdefault.jpg"
     }
   ]
 }
