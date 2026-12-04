@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:33:25Z",
+  "updated": "2026-12-04T22:42:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,14 +17,45 @@
     },
     {
       "platform": "twitch",
+      "name": "msec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
+      "link": "https://twitch.tv/msec",
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 41
+    },
+    {
+      "platform": "youtube",
+      "name": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
+      "link": "https://www.youtube.com/watch?v=uDMHZ0X3eDU",
+      "viewers": 1
     }
   ],
-  "viewers_total": 382,
+  "viewers_total": 385,
   "videos": [
+    {
+      "video_id": "5EVvJjiAAu8",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
+      "link": "https://www.youtube.com/watch?v=5EVvJjiAAu8",
+      "published_at": "2026-12-04T22:39:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5EVvJjiAAu8/hqdefault.jpg",
+      "upcoming": true
+    },
+    {
+      "video_id": "uDMHZ0X3eDU",
+      "channel": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
+      "link": "https://www.youtube.com/watch?v=uDMHZ0X3eDU",
+      "published_at": "2026-12-04T22:35:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uDMHZ0X3eDU/hqdefault.jpg"
+    },
     {
       "video_id": "6qKF-SKdDu0",
       "channel": "pebl3",
@@ -333,22 +364,6 @@
       "link": "https://www.youtube.com/watch?v=lkZrIbjTyok",
       "published_at": "2026-12-03T16:59:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lkZrIbjTyok/hqdefault.jpg"
-    },
-    {
-      "video_id": "QV5RuaBeoVw",
-      "channel": "Critical_Thinking",
-      "title": "Capturing flags with only a phone and AI",
-      "link": "https://www.youtube.com/watch?v=QV5RuaBeoVw",
-      "published_at": "2026-12-03T16:15:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QV5RuaBeoVw/hqdefault.jpg"
-    },
-    {
-      "video_id": "UaBrccdmUaA",
-      "channel": "TheLaluka",
-      "title": "Going Live Without Showing Your Face #shorts",
-      "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
-      "published_at": "2026-12-03T15:20:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
     }
   ]
 }
