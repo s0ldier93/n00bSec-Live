@@ -1,37 +1,45 @@
 {
-  "updated": "2026-12-04T23:03:27Z",
+  "updated": "2026-12-04T23:13:26Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 334
+      "viewers": 375
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 42
+      "viewers": 38
     },
     {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
       "link": "https://www.youtube.com/watch?v=uDMHZ0X3eDU",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 380,
+  "viewers_total": 418,
   "videos": [
+    {
+      "video_id": "hBa-KvxTxCs",
+      "channel": "mbcrump",
+      "title": "PS5 Game Dumping Without an HV Exploit? Jordy Explains",
+      "link": "https://www.youtube.com/watch?v=hBa-KvxTxCs",
+      "published_at": "2026-12-04T23:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hBa-KvxTxCs/hqdefault.jpg"
+    },
     {
       "video_id": "ZmS_cCy2kjg",
       "channel": "SecurityWeekly",
@@ -349,14 +357,6 @@
       "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
       "published_at": "2026-12-03T17:59:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
-    },
-    {
-      "video_id": "TRp1TyHHvoI",
-      "channel": "LowLevelTV",
-      "title": "Did AI Just Crack Encryption?",
-      "link": "https://www.youtube.com/watch?v=TRp1TyHHvoI",
-      "published_at": "2026-12-03T17:16:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg"
     }
   ]
 }
