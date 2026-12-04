@@ -222,6 +222,13 @@
   #idle .emptyState { padding: 4px 4px 12px; text-align: left; font-size: 14px; }
   #tvCard { max-width: 1100px; }
   #tvCard .playerHeader .pname { color: #ff6b6b; }
+  .tvNav { display: flex; gap: 2px; flex-shrink: 0; }
+  .tvNav button {
+    background: #2b2f3a; color: #e6e6e6; border: none; border-radius: 4px;
+    width: 28px; height: 24px; cursor: pointer; font-size: 12px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .tvNav button:hover { background: #a970ff; }
   .tvResume {
     display: flex; align-items: center; justify-content: center;
     padding: 60px 12px; background: #000;
@@ -401,7 +408,7 @@
     recentHeading: document.getElementById('recentHeading'),
     recentBtn: document.getElementById('recentBtn')
   };
-  var RECENT_MAX = 20;
+  var RECENT_MAX = 40;
   var lastRecentKey = null;
   var videoEls = new Map();   // video_id -> { card, poster, playing }
 
@@ -797,7 +804,6 @@
 
     function next() {
       if (!live() || !idle.player) return;
-      // Skip videos live.json has since flagged as upcoming.
       for (var tries = 0; tries < list.length; tries++) {
         index = (index + 1) % list.length;
         if (!isUpcoming(list[index].video_id)) break;
@@ -806,6 +812,20 @@
       nowPlaying();
       armStall();
     }
+
+    function prev() {
+      if (!live() || !idle.player) return;
+      for (var tries = 0; tries < list.length; tries++) {
+        index = (index - 1 + list.length) % list.length;
+        if (!isUpcoming(list[index].video_id)) break;
+      }
+      idle.player.loadVideoById(list[index].video_id);
+      nowPlaying();
+      armStall();
+    }
+
+    idle.next = next;
+    idle.prev = prev;
   }
 
   function stopTv() {
@@ -836,9 +856,24 @@
       header.className = 'playerHeader';
       var pname = document.createElement('span');
       pname.className = 'pname';
+      var nav = document.createElement('div');
+      nav.className = 'tvNav';
+      var prevBtn = document.createElement('button');
+      prevBtn.type = 'button';
+      prevBtn.textContent = '◀';
+      prevBtn.title = 'Previous';
+      prevBtn.addEventListener('click', function () { if (idle.prev) idle.prev(); });
+      var nextBtn = document.createElement('button');
+      nextBtn.type = 'button';
+      nextBtn.textContent = '▶';
+      nextBtn.title = 'Next';
+      nextBtn.addEventListener('click', function () { if (idle.next) idle.next(); });
+      nav.appendChild(prevBtn);
+      nav.appendChild(nextBtn);
       var ptitle = document.createElement('span');
       ptitle.className = 'ptitle';
       header.appendChild(pname);
+      header.appendChild(nav);
       header.appendChild(ptitle);
       card.appendChild(header);
       idle.wrap.appendChild(card);
