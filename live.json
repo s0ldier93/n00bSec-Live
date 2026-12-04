@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:28:09Z",
+  "updated": "2026-12-04T04:38:06Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,15 @@
   ],
   "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "fq9zEgchwHo",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
+      "link": "https://www.youtube.com/watch?v=fq9zEgchwHo",
+      "published_at": "2026-12-04T04:16:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fq9zEgchwHo/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "pMLqnktENec",
       "channel": "BrakeSec",
@@ -164,14 +173,6 @@
       "link": "https://www.youtube.com/watch?v=CqiGzHSWJHY",
       "published_at": "2026-12-03T11:27:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CqiGzHSWJHY/hqdefault.jpg"
-    },
-    {
-      "video_id": "uiXqfa2FQdI",
-      "channel": "IC_null",
-      "title": "BANANA! | #zersiax on #Twitch",
-      "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
-      "published_at": "2026-12-03T11:08:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
     }
   ]
 }
