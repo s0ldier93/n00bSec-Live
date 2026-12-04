@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-04T01:49:38Z",
+  "updated": "2026-12-04T01:59:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 363
-    },
-    {
-      "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "moar gaming",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 18
+      "viewers": 359
     },
     {
       "platform": "twitch",
       "name": "HaxrByte",
       "title": "[LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
       "link": "https://twitch.tv/HaxrByte",
-      "viewers": 4
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -30,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 388,
+  "viewers_total": 372,
   "videos": [
     {
       "video_id": "pMLqnktENec",
