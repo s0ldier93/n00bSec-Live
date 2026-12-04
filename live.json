@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-04T07:58:07Z",
+  "updated": "2026-12-04T12:07:13Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "MGAkBnrAqmU",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 1 - Windows Events - Who's Home?",
+      "link": "https://www.youtube.com/watch?v=MGAkBnrAqmU",
+      "published_at": "2026-12-04T12:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MGAkBnrAqmU/hqdefault.jpg"
+    },
     {
       "video_id": "LNxIivK9WdY",
       "channel": "censoredHacker",
@@ -157,14 +165,6 @@
       "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
       "published_at": "2026-12-03T15:20:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
-    },
-    {
-      "video_id": "VCJ0tp95QVw",
-      "channel": "KeonBowman",
-      "title": "What Is Command Injection? | Web App Security #Shorts",
-      "link": "https://www.youtube.com/watch?v=VCJ0tp95QVw",
-      "published_at": "2026-12-03T14:52:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VCJ0tp95QVw/hqdefault.jpg"
     }
   ]
 }
