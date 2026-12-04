@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T21:23:26Z",
+  "updated": "2026-12-04T21:33:25Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 324
+      "viewers": 311
     },
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 12
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Pixel 7 Pro Battery and Screen Replacement",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 28
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 363,
+  "viewers_total": 351,
   "videos": [
     {
       "video_id": "y2CfG_8X3dU",
