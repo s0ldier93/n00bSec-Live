@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T23:23:25Z",
+  "updated": "2026-12-04T23:33:25Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 392
+      "viewers": 401
     },
     {
       "platform": "twitch",
@@ -16,13 +16,6 @@
       "viewers": 4
     },
     {
-      "platform": "twitch",
-      "name": "panekopanko",
-      "title": "pronouncing the letter e",
-      "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
-    },
-    {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
@@ -30,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 428,
+  "viewers_total": 406,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
