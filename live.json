@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-04T13:58:07Z",
+  "updated": "2026-12-04T14:07:52Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "cyber_insecurity",
+      "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
+      "link": "https://twitch.tv/cyber_insecurity",
+      "viewers": 6
+    },
+    {
+      "platform": "youtube",
+      "name": "Cyber_Insecurity",
+      "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
+      "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
+      "viewers": 1
+    },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 4's Top Cyber News NOW! - Ep 1301",
       "link": "https://www.youtube.com/watch?v=kaW1QoX1CbE",
-      "viewers": 369
+      "viewers": 303
     }
   ],
-  "viewers_total": 369,
+  "viewers_total": 310,
   "videos": [
+    {
+      "video_id": "6ih6SLPWevA",
+      "channel": "Cyber_Insecurity",
+      "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
+      "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
+      "published_at": "2026-12-04T14:03:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6ih6SLPWevA/hqdefault.jpg"
+    },
     {
       "video_id": "MGAkBnrAqmU",
       "channel": "TheShyHat",
@@ -165,14 +187,6 @@
       "link": "https://www.youtube.com/watch?v=QV5RuaBeoVw",
       "published_at": "2026-12-03T16:15:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QV5RuaBeoVw/hqdefault.jpg"
-    },
-    {
-      "video_id": "UaBrccdmUaA",
-      "channel": "TheLaluka",
-      "title": "Going Live Without Showing Your Face #shorts",
-      "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
-      "published_at": "2026-12-03T15:20:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
     }
   ]
 }
