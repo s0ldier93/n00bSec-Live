@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T00:29:37Z",
+  "updated": "2026-12-04T00:39:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "AI has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 362
+      "viewers": 354
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 14
+      "viewers": 15
     },
     {
       "platform": "twitch",
       "name": "pwncollege",
       "title": "CSE466 - Week 13 - Sandboxing",
       "link": "https://twitch.tv/pwncollege",
-      "viewers": 15
+      "viewers": 21
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 393,
+  "viewers_total": 394,
   "videos": [
     {
       "video_id": "mrbv8NKv2aY",
