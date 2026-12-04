@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:10:31Z",
+  "updated": "2026-12-04T02:11:43Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "HaxrByte",
       "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
       "link": "https://www.youtube.com/watch?v=E4I57ZkvLAE",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 380,
+  "viewers_total": 378,
   "videos": [
     {
       "video_id": "pMLqnktENec",
