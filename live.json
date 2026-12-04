@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-04T05:08:08Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "freshforensics",
-      "title": "\ud83d\udc09 Android Hacking LIVE! Exploiting Vulnerable Apps with Kali Linux",
-      "link": "https://twitch.tv/freshforensics",
-      "viewers": 4
-    }
-  ],
-  "viewers_total": 4,
+  "updated": "2026-12-04T05:18:07Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "uyAmVjrq86g",
