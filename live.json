@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T20:23:24Z",
+  "updated": "2026-12-04T20:33:26Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 282
+      "viewers": 281
     },
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 12
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Pixel 7 Pro Battery and Screen Replacement",
       "link": "https://twitch.tv/msec",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 34
     },
     {
       "platform": "youtube",
@@ -37,8 +37,17 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 326,
+  "viewers_total": 327,
   "videos": [
+    {
+      "video_id": "y2CfG_8X3dU",
+      "channel": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
+      "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
+      "published_at": "2026-12-04T20:26:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y2CfG_8X3dU/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "CB2IgJxjsL4",
       "channel": "MSec",
@@ -354,14 +363,6 @@
       "link": "https://www.youtube.com/watch?v=DdzfwdAxvqo",
       "published_at": "2026-12-03T12:00:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DdzfwdAxvqo/hqdefault.jpg"
-    },
-    {
-      "video_id": "CqiGzHSWJHY",
-      "channel": "IC_null",
-      "title": "This is not how I remember Buzz reacting :-O | #zersiax on #Twitch",
-      "link": "https://www.youtube.com/watch?v=CqiGzHSWJHY",
-      "published_at": "2026-12-03T11:27:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CqiGzHSWJHY/hqdefault.jpg"
     }
   ]
 }
