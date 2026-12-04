@@ -1,23 +1,40 @@
 {
-  "updated": "2026-12-04T18:58:07Z",
+  "updated": "2026-12-04T19:08:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 131
+      "viewers": 169
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 42
+      "viewers": 35
     }
   ],
-  "viewers_total": 173,
+  "viewers_total": 204,
   "videos": [
+    {
+      "video_id": "7a0Zb9g1BvA",
+      "channel": "mbcrump",
+      "title": "PS5 14.40 Update: Stay on Lower Firmware",
+      "link": "https://www.youtube.com/watch?v=7a0Zb9g1BvA",
+      "published_at": "2026-12-04T19:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7a0Zb9g1BvA/hqdefault.jpg"
+    },
+    {
+      "video_id": "OGZSFD267X4",
+      "channel": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
+      "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
+      "published_at": "2026-12-04T18:56:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OGZSFD267X4/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "4AwTrrUzEvg",
       "channel": "Hackavis",
@@ -162,22 +179,6 @@
       "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
       "published_at": "2026-12-04T00:07:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
-    },
-    {
-      "video_id": "6Oyeme96bTo",
-      "channel": "BrakeSec",
-      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
-      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
-      "published_at": "2026-12-03T23:30:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6Oyeme96bTo/hqdefault.jpg"
-    },
-    {
-      "video_id": "b6PIeKlZUH4",
-      "channel": "mbcrump",
-      "title": "PlayStation Homebrew News (PS5 14.40, PS4 14.04 & Kstuff-NG 1.03)",
-      "link": "https://www.youtube.com/watch?v=b6PIeKlZUH4",
-      "published_at": "2026-12-03T23:11:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b6PIeKlZUH4/hqdefault.jpg"
     }
   ]
 }
