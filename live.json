@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:59:37Z",
+  "updated": "2026-12-04T01:09:04Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,17 @@
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 14
+      "viewers": 15
+    },
+    {
+      "platform": "youtube",
+      "name": "HaxrByte",
+      "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (3 Dec 2026)",
+      "link": "https://www.youtube.com/watch?v=E4I57ZkvLAE",
+      "viewers": 1
     }
   ],
-  "viewers_total": 383,
+  "viewers_total": 385,
   "videos": [
     {
       "video_id": "pMLqnktENec",
