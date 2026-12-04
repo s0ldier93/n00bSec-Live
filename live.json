@@ -1,30 +1,46 @@
 {
-  "updated": "2026-12-04T15:18:09Z",
+  "updated": "2026-12-04T15:28:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 49
+      "viewers": 40
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 12
+      "viewers": 24
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
-      "viewers": 7
+      "viewers": 6
     }
   ],
-  "viewers_total": 68,
+  "viewers_total": 70,
   "videos": [
+    {
+      "video_id": "k771zwBSACM",
+      "channel": "ElPinguinoDeMario",
+      "title": "\u00bfCu\u00e1nto se COBRA realmente en CIBERSEGURIDAD?",
+      "link": "https://www.youtube.com/watch?v=k771zwBSACM",
+      "published_at": "2026-12-04T15:21:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/k771zwBSACM/hqdefault.jpg"
+    },
+    {
+      "video_id": "KQuBjW5uKWc",
+      "channel": "Critical_Thinking",
+      "title": "Do what the hackbots avoid and you'll beat them",
+      "link": "https://www.youtube.com/watch?v=KQuBjW5uKWc",
+      "published_at": "2026-12-04T15:15:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KQuBjW5uKWc/hqdefault.jpg"
+    },
     {
       "video_id": "8b7gmmOTI24",
       "channel": "CyberWarriorStudios",
@@ -171,22 +187,6 @@
       "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
       "published_at": "2026-12-03T17:59:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
-    },
-    {
-      "video_id": "TRp1TyHHvoI",
-      "channel": "LowLevelTV",
-      "title": "Did AI Just Crack Encryption?",
-      "link": "https://www.youtube.com/watch?v=TRp1TyHHvoI",
-      "published_at": "2026-12-03T17:16:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg"
-    },
-    {
-      "video_id": "Cn9uF_iv9BI",
-      "channel": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
-      "link": "https://www.youtube.com/watch?v=Cn9uF_iv9BI",
-      "published_at": "2026-12-03T17:10:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Cn9uF_iv9BI/hqdefault.jpg"
     }
   ]
 }
