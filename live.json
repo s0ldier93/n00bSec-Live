@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:49:38Z",
+  "updated": "2026-12-04T00:59:03Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,20 @@
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
-    },
-    {
-      "platform": "youtube",
-      "name": "BrakeSec",
-      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
-      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
-      "viewers": 1
+      "viewers": 14
     }
   ],
-  "viewers_total": 375,
+  "viewers_total": 376,
   "videos": [
+    {
+      "video_id": "pMLqnktENec",
+      "channel": "BrakeSec",
+      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
+      "link": "https://www.youtube.com/watch?v=pMLqnktENec",
+      "published_at": "2026-12-04T00:53:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pMLqnktENec/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "mrbv8NKv2aY",
       "channel": "InvokeReversing",
@@ -177,14 +179,6 @@
       "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
       "published_at": "2026-12-03T11:08:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
-    },
-    {
-      "video_id": "IOv-4OipdBg",
-      "channel": "NahamSec",
-      "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
-      "link": "https://www.youtube.com/watch?v=IOv-4OipdBg",
-      "published_at": "2026-12-03T11:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IOv-4OipdBg/hqdefault.jpg"
     }
   ]
 }
