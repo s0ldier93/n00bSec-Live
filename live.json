@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-04T16:38:08Z",
+  "updated": "2026-12-04T16:48:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
+      "viewers": 32
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 35,
   "videos": [
     {
       "video_id": "K1zaGRQXw8E",
