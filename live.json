@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-04T21:53:26Z",
+  "updated": "2026-12-04T22:03:26Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 313
+      "viewers": 328
     },
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 10
+      "viewers": 12
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Pixel 7 Pro Battery and Screen Replacement",
       "link": "https://twitch.tv/msec",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -37,8 +37,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 355,
+  "viewers_total": 374,
   "videos": [
+    {
+      "video_id": "6qKF-SKdDu0",
+      "channel": "pebl3",
+      "title": "A power cut in Ghana left one server untouched. A shipping company rebuilt from it.",
+      "link": "https://www.youtube.com/watch?v=6qKF-SKdDu0",
+      "published_at": "2026-12-04T22:01:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6qKF-SKdDu0/hqdefault.jpg"
+    },
     {
       "video_id": "y2CfG_8X3dU",
       "channel": "TheShyHat",
@@ -355,14 +363,6 @@
       "link": "https://www.youtube.com/watch?v=VCJ0tp95QVw",
       "published_at": "2026-12-03T14:52:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VCJ0tp95QVw/hqdefault.jpg"
-    },
-    {
-      "video_id": "DdzfwdAxvqo",
-      "channel": "TheShyHat",
-      "title": "Hack The Web - Characters - Machine Translation Tools - Easy Challenges",
-      "link": "https://www.youtube.com/watch?v=DdzfwdAxvqo",
-      "published_at": "2026-12-03T12:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DdzfwdAxvqo/hqdefault.jpg"
     }
   ]
 }
