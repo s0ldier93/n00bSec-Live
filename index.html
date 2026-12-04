@@ -655,26 +655,32 @@
     }
 
     var count = shownStreams.length;
+    var vids = tvVideos();
+    if (streams.length > 0 && vids.length > 0) count++;
     var cols = 1;
     if (count > 4) cols = 3;
     else if (count > 1) cols = 2;
     els.grid.style.gridTemplateColumns = 'repeat(' + cols + ', 1fr)';
     els.grid.classList.toggle('hasLive', streams.length > 0);
 
-    if (streams.length) {
-      if (idle) { if (idle.player) { try { idle.player.destroy(); } catch (e) {} } idle.wrap.remove(); idle = null; }
-    } else {
-      renderIdle(tvVideos());
-    }
+    renderIdle(vids, streams.length > 0);
   }
 
-  /* ---- Idle TV: nobody live -> play the recent uploads as one auto-advancing playlist ----
-     Built once per idle period (not on every poll) so playback isn't restarted. Starts muted
+  /* ---- n00bSec TV: auto-play recent uploads (always, even when someone is live) ----
+     Built once and kept running across poll cycles so playback isn't restarted. Starts muted
      because browsers block unmuted autoplay; the YouTube player's own button unmutes it.
      Clicking a recent-upload pane stops the TV; "Resume" restarts it from the newest upload. */
   var idle = null;   // { wrap, msg, card, body, playing }
 
-  function renderIdle(videos) {
+  function renderIdle(videos, hasLive) {
+    if (hasLive && !videos.length) {
+      if (idle) {
+        if (idle.player) { try { idle.player.destroy(); } catch (e) {} }
+        idle.wrap.remove();
+        idle = null;
+      }
+      return;
+    }
     if (!idle) {
       var wrap = document.createElement('div');
       wrap.id = 'idle';
@@ -685,8 +691,17 @@
       idle = { wrap: wrap, msg: msg, card: null, body: null, playing: false };
     }
     if (videos.length && !idle.card) startTv(videos);
-    idle.msg.textContent = 'Nobody is live right now. This page checks back every minute.'
-      + (videos.length ? ' Meanwhile, n00bSec TV is playing the latest uploads (unmute in the player).' : '');
+    if (hasLive) {
+      idle.wrap.style.gridColumn = 'auto';
+      idle.msg.style.display = 'none';
+      if (idle.card) idle.card.style.maxWidth = '';
+    } else {
+      idle.wrap.style.gridColumn = '';
+      idle.msg.style.display = '';
+      if (idle.card) idle.card.style.maxWidth = '';
+      idle.msg.textContent = 'Nobody is live right now. This page checks back every minute.'
+        + (videos.length ? ' Meanwhile, n00bSec TV is playing the latest uploads (unmute in the player).' : '');
+    }
     if (!videos.length && idle.card) {
       if (idle.player) { try { idle.player.destroy(); } catch (e) {} idle.player = null; }
       idle.session = null; idle.card.remove(); idle.card = null; idle.body = null; idle.playing = false;
