@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-04T19:08:08Z",
+  "updated": "2026-12-04T19:18:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 169
+      "viewers": 204
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
+      "viewers": 37
     }
   ],
-  "viewers_total": 204,
+  "viewers_total": 241,
   "videos": [
+    {
+      "video_id": "fe5p8OwNa7s",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
+      "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
+      "published_at": "2026-12-04T19:07:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fe5p8OwNa7s/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "7a0Zb9g1BvA",
       "channel": "mbcrump",
@@ -171,14 +180,6 @@
       "published_at": "2026-12-04T00:53:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pMLqnktENec/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "mrbv8NKv2aY",
-      "channel": "InvokeReversing",
-      "title": "x64 Pointer and Base64 Analysis in Binary Ninja (AMBT Course Preview)",
-      "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
-      "published_at": "2026-12-04T00:07:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
     }
   ]
 }
