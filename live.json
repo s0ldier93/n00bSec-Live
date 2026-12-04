@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:00:12Z",
+  "updated": "2026-12-04T20:02:57Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 36
+      "viewers": 39
     }
   ],
-  "viewers_total": 304,
+  "viewers_total": 310,
   "videos": [
     {
       "video_id": "fe5p8OwNa7s",
@@ -187,6 +187,167 @@
       "published_at": "2026-12-04T00:53:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pMLqnktENec/hqdefault.jpg",
       "upcoming": true
+    },
+    {
+      "video_id": "mrbv8NKv2aY",
+      "channel": "InvokeReversing",
+      "title": "x64 Pointer and Base64 Analysis in Binary Ninja (AMBT Course Preview)",
+      "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
+      "published_at": "2026-12-04T00:07:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
+    },
+    {
+      "video_id": "6Oyeme96bTo",
+      "channel": "BrakeSec",
+      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
+      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
+      "published_at": "2026-12-03T23:30:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6Oyeme96bTo/hqdefault.jpg"
+    },
+    {
+      "video_id": "b6PIeKlZUH4",
+      "channel": "mbcrump",
+      "title": "PlayStation Homebrew News (PS5 14.40, PS4 14.04 & Kstuff-NG 1.03)",
+      "link": "https://www.youtube.com/watch?v=b6PIeKlZUH4",
+      "published_at": "2026-12-03T23:11:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b6PIeKlZUH4/hqdefault.jpg"
+    },
+    {
+      "video_id": "Lj27muUAkPU",
+      "channel": "SecurityWeekly",
+      "title": "How AI Turns Code Fixes Into Detection",
+      "link": "https://www.youtube.com/watch?v=Lj27muUAkPU",
+      "published_at": "2026-12-03T23:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Lj27muUAkPU/hqdefault.jpg"
+    },
+    {
+      "video_id": "bCdA5C-guOo",
+      "channel": "gerald_auger_simplycyber",
+      "title": "One Reorg Away: What a Layoff Taught Cyber's Security Awareness Guy",
+      "link": "https://www.youtube.com/watch?v=bCdA5C-guOo",
+      "published_at": "2026-12-03T22:28:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bCdA5C-guOo/hqdefault.jpg",
+      "upcoming": true
+    },
+    {
+      "video_id": "VYYHeUGHrXU",
+      "channel": "pebl3",
+      "title": "Spies inside nine US agencies were caught by one extra phone.",
+      "link": "https://www.youtube.com/watch?v=VYYHeUGHrXU",
+      "published_at": "2026-12-03T22:02:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VYYHeUGHrXU/hqdefault.jpg"
+    },
+    {
+      "video_id": "e1DWzotedt0",
+      "channel": "SecurityWeekly",
+      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
+      "link": "https://www.youtube.com/watch?v=e1DWzotedt0",
+      "published_at": "2026-12-03T22:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
+    },
+    {
+      "video_id": "ww2lD09auEI",
+      "channel": "antisyphon",
+      "title": "What in the Actual Cyber?! 2026 in Review | Free Virtual Summit",
+      "link": "https://www.youtube.com/watch?v=ww2lD09auEI",
+      "published_at": "2026-12-03T20:19:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ww2lD09auEI/hqdefault.jpg"
+    },
+    {
+      "video_id": "s27egy3B8U0",
+      "channel": "Hackavis",
+      "title": "Hacer OSINT no es ilegal: una web gratis para empezar",
+      "link": "https://www.youtube.com/watch?v=s27egy3B8U0",
+      "published_at": "2026-12-03T18:07:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s27egy3B8U0/hqdefault.jpg"
+    },
+    {
+      "video_id": "KGXZaHc6qd8",
+      "channel": "CyberWarriorStudios",
+      "title": "What's Your Purpose? (Not Your Goals) \u26a1 Thor's Day #Shorts",
+      "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
+      "published_at": "2026-12-03T17:59:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
+    },
+    {
+      "video_id": "TRp1TyHHvoI",
+      "channel": "LowLevelTV",
+      "title": "Did AI Just Crack Encryption?",
+      "link": "https://www.youtube.com/watch?v=TRp1TyHHvoI",
+      "published_at": "2026-12-03T17:16:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TRp1TyHHvoI/hqdefault.jpg"
+    },
+    {
+      "video_id": "Cn9uF_iv9BI",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
+      "link": "https://www.youtube.com/watch?v=Cn9uF_iv9BI",
+      "published_at": "2026-12-03T17:10:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Cn9uF_iv9BI/hqdefault.jpg"
+    },
+    {
+      "video_id": "lkZrIbjTyok",
+      "channel": "Cyber_Insecurity",
+      "title": "Self-hosting keeps your data in your building",
+      "link": "https://www.youtube.com/watch?v=lkZrIbjTyok",
+      "published_at": "2026-12-03T16:59:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lkZrIbjTyok/hqdefault.jpg"
+    },
+    {
+      "video_id": "QV5RuaBeoVw",
+      "channel": "Critical_Thinking",
+      "title": "Capturing flags with only a phone and AI",
+      "link": "https://www.youtube.com/watch?v=QV5RuaBeoVw",
+      "published_at": "2026-12-03T16:15:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QV5RuaBeoVw/hqdefault.jpg"
+    },
+    {
+      "video_id": "UaBrccdmUaA",
+      "channel": "TheLaluka",
+      "title": "Going Live Without Showing Your Face #shorts",
+      "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
+      "published_at": "2026-12-03T15:20:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
+    },
+    {
+      "video_id": "VCJ0tp95QVw",
+      "channel": "KeonBowman",
+      "title": "What Is Command Injection? | Web App Security #Shorts",
+      "link": "https://www.youtube.com/watch?v=VCJ0tp95QVw",
+      "published_at": "2026-12-03T14:52:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VCJ0tp95QVw/hqdefault.jpg"
+    },
+    {
+      "video_id": "DdzfwdAxvqo",
+      "channel": "TheShyHat",
+      "title": "Hack The Web - Characters - Machine Translation Tools - Easy Challenges",
+      "link": "https://www.youtube.com/watch?v=DdzfwdAxvqo",
+      "published_at": "2026-12-03T12:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DdzfwdAxvqo/hqdefault.jpg"
+    },
+    {
+      "video_id": "CqiGzHSWJHY",
+      "channel": "IC_null",
+      "title": "This is not how I remember Buzz reacting :-O | #zersiax on #Twitch",
+      "link": "https://www.youtube.com/watch?v=CqiGzHSWJHY",
+      "published_at": "2026-12-03T11:27:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CqiGzHSWJHY/hqdefault.jpg"
+    },
+    {
+      "video_id": "uiXqfa2FQdI",
+      "channel": "IC_null",
+      "title": "BANANA! | #zersiax on #Twitch",
+      "link": "https://www.youtube.com/watch?v=uiXqfa2FQdI",
+      "published_at": "2026-12-03T11:08:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uiXqfa2FQdI/hqdefault.jpg"
+    },
+    {
+      "video_id": "IOv-4OipdBg",
+      "channel": "NahamSec",
+      "title": "Critical Thinking Podcast Live at Prompt2Pwn | Episode 203 #NahamCon2026",
+      "link": "https://www.youtube.com/watch?v=IOv-4OipdBg",
+      "published_at": "2026-12-03T11:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IOv-4OipdBg/hqdefault.jpg"
     }
   ]
 }
