@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-04T22:32:53Z",
+  "updated": "2026-12-04T22:33:25Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 345
+      "viewers": 330
     },
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "Orwell - We are the state and we are watching YOU",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 12
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 38
+      "viewers": 41
     }
   ],
-  "viewers_total": 395,
+  "viewers_total": 382,
   "videos": [
     {
       "video_id": "6qKF-SKdDu0",
