@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-04T02:06:36Z",
+  "updated": "2026-12-04T02:07:07Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 359
+      "viewers": 353
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udc09 Android Hacking LIVE! Exploiting Vulnerable Apps with Kali Linux",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -23,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 372,
+  "viewers_total": 367,
   "videos": [
     {
       "video_id": "pMLqnktENec",
