@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-04T15:28:08Z",
+  "updated": "2026-12-04T15:38:07Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 40
+      "viewers": 49
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 32
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
-      "viewers": 6
+      "viewers": 9
     }
   ],
-  "viewers_total": 70,
+  "viewers_total": 90,
   "videos": [
     {
       "video_id": "k771zwBSACM",
