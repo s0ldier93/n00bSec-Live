@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T22:03:26Z",
+  "updated": "2026-12-04T22:13:26Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 328
+      "viewers": 339
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "msec",
       "title": "Pixel 7 Pro Battery and Screen Replacement",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
+      "viewers": 40
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 374,
+  "viewers_total": 393,
   "videos": [
     {
       "video_id": "6qKF-SKdDu0",
@@ -46,6 +46,14 @@
       "link": "https://www.youtube.com/watch?v=6qKF-SKdDu0",
       "published_at": "2026-12-04T22:01:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6qKF-SKdDu0/hqdefault.jpg"
+    },
+    {
+      "video_id": "h05HdvPCmHI",
+      "channel": "SecurityWeekly",
+      "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
+      "link": "https://www.youtube.com/watch?v=h05HdvPCmHI",
+      "published_at": "2026-12-04T22:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/h05HdvPCmHI/hqdefault.jpg"
     },
     {
       "video_id": "y2CfG_8X3dU",
@@ -355,14 +363,6 @@
       "link": "https://www.youtube.com/watch?v=UaBrccdmUaA",
       "published_at": "2026-12-03T15:20:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UaBrccdmUaA/hqdefault.jpg"
-    },
-    {
-      "video_id": "VCJ0tp95QVw",
-      "channel": "KeonBowman",
-      "title": "What Is Command Injection? | Web App Security #Shorts",
-      "link": "https://www.youtube.com/watch?v=VCJ0tp95QVw",
-      "published_at": "2026-12-03T14:52:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VCJ0tp95QVw/hqdefault.jpg"
     }
   ]
 }
