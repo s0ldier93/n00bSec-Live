@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T19:44:53Z",
+  "updated": "2026-12-04T19:49:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 37
+      "viewers": 42
     }
   ],
-  "viewers_total": 292,
+  "viewers_total": 297,
   "videos": [
     {
       "video_id": "fe5p8OwNa7s",
