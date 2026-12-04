@@ -1,23 +1,45 @@
 {
-  "updated": "2026-12-04T17:08:09Z",
+  "updated": "2026-12-04T17:17:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS [In Focus] | Crypto Dumpster Fire. What Do We Do Now?",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 8
+    },
+    {
+      "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
+      "viewers": 40
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
+      "link": "https://www.youtube.com/watch?v=ZY2u4ZO2zxQ",
       "viewers": 34
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 86,
   "videos": [
+    {
+      "video_id": "ZY2u4ZO2zxQ",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
+      "link": "https://www.youtube.com/watch?v=ZY2u4ZO2zxQ",
+      "published_at": "2026-12-04T17:07:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZY2u4ZO2zxQ/hqdefault.jpg"
+    },
     {
       "video_id": "2SHzlS_ers0",
       "channel": "CyberWarriorStudios",
@@ -25,6 +47,14 @@
       "link": "https://www.youtube.com/watch?v=2SHzlS_ers0",
       "published_at": "2026-12-04T17:06:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2SHzlS_ers0/hqdefault.jpg"
+    },
+    {
+      "video_id": "REOPaoRy9uk",
+      "channel": "Cyber_Insecurity",
+      "title": "No US open-weight models. Four labs own AI.",
+      "link": "https://www.youtube.com/watch?v=REOPaoRy9uk",
+      "published_at": "2026-12-04T17:02:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/REOPaoRy9uk/hqdefault.jpg"
     },
     {
       "video_id": "GX-jicl6zig",
@@ -164,22 +194,6 @@
       "published_at": "2026-12-03T22:28:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bCdA5C-guOo/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "VYYHeUGHrXU",
-      "channel": "pebl3",
-      "title": "Spies inside nine US agencies were caught by one extra phone.",
-      "link": "https://www.youtube.com/watch?v=VYYHeUGHrXU",
-      "published_at": "2026-12-03T22:02:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VYYHeUGHrXU/hqdefault.jpg"
-    },
-    {
-      "video_id": "e1DWzotedt0",
-      "channel": "SecurityWeekly",
-      "title": "Theoretically We Are All Safe (or in Danger) - PSW #955",
-      "link": "https://www.youtube.com/watch?v=e1DWzotedt0",
-      "published_at": "2026-12-03T22:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
     }
   ]
 }
