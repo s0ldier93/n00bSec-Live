@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:23:25Z",
+  "updated": "2026-12-04T22:32:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,27 +17,13 @@
     },
     {
       "platform": "twitch",
-      "name": "msec",
-      "title": "Pixel 7 Pro Battery and Screen Replacement",
-      "link": "https://twitch.tv/msec",
-      "viewers": 1
-    },
-    {
-      "platform": "twitch",
       "name": "panekopanko",
       "title": "whispering for no reason at all",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 38
-    },
-    {
-      "platform": "youtube",
-      "name": "MSec",
-      "title": "Pixel 7 Pro Battery and Screen Replacement",
-      "link": "https://www.youtube.com/watch?v=CB2IgJxjsL4",
-      "viewers": 1
     }
   ],
-  "viewers_total": 397,
+  "viewers_total": 395,
   "videos": [
     {
       "video_id": "6qKF-SKdDu0",
