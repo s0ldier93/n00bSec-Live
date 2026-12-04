@@ -1,30 +1,31 @@
 {
-  "updated": "2026-12-04T14:58:08Z",
+  "updated": "2026-12-04T15:07:48Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 55
+      "viewers": 56
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "Chaos Week: 'AI Did It' Is the New 'Sophisticated Actor'",
       "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
-      "viewers": 6
-    },
-    {
-      "platform": "youtube",
-      "name": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 4's Top Cyber News NOW! - Ep 1301",
-      "link": "https://www.youtube.com/watch?v=kaW1QoX1CbE",
-      "viewers": 278
+      "viewers": 3
     }
   ],
-  "viewers_total": 339,
+  "viewers_total": 59,
   "videos": [
+    {
+      "video_id": "8b7gmmOTI24",
+      "channel": "CyberWarriorStudios",
+      "title": "What's Your Morning Routine? Discipline Starts at Sunrise \u2600\ufe0f #Shorts",
+      "link": "https://www.youtube.com/watch?v=8b7gmmOTI24",
+      "published_at": "2026-12-04T15:04:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8b7gmmOTI24/hqdefault.jpg"
+    },
     {
       "video_id": "6ih6SLPWevA",
       "channel": "Cyber_Insecurity",
@@ -179,14 +180,6 @@
       "link": "https://www.youtube.com/watch?v=lkZrIbjTyok",
       "published_at": "2026-12-03T16:59:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lkZrIbjTyok/hqdefault.jpg"
-    },
-    {
-      "video_id": "QV5RuaBeoVw",
-      "channel": "Critical_Thinking",
-      "title": "Capturing flags with only a phone and AI",
-      "link": "https://www.youtube.com/watch?v=QV5RuaBeoVw",
-      "published_at": "2026-12-03T16:15:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QV5RuaBeoVw/hqdefault.jpg"
     }
   ]
 }
