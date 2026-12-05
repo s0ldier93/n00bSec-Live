@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-05T16:18:38Z",
+  "updated": "2026-12-05T16:28:38Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "ej_sa",
+      "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
+      "link": "https://twitch.tv/ej_sa",
+      "viewers": 126
+    },
     {
       "platform": "twitch",
       "name": "panekopanko",
@@ -9,8 +16,17 @@
       "viewers": 23
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 149,
   "videos": [
+    {
+      "video_id": "Caf5KQHkOtk",
+      "channel": "blacksincybersecurity",
+      "title": "Cloud Security and DevSecOps w/ Damien Burks - BIC Podcast Ep. #31",
+      "link": "https://www.youtube.com/watch?v=Caf5KQHkOtk",
+      "published_at": "2026-12-05T16:20:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Caf5KQHkOtk/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "FHoyQ4PRPxI",
       "channel": "blacksincybersecurity",
@@ -327,14 +343,6 @@
       "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
       "published_at": "2026-12-04T00:07:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
-    },
-    {
-      "video_id": "6Oyeme96bTo",
-      "channel": "BrakeSec",
-      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
-      "link": "https://www.youtube.com/watch?v=6Oyeme96bTo",
-      "published_at": "2026-12-03T23:30:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6Oyeme96bTo/hqdefault.jpg"
     }
   ]
 }
