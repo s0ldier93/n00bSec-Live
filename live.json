@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-05T16:48:39Z",
+  "updated": "2026-12-05T16:58:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 291
+      "viewers": 329
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "[Captain's Orders, Spread Hope] LETHAL COMPANY",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 22
+      "viewers": 24
     }
   ],
-  "viewers_total": 313,
+  "viewers_total": 353,
   "videos": [
     {
       "video_id": "Caf5KQHkOtk",
