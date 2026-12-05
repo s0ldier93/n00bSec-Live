@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:33:25Z",
+  "updated": "2026-12-05T01:43:26Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,7 @@
       "name": "cybertechvibes",
       "title": "December Backlog Buster!  Merry Christmas ya filthy animals!!",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "ej_sa",
-      "title": "NSF - THE FLAME TRENCH! 12/4/26",
-      "link": "https://twitch.tv/ej_sa",
-      "viewers": 373
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -30,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 376,
+  "viewers_total": 4,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
