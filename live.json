@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05T05:32:37Z",
+  "updated": "2026-12-05T05:42:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "we racing!  join up!",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "SPACE Extended Play 14 | ty: @rayderull",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 24
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 18
+      "viewers": 16
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 43,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
@@ -343,20 +343,20 @@
       "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
     },
     {
+      "video_id": "A1fUKz8eUJg",
+      "channel": "hadzah_fr",
+      "title": "HadTheBox - Absolute (cinema) - Insane Active Directory",
+      "link": "https://www.youtube.com/watch?v=A1fUKz8eUJg",
+      "published_at": "2026-12-03T20:41:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A1fUKz8eUJg/hqdefault.jpg"
+    },
+    {
       "video_id": "ww2lD09auEI",
       "channel": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review | Free Virtual Summit",
       "link": "https://www.youtube.com/watch?v=ww2lD09auEI",
       "published_at": "2026-12-03T20:19:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ww2lD09auEI/hqdefault.jpg"
-    },
-    {
-      "video_id": "s27egy3B8U0",
-      "channel": "Hackavis",
-      "title": "Hacer OSINT no es ilegal: una web gratis para empezar",
-      "link": "https://www.youtube.com/watch?v=s27egy3B8U0",
-      "published_at": "2026-12-03T18:07:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s27egy3B8U0/hqdefault.jpg"
     }
   ]
 }
