@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T17:08:38Z",
+  "updated": "2026-12-05T17:18:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 394
+      "viewers": 410
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 17
     }
   ],
-  "viewers_total": 411,
+  "viewers_total": 427,
   "videos": [
     {
       "video_id": "9r_IORjlBdE",
