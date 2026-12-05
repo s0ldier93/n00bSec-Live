@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T23:08:38Z",
+  "updated": "2026-12-05T23:18:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 393
+      "viewers": 375
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 398,
+  "viewers_total": 383,
   "videos": [
     {
       "video_id": "pOkZyX7F-kI",
