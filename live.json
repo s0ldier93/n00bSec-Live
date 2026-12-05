@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T21:48:37Z",
+  "updated": "2026-12-05T21:58:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 356
+      "viewers": 347
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hacking [Aragog Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 42
+      "viewers": 33
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 404,
+  "viewers_total": 386,
   "videos": [
     {
       "video_id": "No-kW6_kmLI",
