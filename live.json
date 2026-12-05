@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T03:52:38Z",
+  "updated": "2026-12-05T04:02:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 6
+      "viewers": 8
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 38,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
