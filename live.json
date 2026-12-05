@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T04:52:38Z",
+  "updated": "2026-12-05T05:02:39Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "we racing!  join up!",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -17,20 +17,27 @@
     },
     {
       "platform": "twitch",
+      "name": "goproflowyo",
+      "title": "SPACE Extended Play 14",
+      "link": "https://twitch.tv/goproflowyo",
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 20
+      "viewers": 14
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
