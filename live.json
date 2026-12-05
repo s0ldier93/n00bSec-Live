@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:08:38Z",
+  "updated": "2026-12-05T21:18:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,45 +13,38 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 32
+      "viewers": 33
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hacking [Reactor Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 5
-    },
-    {
-      "platform": "twitch",
-      "name": "topklean",
-      "title": "fibre cass\u00e9e, live test en 5G",
-      "link": "https://twitch.tv/topklean",
-      "viewers": 51
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "viewers": 61
+      "viewers": 51
     },
     {
       "platform": "youtube",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 520,
+  "viewers_total": 454,
   "videos": [
     {
       "video_id": "No-kW6_kmLI",
