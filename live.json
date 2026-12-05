@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:23:25Z",
+  "updated": "2026-12-05T00:33:26Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,17 +20,17 @@
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 422
+      "viewers": 431
     },
     {
       "platform": "youtube",
       "name": "CyberWarriorStudios",
       "title": "Hacking for Everyone: Internal Pentesting Explained with Mark Wharton | Security Happy Hour",
       "link": "https://www.youtube.com/watch?v=costr8WewGw",
-      "viewers": 5
+      "viewers": 9
     }
   ],
-  "viewers_total": 428,
+  "viewers_total": 441,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
