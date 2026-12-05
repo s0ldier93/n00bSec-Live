@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-05T15:58:38Z",
+  "updated": "2026-12-05T16:08:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "[Captain's Orders, Spread Hope] cramming before the exam",
+      "title": "[Captain's Orders, Spread Hope] LETHAL COMPANY",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 23
     }
   ],
   "viewers_total": 23,
   "videos": [
+    {
+      "video_id": "Q4fag_XOR_g",
+      "channel": "CyberWarriorStudios",
+      "title": "Title: If Your System Crashes During a Pen Test, Fix It \ud83d\udca5 #shorts",
+      "link": "https://www.youtube.com/watch?v=Q4fag_XOR_g",
+      "published_at": "2026-12-05T15:58:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Q4fag_XOR_g/hqdefault.jpg"
+    },
     {
       "video_id": "rI9NxqZYffE",
       "channel": "ippsec",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=b6PIeKlZUH4",
       "published_at": "2026-12-03T23:11:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/b6PIeKlZUH4/hqdefault.jpg"
-    },
-    {
-      "video_id": "Lj27muUAkPU",
-      "channel": "SecurityWeekly",
-      "title": "How AI Turns Code Fixes Into Detection",
-      "link": "https://www.youtube.com/watch?v=Lj27muUAkPU",
-      "published_at": "2026-12-03T23:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Lj27muUAkPU/hqdefault.jpg"
     }
   ]
 }
