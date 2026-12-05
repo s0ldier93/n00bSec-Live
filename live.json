@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:08:38Z",
+  "updated": "2026-12-05T19:18:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,14 +10,44 @@
     },
     {
       "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 6
+    },
+    {
+      "platform": "twitch",
       "name": "panekopanko",
       "title": "updating linux any%",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 15
+      "viewers": 12
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
+      "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
+      "viewers": 29
     }
   ],
-  "viewers_total": 470,
+  "viewers_total": 502,
   "videos": [
+    {
+      "video_id": "Y7wvh5kX-ks",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
+      "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
+      "published_at": "2026-12-05T19:08:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y7wvh5kX-ks/hqdefault.jpg"
+    },
+    {
+      "video_id": "8ZUc6r2UTz8",
+      "channel": "mbcrump",
+      "title": "PS4 14.04 Update and Kernel-Dumping Claim",
+      "link": "https://www.youtube.com/watch?v=8ZUc6r2UTz8",
+      "published_at": "2026-12-05T19:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8ZUc6r2UTz8/hqdefault.jpg"
+    },
     {
       "video_id": "QEmAAYN31p8",
       "channel": "Hackavis",
@@ -145,8 +175,7 @@
       "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
       "link": "https://www.youtube.com/watch?v=5EVvJjiAAu8",
       "published_at": "2026-12-04T22:39:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5EVvJjiAAu8/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/5EVvJjiAAu8/hqdefault.jpg"
     },
     {
       "video_id": "uDMHZ0X3eDU",
@@ -326,22 +355,6 @@
       "link": "https://www.youtube.com/watch?v=MGAkBnrAqmU",
       "published_at": "2026-12-04T12:00:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MGAkBnrAqmU/hqdefault.jpg"
-    },
-    {
-      "video_id": "LNxIivK9WdY",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2014 Day 2: Key Under the Mat",
-      "link": "https://www.youtube.com/watch?v=LNxIivK9WdY",
-      "published_at": "2026-12-04T05:42:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LNxIivK9WdY/hqdefault.jpg"
-    },
-    {
-      "video_id": "uyAmVjrq86g",
-      "channel": "0xTib3rius",
-      "title": "Hack Smarter Christmas! - Day 4 (Hunter)",
-      "link": "https://www.youtube.com/watch?v=uyAmVjrq86g",
-      "published_at": "2026-12-04T05:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uyAmVjrq86g/hqdefault.jpg"
     }
   ]
 }
