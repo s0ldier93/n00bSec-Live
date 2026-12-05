@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05T04:32:39Z",
+  "updated": "2026-12-05T04:42:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "we racing!  join up!",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 30
+      "viewers": 32
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 41,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
