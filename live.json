@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-05T18:38:38Z",
+  "updated": "2026-12-05T18:48:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 480
+      "viewers": 455
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "regularly scheduled tomfoolery",
+      "title": "updating linux any%",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 8
+      "viewers": 11
     }
   ],
-  "viewers_total": 488,
+  "viewers_total": 466,
   "videos": [
     {
       "video_id": "QEmAAYN31p8",
