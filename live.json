@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-05T18:08:38Z",
+  "updated": "2026-12-05T18:18:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 523
+      "viewers": 544
     }
   ],
-  "viewers_total": 523,
+  "viewers_total": 544,
   "videos": [
+    {
+      "video_id": "QEmAAYN31p8",
+      "channel": "Hackavis",
+      "title": "Por qu\u00e9 nunca debes pixelar informaci\u00f3n sensible",
+      "link": "https://www.youtube.com/watch?v=QEmAAYN31p8",
+      "published_at": "2026-12-05T18:04:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QEmAAYN31p8/hqdefault.jpg"
+    },
     {
       "video_id": "i1Ov8ou3CSM",
       "channel": "mbcrump",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=uyAmVjrq86g",
       "published_at": "2026-12-04T05:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uyAmVjrq86g/hqdefault.jpg"
-    },
-    {
-      "video_id": "fq9zEgchwHo",
-      "channel": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 15) 12/3/26",
-      "link": "https://www.youtube.com/watch?v=fq9zEgchwHo",
-      "published_at": "2026-12-04T04:16:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fq9zEgchwHo/hqdefault.jpg"
     }
   ]
 }
