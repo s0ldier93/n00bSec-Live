@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:02:39Z",
+  "updated": "2026-12-05T05:12:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,21 +13,21 @@
       "name": "freshforensics",
       "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
-      "title": "SPACE Extended Play 14",
+      "title": "SPACE Extended Play 14 | ty: @rayderull",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 2
+      "viewers": 25
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 14
+      "viewers": 15
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 47,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
