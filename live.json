@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-05T20:48:37Z",
+  "updated": "2026-12-05T20:58:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 327
+      "viewers": 326
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 32
+      "viewers": 30
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hacking [Reactor Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "fibre cass\u00e9e, live test en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 51
+      "viewers": 53
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "viewers": 55
+      "viewers": 59
     },
     {
       "platform": "youtube",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
-      "viewers": 1
+      "viewers": 3
     }
   ],
-  "viewers_total": 498,
+  "viewers_total": 502,
   "videos": [
     {
       "video_id": "No-kW6_kmLI",
