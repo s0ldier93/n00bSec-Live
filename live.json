@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:38:38Z",
+  "updated": "2026-12-05T20:48:12Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,21 +13,21 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 33
+      "viewers": 32
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hacking [Reactor Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 27
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -41,10 +41,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "viewers": 56
+      "viewers": 55
+    },
+    {
+      "platform": "youtube",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
+      "viewers": 1
     }
   ],
-  "viewers_total": 497,
+  "viewers_total": 500,
   "videos": [
     {
       "video_id": "No-kW6_kmLI",
@@ -52,8 +59,7 @@
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
       "published_at": "2026-12-05T20:37:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/No-kW6_kmLI/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/No-kW6_kmLI/hqdefault.jpg"
     },
     {
       "video_id": "Y7wvh5kX-ks",
