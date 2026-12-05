@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:48:06Z",
+  "updated": "2026-12-05T07:48:36Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,16 +7,9 @@
       "title": "we racing!  join up!",
       "link": "https://twitch.tv/cybertechvibes",
       "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "TheShyHat",
-      "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
-      "link": "https://twitch.tv/TheShyHat",
-      "viewers": 17
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 1,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
