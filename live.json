@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-05T12:07:43Z",
+  "updated": "2026-12-05T13:37:44Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "0MKSicDUy_8",
+      "channel": "hack_smarter",
+      "title": "[Day 5] - Hack Smarter Christmas! (Edge)",
+      "link": "https://www.youtube.com/watch?v=0MKSicDUy_8",
+      "published_at": "2026-12-05T13:22:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0MKSicDUy_8/hqdefault.jpg"
+    },
     {
       "video_id": "TWJMHdTgQps",
       "channel": "TheShyHat",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=e1DWzotedt0",
       "published_at": "2026-12-03T22:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/e1DWzotedt0/hqdefault.jpg"
-    },
-    {
-      "video_id": "A1fUKz8eUJg",
-      "channel": "hadzah_fr",
-      "title": "HadTheBox - Absolute (cinema) - Insane Active Directory",
-      "link": "https://www.youtube.com/watch?v=A1fUKz8eUJg",
-      "published_at": "2026-12-03T20:41:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A1fUKz8eUJg/hqdefault.jpg"
     }
   ]
 }
