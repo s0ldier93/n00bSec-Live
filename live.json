@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-05T19:48:38Z",
+  "updated": "2026-12-05T19:58:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 305
+      "viewers": 285
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 20
+      "viewers": 21
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "Hacking [Odori Hack The Box]",
+      "title": "Hacking [Reactor Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 21
     },
@@ -27,17 +27,17 @@
       "name": "topklean",
       "title": "fibre cass\u00e9e, live test en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 7
+      "viewers": 23
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "viewers": 54
+      "viewers": 38
     }
   ],
-  "viewers_total": 407,
+  "viewers_total": 388,
   "videos": [
     {
       "video_id": "Y7wvh5kX-ks",
