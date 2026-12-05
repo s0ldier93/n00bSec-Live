@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-05T03:02:40Z",
+  "updated": "2026-12-05T03:12:38Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "c04tl",
-      "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
-      "link": "https://twitch.tv/c04tl",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "cybertechvibes",
@@ -20,24 +13,24 @@
       "name": "freshforensics",
       "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 5
+      "viewers": 9
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
