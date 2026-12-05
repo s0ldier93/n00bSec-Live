@@ -1,18 +1,11 @@
 {
-  "updated": "2026-12-05T01:03:26Z",
+  "updated": "2026-12-05T01:12:51Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "December Backlog Buster!  Merry Christmas ya filthy animals!!",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "CyberWarriorStudios",
-      "title": "Hacking for Everyone: Internal Pentesting Explained with Mark Wharton | Security Happy Hour",
-      "link": "https://twitch.tv/CyberWarriorStudios",
       "viewers": 1
     },
     {
@@ -28,16 +21,9 @@
       "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 0
-    },
-    {
-      "platform": "youtube",
-      "name": "CyberWarriorStudios",
-      "title": "Hacking for Everyone: Internal Pentesting Explained with Mark Wharton | Security Happy Hour",
-      "link": "https://www.youtube.com/watch?v=costr8WewGw",
-      "viewers": 10
     }
   ],
-  "viewers_total": 426,
+  "viewers_total": 415,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
