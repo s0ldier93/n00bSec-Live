@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:13:24Z",
+  "updated": "2026-12-05T01:23:25Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 393
+      "viewers": 394
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 395,
+  "viewers_total": 396,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
