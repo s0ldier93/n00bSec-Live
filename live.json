@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-05T16:58:38Z",
+  "updated": "2026-12-05T17:08:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 329
+      "viewers": 394
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "[Captain's Orders, Spread Hope] LETHAL COMPANY",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 17
     }
   ],
-  "viewers_total": 353,
+  "viewers_total": 411,
   "videos": [
+    {
+      "video_id": "9r_IORjlBdE",
+      "channel": "Cyber_Insecurity",
+      "title": "If he sold the chips, it is treason",
+      "link": "https://www.youtube.com/watch?v=9r_IORjlBdE",
+      "published_at": "2026-12-05T16:58:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9r_IORjlBdE/hqdefault.jpg"
+    },
     {
       "video_id": "Caf5KQHkOtk",
       "channel": "blacksincybersecurity",
@@ -335,14 +343,6 @@
       "published_at": "2026-12-04T00:53:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pMLqnktENec/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "mrbv8NKv2aY",
-      "channel": "InvokeReversing",
-      "title": "x64 Pointer and Base64 Analysis in Binary Ninja (AMBT Course Preview)",
-      "link": "https://www.youtube.com/watch?v=mrbv8NKv2aY",
-      "published_at": "2026-12-04T00:07:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mrbv8NKv2aY/hqdefault.jpg"
     }
   ]
 }
