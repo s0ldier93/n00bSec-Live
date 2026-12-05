@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:02:38Z",
+  "updated": "2026-12-05T04:22:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 27
+      "viewers": 31
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 8
+      "viewers": 5
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
