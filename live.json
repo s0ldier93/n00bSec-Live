@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T20:48:12Z",
+  "updated": "2026-12-05T20:48:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 320
+      "viewers": 327
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "topklean",
       "title": "fibre cass\u00e9e, live test en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 60
+      "viewers": 51
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 500,
+  "viewers_total": 498,
   "videos": [
     {
       "video_id": "No-kW6_kmLI",
