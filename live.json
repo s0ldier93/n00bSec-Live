@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:22:37Z",
+  "updated": "2026-12-05T06:32:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "goproflowyo",
       "title": "SPACE Extended Play 14 | ty: @loussoulradio @rayderull",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 25
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 19
+      "viewers": 16
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 5
+      "viewers": 3
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 46,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
