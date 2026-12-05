@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:58:38Z",
+  "updated": "2026-12-05T19:08:38Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "panekopanko",
       "title": "updating linux any%",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 17
+      "viewers": 15
     }
   ],
-  "viewers_total": 472,
+  "viewers_total": 470,
   "videos": [
     {
       "video_id": "QEmAAYN31p8",
