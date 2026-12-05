@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-05T13:37:44Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-05T13:58:37Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "[Captain's Orders, Spread Hope]",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 7
+    }
+  ],
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "0MKSicDUy_8",
