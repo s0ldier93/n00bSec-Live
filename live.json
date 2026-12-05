@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-05T22:58:37Z",
+  "updated": "2026-12-05T23:08:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 392
+      "viewers": 393
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 399,
+  "viewers_total": 398,
   "videos": [
+    {
+      "video_id": "pOkZyX7F-kI",
+      "channel": "mbcrump",
+      "title": "Kstuff-NG 1.03 Beta: PS5 FPKG Installation Fixes",
+      "link": "https://www.youtube.com/watch?v=pOkZyX7F-kI",
+      "published_at": "2026-12-05T23:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pOkZyX7F-kI/hqdefault.jpg"
+    },
     {
       "video_id": "mKoEDakw7jE",
       "channel": "pebl3",
@@ -340,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=8b7gmmOTI24",
       "published_at": "2026-12-04T15:04:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8b7gmmOTI24/hqdefault.jpg"
-    },
-    {
-      "video_id": "-DsQwpHyZFg",
-      "channel": "SecurityWeekly",
-      "title": "What Happens When AI Gets Hardware Wrong?",
-      "link": "https://www.youtube.com/watch?v=-DsQwpHyZFg",
-      "published_at": "2026-12-04T15:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-DsQwpHyZFg/hqdefault.jpg"
     }
   ]
 }
