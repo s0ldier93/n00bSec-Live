@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T02:12:38Z",
+  "updated": "2026-12-05T02:22:39Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 3,
   "videos": [
+    {
+      "video_id": "YfZlozHEnqk",
+      "channel": "mbcrump",
+      "title": "PS5 14.40 Test System: GTA 6 Version Check",
+      "link": "https://www.youtube.com/watch?v=YfZlozHEnqk",
+      "published_at": "2026-12-05T02:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YfZlozHEnqk/hqdefault.jpg"
+    },
     {
       "video_id": "hBa-KvxTxCs",
       "channel": "mbcrump",
@@ -342,14 +350,6 @@
       "link": "https://www.youtube.com/watch?v=s27egy3B8U0",
       "published_at": "2026-12-03T18:07:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/s27egy3B8U0/hqdefault.jpg"
-    },
-    {
-      "video_id": "KGXZaHc6qd8",
-      "channel": "CyberWarriorStudios",
-      "title": "What's Your Purpose? (Not Your Goals) \u26a1 Thor's Day #Shorts",
-      "link": "https://www.youtube.com/watch?v=KGXZaHc6qd8",
-      "published_at": "2026-12-03T17:59:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KGXZaHc6qd8/hqdefault.jpg"
     }
   ]
 }
