@@ -1,26 +1,33 @@
 {
-  "updated": "2026-12-05T20:28:38Z",
+  "updated": "2026-12-05T20:38:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 305
+      "viewers": 320
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 27
+      "viewers": 33
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hacking [Reactor Hack The Box]",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 21
+      "viewers": 27
+    },
+    {
+      "platform": "twitch",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://twitch.tv/ProfitzTV",
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -34,11 +41,20 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "viewers": 57
+      "viewers": 56
     }
   ],
-  "viewers_total": 470,
+  "viewers_total": 497,
   "videos": [
+    {
+      "video_id": "No-kW6_kmLI",
+      "channel": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
+      "published_at": "2026-12-05T20:37:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/No-kW6_kmLI/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Y7wvh5kX-ks",
       "channel": "hack_smarter",
@@ -354,14 +370,6 @@
       "link": "https://www.youtube.com/watch?v=6ih6SLPWevA",
       "published_at": "2026-12-04T14:03:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6ih6SLPWevA/hqdefault.jpg"
-    },
-    {
-      "video_id": "MGAkBnrAqmU",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 1 - Windows Events - Who's Home?",
-      "link": "https://www.youtube.com/watch?v=MGAkBnrAqmU",
-      "published_at": "2026-12-04T12:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MGAkBnrAqmU/hqdefault.jpg"
     }
   ]
 }
