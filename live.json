@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-05T15:18:38Z",
+  "updated": "2026-12-05T15:28:38Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "[Captain's Orders, Spread Hope] cramming before the exam",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 18
+      "viewers": 20
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 20,
   "videos": [
+    {
+      "video_id": "rI9NxqZYffE",
+      "channel": "ippsec",
+      "title": "HackThebox - Bedside",
+      "link": "https://www.youtube.com/watch?v=rI9NxqZYffE",
+      "published_at": "2026-12-05T15:04:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rI9NxqZYffE/hqdefault.jpg"
+    },
     {
       "video_id": "V1J_I3Wk5ns",
       "channel": "HackerMentor",
@@ -327,15 +335,6 @@
       "link": "https://www.youtube.com/watch?v=Lj27muUAkPU",
       "published_at": "2026-12-03T23:00:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Lj27muUAkPU/hqdefault.jpg"
-    },
-    {
-      "video_id": "bCdA5C-guOo",
-      "channel": "gerald_auger_simplycyber",
-      "title": "One Reorg Away: What a Layoff Taught Cyber's Security Awareness Guy",
-      "link": "https://www.youtube.com/watch?v=bCdA5C-guOo",
-      "published_at": "2026-12-03T22:28:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bCdA5C-guOo/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
