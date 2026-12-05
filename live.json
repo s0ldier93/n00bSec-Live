@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:53:25Z",
+  "updated": "2026-12-05T01:03:26Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,14 @@
       "name": "ej_sa",
       "title": "NSF - THE FLAME TRENCH! 12/4/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 399
+      "viewers": 414
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udc09 Kali Linux OSINT: New Tools for Email & GitHub Recon",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 0
     },
     {
       "platform": "youtube",
@@ -30,7 +37,7 @@
       "viewers": 10
     }
   ],
-  "viewers_total": 411,
+  "viewers_total": 426,
   "videos": [
     {
       "video_id": "hBa-KvxTxCs",
