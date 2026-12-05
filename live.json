@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-05T17:18:38Z",
+  "updated": "2026-12-05T17:28:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "NSF - SHIP 43 STATIC FIRE ATTEMPT! 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 410
+      "viewers": 425
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "[Captain's Orders, Spread Hope] LETHAL COMPANY",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 17
+      "viewers": 14
     }
   ],
-  "viewers_total": 427,
+  "viewers_total": 439,
   "videos": [
+    {
+      "video_id": "i1Ov8ou3CSM",
+      "channel": "mbcrump",
+      "title": "GTA 6 Custom Radio: Play Your Own Music on Jailbroken PS5",
+      "link": "https://www.youtube.com/watch?v=i1Ov8ou3CSM",
+      "published_at": "2026-12-05T17:16:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i1Ov8ou3CSM/hqdefault.jpg"
+    },
     {
       "video_id": "9r_IORjlBdE",
       "channel": "Cyber_Insecurity",
@@ -334,15 +342,6 @@
       "link": "https://www.youtube.com/watch?v=fq9zEgchwHo",
       "published_at": "2026-12-04T04:16:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fq9zEgchwHo/hqdefault.jpg"
-    },
-    {
-      "video_id": "pMLqnktENec",
-      "channel": "BrakeSec",
-      "title": "Ai has cracked RSA-2048 bit encryption?! Say it ain't so?! (it isn't). Can an AI forget?",
-      "link": "https://www.youtube.com/watch?v=pMLqnktENec",
-      "published_at": "2026-12-04T00:53:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pMLqnktENec/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
