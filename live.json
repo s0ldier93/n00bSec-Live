@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-05T03:22:38Z",
+  "updated": "2026-12-05T03:32:40Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "cybertechvibes",
-      "title": "December Backlog Buster!  Merry Christmas ya filthy animals!!",
-      "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "freshforensics",
@@ -20,17 +13,17 @@
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 11
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CYBERSECURITY ADVENT CHALLENGES - Plus Monomoon Puzzles and more!",
       "link": "https://www.youtube.com/watch?v=E7MLLviqNlk",
-      "viewers": 2
+      "viewers": 5
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "YfZlozHEnqk",
