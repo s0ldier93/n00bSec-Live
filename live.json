@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-05T08:08:37Z",
+  "updated": "2026-12-05T12:07:43Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "TWJMHdTgQps",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2025 - Day 2 - Password Security - Key Under the Mat",
+      "link": "https://www.youtube.com/watch?v=TWJMHdTgQps",
+      "published_at": "2026-12-05T12:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TWJMHdTgQps/hqdefault.jpg"
+    },
     {
       "video_id": "YfZlozHEnqk",
       "channel": "mbcrump",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=A1fUKz8eUJg",
       "published_at": "2026-12-03T20:41:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/A1fUKz8eUJg/hqdefault.jpg"
-    },
-    {
-      "video_id": "ww2lD09auEI",
-      "channel": "antisyphon",
-      "title": "What in the Actual Cyber?! 2026 in Review | Free Virtual Summit",
-      "link": "https://www.youtube.com/watch?v=ww2lD09auEI",
-      "published_at": "2026-12-03T20:19:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ww2lD09auEI/hqdefault.jpg"
     }
   ]
 }
