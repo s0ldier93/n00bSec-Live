@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-06T06:06:27Z",
+  "updated": "2026-12-06T06:16:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 327
+      "viewers": 328
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Android Hacking Tools: OSINT, APK Analysis & Mobile Pentesting!\ud83d\udca3",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 2
     }
   ],
   "viewers_total": 330,
   "videos": [
+    {
+      "video_id": "Yeb70bGJgZ0",
+      "channel": "hack_smarter",
+      "title": "[Day 6] - Hack Smarter Christmas! (New Hire)",
+      "link": "https://www.youtube.com/watch?v=Yeb70bGJgZ0",
+      "published_at": "2026-12-06T06:09:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Yeb70bGJgZ0/hqdefault.jpg"
+    },
     {
       "video_id": "f4COO0fo1jg",
       "channel": "BlaiseBits",
@@ -333,14 +341,6 @@
       "link": "https://www.youtube.com/watch?v=K1zaGRQXw8E",
       "published_at": "2026-12-04T16:26:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/K1zaGRQXw8E/hqdefault.jpg"
-    },
-    {
-      "video_id": "k771zwBSACM",
-      "channel": "ElPinguinoDeMario",
-      "title": "\u00bfCu\u00e1nto se COBRA realmente en CIBERSEGURIDAD?",
-      "link": "https://www.youtube.com/watch?v=k771zwBSACM",
-      "published_at": "2026-12-04T15:21:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/k771zwBSACM/hqdefault.jpg"
     }
   ]
 }
