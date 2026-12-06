@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-06T12:46:31Z",
+  "updated": "2026-12-06T13:05:37Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "Y_BdsyyLEBU",
+      "channel": "overgrowncarrot1",
+      "title": "Edge",
+      "link": "https://www.youtube.com/watch?v=Y_BdsyyLEBU",
+      "published_at": "2026-12-06T13:00:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y_BdsyyLEBU/hqdefault.jpg"
+    },
     {
       "video_id": "0THCvGei2vU",
       "channel": "TheShyHat",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=ZY2u4ZO2zxQ",
       "published_at": "2026-12-04T17:07:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZY2u4ZO2zxQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "2SHzlS_ers0",
-      "channel": "CyberWarriorStudios",
-      "title": "Can ANYONE Become a Hacker? \ud83d\udd13 LIVE Tonight 7 PM ET #securityhappyhour",
-      "link": "https://www.youtube.com/watch?v=2SHzlS_ers0",
-      "published_at": "2026-12-04T17:06:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2SHzlS_ers0/hqdefault.jpg"
     }
   ]
 }
