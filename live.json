@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-06T02:15:56Z",
+  "updated": "2026-12-06T02:16:30Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://twitch.tv/BlaiseBits",
+      "viewers": 4
+    },
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,14 +27,14 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 384
+      "viewers": 379
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Android Hacking Tools: OSINT, APK Analysis & Mobile Pentesting!\ud83d\udca3",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -58,7 +65,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 411,
+  "viewers_total": 412,
   "videos": [
     {
       "video_id": "f4COO0fo1jg",
