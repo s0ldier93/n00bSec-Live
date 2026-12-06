@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-06T12:36:29Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "overgrowncarrot1",
-      "title": "Hack Smarter Not Harder",
-      "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 12
-    }
-  ],
-  "viewers_total": 12,
+  "updated": "2026-12-06T12:46:31Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "0THCvGei2vU",
