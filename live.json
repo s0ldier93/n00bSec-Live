@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T18:16:29Z",
+  "updated": "2026-12-06T18:26:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 26
+      "viewers": 33
     },
     {
       "platform": "twitch",
@@ -17,28 +17,50 @@
     },
     {
       "platform": "twitch",
+      "name": "MDISEC",
+      "title": "MDI LIVE. HACK THE PLANET !insta",
+      "link": "https://twitch.tv/MDISEC",
+      "viewers": 21
+    },
+    {
+      "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 49
+      "viewers": 46
+    },
+    {
+      "platform": "youtube",
+      "name": "MDISEC",
+      "title": "MDI LIVE. HACK THE PLANET !insta",
+      "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
+      "viewers": 15
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 22
+      "viewers": 27
     }
   ],
-  "viewers_total": 102,
+  "viewers_total": 146,
   "videos": [
+    {
+      "video_id": "_Qf1qv9yJgc",
+      "channel": "Hackavis",
+      "title": "La app de mensajer\u00eda que usan pol\u00edticos y cuerpos de inteligencia",
+      "link": "https://www.youtube.com/watch?v=_Qf1qv9yJgc",
+      "published_at": "2026-12-06T18:06:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_Qf1qv9yJgc/hqdefault.jpg"
+    },
     {
       "video_id": "pqTjVXF_1jc",
       "channel": "JohnHammond010",
@@ -353,14 +375,6 @@
       "link": "https://www.youtube.com/watch?v=CB2IgJxjsL4",
       "published_at": "2026-12-04T20:17:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CB2IgJxjsL4/hqdefault.jpg"
-    },
-    {
-      "video_id": "CoTbtlyOqxQ",
-      "channel": "CosmodiumCS",
-      "title": "Hacking Is Expensive: How to Get Flipper & Hak5 Gear for Less | The CCS Podcast",
-      "link": "https://www.youtube.com/watch?v=CoTbtlyOqxQ",
-      "published_at": "2026-12-04T20:04:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CoTbtlyOqxQ/hqdefault.jpg"
     }
   ]
 }
