@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-06T16:26:30Z",
+  "updated": "2026-12-06T16:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Pierre, feuille, ciseau | HTB Paper",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 60
+      "viewers": 56
     }
   ],
-  "viewers_total": 60,
+  "viewers_total": 56,
   "videos": [
     {
       "video_id": "YasAI8rFOjQ",
