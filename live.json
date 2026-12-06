@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:46:06Z",
+  "updated": "2026-12-06T19:56:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,46 +13,63 @@
       "name": "FloraTheExplorer_cyber",
       "title": "OMG Parrot has a HTB distro, let's go check it out!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 23
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 9
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "wikihow how freaky are you quiz",
+      "title": "onkey",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 26
+      "viewers": 28
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 45
+      "viewers": 39
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 22
+      "viewers": 30
     }
   ],
-  "viewers_total": 132,
+  "viewers_total": 144,
   "videos": [
+    {
+      "video_id": "tjseTlrjb04",
+      "channel": "mbcrump",
+      "title": "From Stock Switch 2 to Homebrew using CivSwitch (Complete Guide)",
+      "link": "https://www.youtube.com/watch?v=tjseTlrjb04",
+      "published_at": "2026-12-06T19:50:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tjseTlrjb04/hqdefault.jpg"
+    },
+    {
+      "video_id": "p4WmggaQsBQ",
+      "channel": "MDISEC",
+      "title": "MDI LIVE. HACK THE PLANET !insta",
+      "link": "https://www.youtube.com/watch?v=p4WmggaQsBQ",
+      "published_at": "2026-12-06T19:42:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p4WmggaQsBQ/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Zv4MRviP0eY",
       "channel": "mbcrump",
@@ -358,22 +375,6 @@
       "link": "https://www.youtube.com/watch?v=5EVvJjiAAu8",
       "published_at": "2026-12-04T22:39:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5EVvJjiAAu8/hqdefault.jpg"
-    },
-    {
-      "video_id": "uDMHZ0X3eDU",
-      "channel": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
-      "link": "https://www.youtube.com/watch?v=uDMHZ0X3eDU",
-      "published_at": "2026-12-04T22:35:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uDMHZ0X3eDU/hqdefault.jpg"
-    },
-    {
-      "video_id": "6qKF-SKdDu0",
-      "channel": "pebl3",
-      "title": "A power cut in Ghana left one server untouched. A shipping company rebuilt from it.",
-      "link": "https://www.youtube.com/watch?v=6qKF-SKdDu0",
-      "published_at": "2026-12-04T22:01:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6qKF-SKdDu0/hqdefault.jpg"
     }
   ]
 }
