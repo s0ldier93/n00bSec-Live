@@ -1,71 +1,71 @@
 {
-  "updated": "2026-12-06T19:16:29Z",
+  "updated": "2026-12-06T19:26:28Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "ahp_nils",
-      "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
-      "link": "https://twitch.tv/ahp_nils",
-      "viewers": 29
-    },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
+      "name": "FloraTheExplorer_cyber",
+      "title": "OMG Parrot has a HTB distro, let's go check it out!",
+      "link": "https://twitch.tv/FloraTheExplorer_cyber",
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 11
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://twitch.tv/MDISEC",
-      "viewers": 41
+      "viewers": 46
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "ONKEY WATCHPARTY",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 40
+      "viewers": 42
     },
     {
       "platform": "youtube",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "viewers": 93
+      "viewers": 70
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 28
+      "viewers": 18
     }
   ],
-  "viewers_total": 275,
+  "viewers_total": 220,
   "videos": [
     {
       "video_id": "Zv4MRviP0eY",
