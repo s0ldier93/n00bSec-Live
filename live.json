@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-06T07:16:26Z",
+  "updated": "2026-12-06T07:25:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "GbmPxKD3uD0",
+      "channel": "EJSA",
+      "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
+      "link": "https://www.youtube.com/watch?v=GbmPxKD3uD0",
+      "published_at": "2026-12-06T07:14:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GbmPxKD3uD0/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Yeb70bGJgZ0",
       "channel": "hack_smarter",
@@ -318,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=GX-jicl6zig",
       "published_at": "2026-12-04T16:51:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/GX-jicl6zig/hqdefault.jpg"
-    },
-    {
-      "video_id": "K1zaGRQXw8E",
-      "channel": "shenetworks",
-      "title": "AI cyber attacks are on the rise, and companies are defending against them. #cybersecurity",
-      "link": "https://www.youtube.com/watch?v=K1zaGRQXw8E",
-      "published_at": "2026-12-04T16:26:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/K1zaGRQXw8E/hqdefault.jpg"
     }
   ]
 }
