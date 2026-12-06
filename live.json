@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-06T05:56:28Z",
+  "updated": "2026-12-06T06:05:57Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 48
-    },
     {
       "platform": "twitch",
       "name": "ej_sa",
@@ -21,16 +14,9 @@
       "title": "\ud83d\udd25Android Hacking Tools: OSINT, APK Analysis & Mobile Pentesting!\ud83d\udca3",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 4
-    },
-    {
-      "platform": "youtube",
-      "name": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://www.youtube.com/watch?v=f4COO0fo1jg",
-      "viewers": 5
     }
   ],
-  "viewers_total": 382,
+  "viewers_total": 329,
   "videos": [
     {
       "video_id": "f4COO0fo1jg",
