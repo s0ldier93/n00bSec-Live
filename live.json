@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-06T00:58:37Z",
+  "updated": "2026-12-06T01:08:37Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Annual Holiday Wolfenstein Stream | Cybersecurity,Rants, & Gaming on Linux |12-5-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 15
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 390
+      "viewers": 375
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 416,
+  "viewers_total": 398,
   "videos": [
     {
       "video_id": "pOkZyX7F-kI",
