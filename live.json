@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T04:46:29Z",
+  "updated": "2026-12-06T04:56:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 37
+      "viewers": 35
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 358
+      "viewers": 354
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 420,
+  "viewers_total": 414,
   "videos": [
     {
       "video_id": "f4COO0fo1jg",
