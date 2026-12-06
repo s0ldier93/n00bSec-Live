@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-06T07:25:32Z",
+  "updated": "2026-12-06T09:25:37Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "DR7TfvwjguM",
+      "channel": "Pour1nfo",
+      "title": "D\u00e9cryptage : est ce que l'IA a cass\u00e9 toute la cryptographie ? Cyber caf\u00e9 du 5 d\u00e9cembre",
+      "link": "https://www.youtube.com/watch?v=DR7TfvwjguM",
+      "published_at": "2026-12-06T09:05:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DR7TfvwjguM/hqdefault.jpg"
+    },
     {
       "video_id": "GbmPxKD3uD0",
       "channel": "EJSA",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=REOPaoRy9uk",
       "published_at": "2026-12-04T17:02:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/REOPaoRy9uk/hqdefault.jpg"
-    },
-    {
-      "video_id": "GX-jicl6zig",
-      "channel": "JohnHammond010",
-      "title": "Minecraft VM Interface",
-      "link": "https://www.youtube.com/watch?v=GX-jicl6zig",
-      "published_at": "2026-12-04T16:51:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GX-jicl6zig/hqdefault.jpg"
     }
   ]
 }
