@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-06T22:16:29Z",
+  "updated": "2026-12-06T22:26:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 19
+      "viewers": 17
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "6FRKkhq8368",
@@ -153,8 +153,7 @@
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://www.youtube.com/watch?v=GbmPxKD3uD0",
       "published_at": "2026-12-06T07:14:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GbmPxKD3uD0/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/GbmPxKD3uD0/hqdefault.jpg"
     },
     {
       "video_id": "Yeb70bGJgZ0",
