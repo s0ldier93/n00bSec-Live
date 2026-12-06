@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:56:28Z",
+  "updated": "2026-12-06T22:06:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 21
+      "viewers": 19
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 20,
   "videos": [
+    {
+      "video_id": "6FRKkhq8368",
+      "channel": "pebl3",
+      "title": "A 20 year old student found military bases on a running app's map.",
+      "link": "https://www.youtube.com/watch?v=6FRKkhq8368",
+      "published_at": "2026-12-06T22:02:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6FRKkhq8368/hqdefault.jpg"
+    },
     {
       "video_id": "tjseTlrjb04",
       "channel": "mbcrump",
@@ -332,14 +340,6 @@
       "link": "https://www.youtube.com/watch?v=v0U3BB7bu5k",
       "published_at": "2026-12-04T22:48:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/v0U3BB7bu5k/hqdefault.jpg"
-    },
-    {
-      "video_id": "5EVvJjiAAu8",
-      "channel": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 16) 12/4/26",
-      "link": "https://www.youtube.com/watch?v=5EVvJjiAAu8",
-      "published_at": "2026-12-04T22:39:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5EVvJjiAAu8/hqdefault.jpg"
     }
   ]
 }
