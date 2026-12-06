@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:45:54Z",
+  "updated": "2026-12-06T23:46:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,6 +17,13 @@
     },
     {
       "platform": "twitch",
+      "name": "censoredHacker",
+      "title": "Studying quietly with Jazz Noir",
+      "link": "https://twitch.tv/censoredHacker",
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 407,
+  "viewers_total": 409,
   "videos": [
     {
       "video_id": "Ucm4UD0-GbI",
