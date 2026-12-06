@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-06T06:16:29Z",
+  "updated": "2026-12-06T06:26:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 328
+      "viewers": 302
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Android Hacking Tools: OSINT, APK Analysis & Mobile Pentesting!\ud83d\udca3",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 330,
+  "viewers_total": 303,
   "videos": [
     {
       "video_id": "Yeb70bGJgZ0",
