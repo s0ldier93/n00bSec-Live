@@ -1,24 +1,38 @@
 {
-  "updated": "2026-12-06T01:56:28Z",
+  "updated": "2026-12-06T02:06:29Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "c04tl",
+      "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
+      "link": "https://twitch.tv/c04tl",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Annual Holiday Wolfenstein Stream | Cybersecurity,Rants, & Gaming on Linux |12-5-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 16
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 383
+      "viewers": 384
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udd25Android Hacking Tools: OSINT, APK Analysis & Mobile Pentesting!\ud83d\udca3",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 0
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
-      "title": "moar gaming",
+      "title": "moar gaming | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
       "viewers": 6
     },
@@ -37,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 413,
+  "viewers_total": 411,
   "videos": [
     {
       "video_id": "pOkZyX7F-kI",
