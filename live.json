@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:06:29Z",
+  "updated": "2026-12-06T21:15:59Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,24 +27,10 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
-    },
-    {
-      "platform": "twitch",
-      "name": "pebl3",
-      "title": "Hacking Shiz| !discord !youtube",
-      "link": "https://twitch.tv/pebl3",
-      "viewers": 32
-    },
-    {
-      "platform": "youtube",
-      "name": "pebl3",
-      "title": "Hacking Shiz",
-      "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 32
+      "viewers": 6
     }
   ],
-  "viewers_total": 101,
+  "viewers_total": 38,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
