@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T22:56:28Z",
+  "updated": "2026-12-06T23:06:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "researching wifi-aware for mobile chess game",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 3
+      "viewers": 161
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 16
+      "viewers": 17
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 179,
   "videos": [
     {
       "video_id": "6FRKkhq8368",
