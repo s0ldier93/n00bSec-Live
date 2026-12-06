@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T18:36:29Z",
+  "updated": "2026-12-06T18:46:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 21
+      "viewers": 26
     },
     {
       "platform": "twitch",
@@ -20,46 +20,61 @@
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 6
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://twitch.tv/MDISEC",
-      "viewers": 71
+      "viewers": 68
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "ONKEY WATCHPARTY",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 45
+      "viewers": 39
     },
     {
       "platform": "youtube",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "viewers": 57
+      "viewers": 72
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 35
+      "viewers": 29
     }
   ],
-  "viewers_total": 241,
+  "viewers_total": 254,
   "videos": [
+    {
+      "video_id": "j9ytuPBGJVQ",
+      "channel": "CyberWarriorStudios",
+      "title": "Sunday Reset: Win, Lose or Draw, Be Ready for Monday \ud83d\udda4\ud83d\udc9b #Shorts",
+      "link": "https://www.youtube.com/watch?v=j9ytuPBGJVQ",
+      "published_at": "2026-12-06T18:37:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/j9ytuPBGJVQ/hqdefault.jpg"
+    },
     {
       "video_id": "CREX_6aIItU",
       "channel": "MDISEC",
@@ -373,15 +388,6 @@
       "link": "https://www.youtube.com/watch?v=h05HdvPCmHI",
       "published_at": "2026-12-04T22:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/h05HdvPCmHI/hqdefault.jpg"
-    },
-    {
-      "video_id": "y2CfG_8X3dU",
-      "channel": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
-      "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
-      "published_at": "2026-12-04T20:26:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y2CfG_8X3dU/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
