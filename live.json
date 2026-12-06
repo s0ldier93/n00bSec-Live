@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T23:26:29Z",
+  "updated": "2026-12-06T23:36:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "researching wifi-aware for mobile chess game",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 366
+      "viewers": 322
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 13
     }
   ],
-  "viewers_total": 380,
+  "viewers_total": 336,
   "videos": [
     {
       "video_id": "yDuqBig5DWw",
