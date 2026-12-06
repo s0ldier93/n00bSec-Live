@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-06T03:16:29Z",
+  "updated": "2026-12-06T03:26:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 18
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Annual Holiday Wolfenstein Stream | Cybersecurity,Rants, & Gaming on Linux |12-5-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 13
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "ej_sa",
       "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
       "link": "https://twitch.tv/ej_sa",
-      "viewers": 380
+      "viewers": 362
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "goproslowyo",
       "title": "moar gaming | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -48,7 +48,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -65,7 +65,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 431,
+  "viewers_total": 418,
   "videos": [
     {
       "video_id": "f4COO0fo1jg",
