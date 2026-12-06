@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-06T09:25:37Z",
+  "updated": "2026-12-06T12:05:38Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "0THCvGei2vU",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 3 - Phishing Awareness - Gone Phishing",
+      "link": "https://www.youtube.com/watch?v=0THCvGei2vU",
+      "published_at": "2026-12-06T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0THCvGei2vU/hqdefault.jpg"
+    },
     {
       "video_id": "DR7TfvwjguM",
       "channel": "Pour1nfo",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=2SHzlS_ers0",
       "published_at": "2026-12-04T17:06:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2SHzlS_ers0/hqdefault.jpg"
-    },
-    {
-      "video_id": "REOPaoRy9uk",
-      "channel": "Cyber_Insecurity",
-      "title": "No US open-weight models. Four labs own AI.",
-      "link": "https://www.youtube.com/watch?v=REOPaoRy9uk",
-      "published_at": "2026-12-04T17:02:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/REOPaoRy9uk/hqdefault.jpg"
     }
   ]
 }
