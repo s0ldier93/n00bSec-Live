@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T18:06:29Z",
+  "updated": "2026-12-06T18:16:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 30
+      "viewers": 26
     },
     {
       "platform": "twitch",
@@ -20,24 +20,24 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 43
+      "viewers": 49
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 26
+      "viewers": 22
     }
   ],
-  "viewers_total": 105,
+  "viewers_total": 102,
   "videos": [
     {
       "video_id": "pqTjVXF_1jc",
