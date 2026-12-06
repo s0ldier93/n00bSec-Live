@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T23:36:28Z",
+  "updated": "2026-12-06T23:45:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "researching wifi-aware for mobile chess game",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 322
+      "viewers": 393
     },
     {
       "platform": "twitch",
@@ -20,11 +20,26 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 13
+      "viewers": 12
+    },
+    {
+      "platform": "youtube",
+      "name": "censoredHacker",
+      "title": "Studying quietly with Jazz Noir",
+      "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
+      "viewers": 1
     }
   ],
-  "viewers_total": 336,
+  "viewers_total": 407,
   "videos": [
+    {
+      "video_id": "Ucm4UD0-GbI",
+      "channel": "censoredHacker",
+      "title": "Studying quietly with Jazz Noir",
+      "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
+      "published_at": "2026-12-06T23:26:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ucm4UD0-GbI/hqdefault.jpg"
+    },
     {
       "video_id": "yDuqBig5DWw",
       "channel": "mbcrump",
@@ -338,14 +353,6 @@
       "link": "https://www.youtube.com/watch?v=hBa-KvxTxCs",
       "published_at": "2026-12-04T23:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hBa-KvxTxCs/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZmS_cCy2kjg",
-      "channel": "SecurityWeekly",
-      "title": "Xerox Printers Had a QR Code Problem",
-      "link": "https://www.youtube.com/watch?v=ZmS_cCy2kjg",
-      "published_at": "2026-12-04T23:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZmS_cCy2kjg/hqdefault.jpg"
     }
   ]
 }
