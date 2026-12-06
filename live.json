@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-06T13:36:29Z",
+  "updated": "2026-12-06T13:46:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "on regarde l'actu tech en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 46
+      "viewers": 37
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "Y_BdsyyLEBU",
