@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:48:37Z",
+  "updated": "2026-12-06T01:56:00Z",
   "streams": [
     {
       "platform": "twitch",
@@ -24,13 +24,6 @@
     },
     {
       "platform": "twitch",
-      "name": "overgrowncarrot1",
-      "title": "Hack Smarter Not Harder",
-      "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 5
-    },
-    {
-      "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
@@ -44,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 433,
+  "viewers_total": 428,
   "videos": [
     {
       "video_id": "pOkZyX7F-kI",
