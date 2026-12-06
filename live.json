@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-06T13:46:29Z",
+  "updated": "2026-12-06T13:56:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "on regarde l'actu tech en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 37
+      "viewers": 43
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 43,
   "videos": [
+    {
+      "video_id": "STKhb2Hrcvg",
+      "channel": "CyberWarriorStudios",
+      "title": "AI Without Human Oversight Can Crash Your Systems \ud83e\udd16 #shorts",
+      "link": "https://www.youtube.com/watch?v=STKhb2Hrcvg",
+      "published_at": "2026-12-06T13:53:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/STKhb2Hrcvg/hqdefault.jpg"
+    },
     {
       "video_id": "Y_BdsyyLEBU",
       "channel": "overgrowncarrot1",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=Xz3OrHfAkSM",
       "published_at": "2026-12-04T17:38:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Xz3OrHfAkSM/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZY2u4ZO2zxQ",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - Hack Smarter Christmas!! (12/4/26)",
-      "link": "https://www.youtube.com/watch?v=ZY2u4ZO2zxQ",
-      "published_at": "2026-12-04T17:07:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZY2u4ZO2zxQ/hqdefault.jpg"
     }
   ]
 }
