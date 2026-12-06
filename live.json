@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T23:06:29Z",
+  "updated": "2026-12-06T23:16:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "researching wifi-aware for mobile chess game",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 161
+      "viewers": 292
     },
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 17
+      "viewers": 14
     }
   ],
-  "viewers_total": 179,
+  "viewers_total": 307,
   "videos": [
+    {
+      "video_id": "yDuqBig5DWw",
+      "channel": "mbcrump",
+      "title": "GTA 6 Custom Radio: VI-Patch 1.9.2 Fixes",
+      "link": "https://www.youtube.com/watch?v=yDuqBig5DWw",
+      "published_at": "2026-12-06T23:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yDuqBig5DWw/hqdefault.jpg"
+    },
     {
       "video_id": "6FRKkhq8368",
       "channel": "pebl3",
@@ -338,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=ZmS_cCy2kjg",
       "published_at": "2026-12-04T23:00:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZmS_cCy2kjg/hqdefault.jpg"
-    },
-    {
-      "video_id": "v0U3BB7bu5k",
-      "channel": "HackerMentor",
-      "title": "Con 6 n\u00fameros te roban tu WhatsApp: la estafa del c\u00f3digo #shorts",
-      "link": "https://www.youtube.com/watch?v=v0U3BB7bu5k",
-      "published_at": "2026-12-04T22:48:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v0U3BB7bu5k/hqdefault.jpg"
     }
   ]
 }
