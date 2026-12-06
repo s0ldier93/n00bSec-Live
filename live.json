@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:06:30Z",
+  "updated": "2026-12-06T20:16:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "FloraTheExplorer_cyber",
       "title": "OMG Parrot has a HTB distro, let's go check it out!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 22
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 13
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -31,27 +31,20 @@
     },
     {
       "platform": "twitch",
-      "name": "panekopanko",
-      "title": "onkey",
-      "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
-    },
-    {
-      "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 39
+      "viewers": 34
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 23
+      "viewers": 31
     }
   ],
-  "viewers_total": 130,
+  "viewers_total": 109,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
