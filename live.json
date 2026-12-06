@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T19:06:29Z",
+  "updated": "2026-12-06T19:16:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 28
+      "viewers": 29
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://twitch.tv/MDISEC",
-      "viewers": 57
+      "viewers": 41
     },
     {
       "platform": "twitch",
@@ -41,32 +41,40 @@
       "name": "panekopanko",
       "title": "ONKEY WATCHPARTY",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 20
+      "viewers": 28
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 39
+      "viewers": 40
     },
     {
       "platform": "youtube",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "viewers": 87
+      "viewers": 93
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 25
+      "viewers": 28
     }
   ],
-  "viewers_total": 272,
+  "viewers_total": 275,
   "videos": [
+    {
+      "video_id": "Zv4MRviP0eY",
+      "channel": "mbcrump",
+      "title": "GTA 6 Frame Generation: Sword vs LPZ Research",
+      "link": "https://www.youtube.com/watch?v=Zv4MRviP0eY",
+      "published_at": "2026-12-06T19:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zv4MRviP0eY/hqdefault.jpg"
+    },
     {
       "video_id": "j9ytuPBGJVQ",
       "channel": "CyberWarriorStudios",
@@ -380,14 +388,6 @@
       "link": "https://www.youtube.com/watch?v=6qKF-SKdDu0",
       "published_at": "2026-12-04T22:01:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6qKF-SKdDu0/hqdefault.jpg"
-    },
-    {
-      "video_id": "h05HdvPCmHI",
-      "channel": "SecurityWeekly",
-      "title": "QR Porn, Microsoft, Releak, Pluto, Claude, Patch Times, Lark's Tongues, Aaran Leyland - SWN #639",
-      "link": "https://www.youtube.com/watch?v=h05HdvPCmHI",
-      "published_at": "2026-12-04T22:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/h05HdvPCmHI/hqdefault.jpg"
     }
   ]
 }
