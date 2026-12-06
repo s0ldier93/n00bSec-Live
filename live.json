@@ -1,29 +1,36 @@
 {
-  "updated": "2026-12-06T17:06:30Z",
+  "updated": "2026-12-06T17:16:13Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Pierre, feuille, ciseau | HTB Paper",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 54
+      "viewers": 48
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 5
+      "viewers": 8
+    },
+    {
+      "platform": "youtube",
+      "name": "pebl3",
+      "title": "Hacking Shiz",
+      "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
+      "viewers": 14
     }
   ],
-  "viewers_total": 60,
+  "viewers_total": 72,
   "videos": [
     {
       "video_id": "Yvafn9iwH0E",
@@ -34,13 +41,20 @@
       "thumbnail": "https://i.ytimg.com/vi/Yvafn9iwH0E/hqdefault.jpg"
     },
     {
+      "video_id": "Kq3Azsr1NUw",
+      "channel": "Cyber_Insecurity",
+      "title": "TSMC told Nvidia: pay in full, or no chips",
+      "link": "https://www.youtube.com/watch?v=Kq3Azsr1NUw",
+      "published_at": "2026-12-06T16:59:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Kq3Azsr1NUw/hqdefault.jpg"
+    },
+    {
       "video_id": "s71Irn6XsCU",
       "channel": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
       "published_at": "2026-12-06T16:53:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s71Irn6XsCU/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/s71Irn6XsCU/hqdefault.jpg"
     },
     {
       "video_id": "YasAI8rFOjQ",
@@ -341,14 +355,6 @@
       "published_at": "2026-12-04T19:07:44+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fe5p8OwNa7s/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "7a0Zb9g1BvA",
-      "channel": "mbcrump",
-      "title": "PS5 14.40 Update: Stay on Lower Firmware",
-      "link": "https://www.youtube.com/watch?v=7a0Zb9g1BvA",
-      "published_at": "2026-12-04T19:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7a0Zb9g1BvA/hqdefault.jpg"
     }
   ]
 }
