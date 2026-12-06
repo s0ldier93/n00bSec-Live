@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:46:29Z",
+  "updated": "2026-12-06T21:56:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 27
+      "viewers": 21
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
