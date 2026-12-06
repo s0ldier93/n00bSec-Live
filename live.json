@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T17:56:29Z",
+  "updated": "2026-12-06T18:06:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 24
+      "viewers": 30
     },
     {
       "platform": "twitch",
@@ -20,25 +20,33 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 47
+      "viewers": 43
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 24
+      "viewers": 26
     }
   ],
-  "viewers_total": 102,
+  "viewers_total": 105,
   "videos": [
+    {
+      "video_id": "pqTjVXF_1jc",
+      "channel": "JohnHammond010",
+      "title": "Cybersecurity Never Stops",
+      "link": "https://www.youtube.com/watch?v=pqTjVXF_1jc",
+      "published_at": "2026-12-06T17:40:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg"
+    },
     {
       "video_id": "Yvafn9iwH0E",
       "channel": "HackerMentor",
@@ -353,15 +361,6 @@
       "link": "https://www.youtube.com/watch?v=CoTbtlyOqxQ",
       "published_at": "2026-12-04T20:04:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CoTbtlyOqxQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "fe5p8OwNa7s",
-      "channel": "TheShyHat",
-      "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
-      "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
-      "published_at": "2026-12-04T19:07:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fe5p8OwNa7s/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
