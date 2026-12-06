@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:26:28Z",
+  "updated": "2026-12-06T19:36:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,59 +13,59 @@
       "name": "FloraTheExplorer_cyber",
       "title": "OMG Parrot has a HTB distro, let's go check it out!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 5
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 7
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://twitch.tv/MDISEC",
-      "viewers": 46
+      "viewers": 57
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "ONKEY WATCHPARTY",
+      "title": "wikihow how freaky are you quiz",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 24
+      "viewers": 30
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 42
+      "viewers": 45
     },
     {
       "platform": "youtube",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "viewers": 70
+      "viewers": 81
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 18
+      "viewers": 28
     }
   ],
-  "viewers_total": 220,
+  "viewers_total": 275,
   "videos": [
     {
       "video_id": "Zv4MRviP0eY",
