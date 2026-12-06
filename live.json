@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:36:29Z",
+  "updated": "2026-12-06T21:46:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,27 +10,13 @@
     },
     {
       "platform": "twitch",
-      "name": "FloraTheExplorer_cyber",
-      "title": "OMG Parrot has a HTB distro, let's go check it out!",
-      "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 34
-    },
-    {
-      "platform": "twitch",
-      "name": "hadzah_fr",
-      "title": "hackthebox insane -> Rebound, no ia",
-      "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 6
-    },
-    {
-      "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 27
     }
   ],
-  "viewers_total": 49,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
