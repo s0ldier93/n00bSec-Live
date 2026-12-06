@@ -1,16 +1,47 @@
 {
-  "updated": "2026-12-06T16:56:31Z",
+  "updated": "2026-12-06T17:06:30Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "blackhatnoc",
+      "title": "Black Hat NOC",
+      "link": "https://twitch.tv/blackhatnoc",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Pierre, feuille, ciseau | HTB Paper",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 57
+      "viewers": 54
+    },
+    {
+      "platform": "twitch",
+      "name": "pebl3",
+      "title": "Hacking Shiz| !discord !youtube",
+      "link": "https://twitch.tv/pebl3",
+      "viewers": 5
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 60,
   "videos": [
+    {
+      "video_id": "Yvafn9iwH0E",
+      "channel": "HackerMentor",
+      "title": "\u00bfCaer\u00edas con este SMS? \ud83d\udce6 Real o estafa #shorts #ciberseguridad",
+      "link": "https://www.youtube.com/watch?v=Yvafn9iwH0E",
+      "published_at": "2026-12-06T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Yvafn9iwH0E/hqdefault.jpg"
+    },
+    {
+      "video_id": "s71Irn6XsCU",
+      "channel": "pebl3",
+      "title": "Hacking Shiz",
+      "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
+      "published_at": "2026-12-06T16:53:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s71Irn6XsCU/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "YasAI8rFOjQ",
       "channel": "TheGoodHackerTV",
@@ -318,23 +349,6 @@
       "link": "https://www.youtube.com/watch?v=7a0Zb9g1BvA",
       "published_at": "2026-12-04T19:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7a0Zb9g1BvA/hqdefault.jpg"
-    },
-    {
-      "video_id": "OGZSFD267X4",
-      "channel": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
-      "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "published_at": "2026-12-04T18:56:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OGZSFD267X4/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "4AwTrrUzEvg",
-      "channel": "Hackavis",
-      "title": "C\u00f3mo geolocalizar una direcci\u00f3n IP en un minuto",
-      "link": "https://www.youtube.com/watch?v=4AwTrrUzEvg",
-      "published_at": "2026-12-04T18:03:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4AwTrrUzEvg/hqdefault.jpg"
     }
   ]
 }
