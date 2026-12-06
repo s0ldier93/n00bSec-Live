@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-06T18:26:18Z",
+  "updated": "2026-12-06T18:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 33
+      "viewers": 21
     },
     {
       "platform": "twitch",
@@ -17,42 +17,57 @@
     },
     {
       "platform": "twitch",
+      "name": "hadzah_fr",
+      "title": "hackthebox insane -> Rebound, no ia",
+      "link": "https://twitch.tv/hadzah_fr",
+      "viewers": 6
+    },
+    {
+      "platform": "twitch",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://twitch.tv/MDISEC",
-      "viewers": 21
+      "viewers": 71
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 46
+      "viewers": 45
     },
     {
       "platform": "youtube",
       "name": "MDISEC",
       "title": "MDI LIVE. HACK THE PLANET !insta",
       "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "viewers": 15
+      "viewers": 57
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 27
+      "viewers": 35
     }
   ],
-  "viewers_total": 146,
+  "viewers_total": 241,
   "videos": [
+    {
+      "video_id": "CREX_6aIItU",
+      "channel": "MDISEC",
+      "title": "MDI LIVE. HACK THE PLANET !insta",
+      "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
+      "published_at": "2026-12-06T18:16:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CREX_6aIItU/hqdefault.jpg"
+    },
     {
       "video_id": "_Qf1qv9yJgc",
       "channel": "Hackavis",
@@ -367,14 +382,6 @@
       "published_at": "2026-12-04T20:26:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/y2CfG_8X3dU/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "CB2IgJxjsL4",
-      "channel": "MSec",
-      "title": "Pixel 7 Pro Battery and Screen Replacement",
-      "link": "https://www.youtube.com/watch?v=CB2IgJxjsL4",
-      "published_at": "2026-12-04T20:17:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CB2IgJxjsL4/hqdefault.jpg"
     }
   ]
 }
