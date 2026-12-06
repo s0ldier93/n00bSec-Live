@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:26:29Z",
+  "updated": "2026-12-06T21:36:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "FloraTheExplorer_cyber",
       "title": "OMG Parrot has a HTB distro, let's go check it out!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 40
+      "viewers": 34
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 8
     }
   ],
-  "viewers_total": 56,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
