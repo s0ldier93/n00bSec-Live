@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:26:29Z",
+  "updated": "2026-12-06T20:36:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,31 +20,31 @@
       "name": "hadzah_fr",
       "title": "hackthebox insane -> Rebound, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 10
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz| !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 39
+      "viewers": 38
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "viewers": 30
+      "viewers": 36
     }
   ],
-  "viewers_total": 112,
+  "viewers_total": 116,
   "videos": [
     {
       "video_id": "tjseTlrjb04",
