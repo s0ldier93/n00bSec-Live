@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07T14:06:30Z",
+  "updated": "2026-12-07T14:16:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -27,11 +27,27 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 7's Top Cyber News NOW! - Ep 1302",
       "link": "https://www.youtube.com/watch?v=WXz6Z-8Pmuc",
-      "viewers": 274
+      "viewers": 236
     }
   ],
-  "viewers_total": 284,
+  "viewers_total": 246,
   "videos": [
+    {
+      "video_id": "cdGvFnwqJZs",
+      "channel": "LuNiZz",
+      "title": "HERKES\u0130N SORDU\u011eU KARAKTER\u0130 CANLANDIRDIM!",
+      "link": "https://www.youtube.com/watch?v=cdGvFnwqJZs",
+      "published_at": "2026-12-07T14:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cdGvFnwqJZs/hqdefault.jpg"
+    },
+    {
+      "video_id": "_czIWRE3ngM",
+      "channel": "0xTib3rius",
+      "title": "AI Coding Agents Write Insecure Code. Here's the Fix.",
+      "link": "https://www.youtube.com/watch?v=_czIWRE3ngM",
+      "published_at": "2026-12-07T14:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_czIWRE3ngM/hqdefault.jpg"
+    },
     {
       "video_id": "1jygR80A9Hs",
       "channel": "NahamSec",
@@ -336,22 +352,6 @@
       "link": "https://www.youtube.com/watch?v=8ZUc6r2UTz8",
       "published_at": "2026-12-05T19:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8ZUc6r2UTz8/hqdefault.jpg"
-    },
-    {
-      "video_id": "QEmAAYN31p8",
-      "channel": "Hackavis",
-      "title": "Por qu\u00e9 nunca debes pixelar informaci\u00f3n sensible",
-      "link": "https://www.youtube.com/watch?v=QEmAAYN31p8",
-      "published_at": "2026-12-05T18:04:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QEmAAYN31p8/hqdefault.jpg"
-    },
-    {
-      "video_id": "i1Ov8ou3CSM",
-      "channel": "mbcrump",
-      "title": "GTA 6 Custom Radio: Play Your Own Music on Jailbroken PS5",
-      "link": "https://www.youtube.com/watch?v=i1Ov8ou3CSM",
-      "published_at": "2026-12-05T17:16:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i1Ov8ou3CSM/hqdefault.jpg"
     }
   ]
 }
