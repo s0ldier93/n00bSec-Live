@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T09:16:28Z",
+  "updated": "2026-12-07T09:26:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 1
+      "viewers": 2
     }
   ],
   "viewers_total": 11,
