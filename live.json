@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07T21:46:29Z",
+  "updated": "2026-12-07T21:56:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS - Talkin' Bout [infosec] News 2026-12-07",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 17,
   "videos": [
     {
       "video_id": "RWAWmRFKueI",
