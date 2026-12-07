@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-07T04:06:29Z",
+  "updated": "2026-12-07T04:16:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 42
+      "viewers": 41
     },
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Farmeando Aura en age o mythology retold \ud83e\udd75",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 2
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -44,8 +44,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 62,
+  "viewers_total": 64,
   "videos": [
+    {
+      "video_id": "aQX176Nl-hk",
+      "channel": "MDISEC",
+      "title": "90 Y\u0131l\u0131n En B\u00fcy\u00fck F\u0131rt\u0131nas\u0131nda Konferans D\u00fczenlemek | @LatentShiftAI  2026 Nas\u0131l Ge\u00e7ti?",
+      "link": "https://www.youtube.com/watch?v=aQX176Nl-hk",
+      "published_at": "2026-12-07T04:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/aQX176Nl-hk/hqdefault.jpg"
+    },
     {
       "video_id": "f7BUEgIUJs0",
       "channel": "BlaiseBits",
@@ -359,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=0MKSicDUy_8",
       "published_at": "2026-12-05T13:22:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0MKSicDUy_8/hqdefault.jpg"
-    },
-    {
-      "video_id": "TWJMHdTgQps",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2025 - Day 2 - Password Security - Key Under the Mat",
-      "link": "https://www.youtube.com/watch?v=TWJMHdTgQps",
-      "published_at": "2026-12-05T12:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TWJMHdTgQps/hqdefault.jpg"
     }
   ]
 }
