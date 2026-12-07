@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T12:06:30Z",
+  "updated": "2026-12-07T12:16:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -23,8 +23,24 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 14,
   "videos": [
+    {
+      "video_id": "3h4W-M6iwHQ",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 4 - Linux CLI - /home Alone",
+      "link": "https://www.youtube.com/watch?v=3h4W-M6iwHQ",
+      "published_at": "2026-12-07T12:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3h4W-M6iwHQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "p1QmAQ2_us8",
+      "channel": "jarnobaselier",
+      "title": "MCP Tool Poisoning Explained: Hack AI Agents & Steal Data with Hidden Instructions",
+      "link": "https://www.youtube.com/watch?v=p1QmAQ2_us8",
+      "published_at": "2026-12-07T12:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p1QmAQ2_us8/hqdefault.jpg"
+    },
     {
       "video_id": "OEG9dIGpKCg",
       "channel": "ElPinguinoDeMario",
@@ -329,23 +345,6 @@
       "link": "https://www.youtube.com/watch?v=9r_IORjlBdE",
       "published_at": "2026-12-05T16:58:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9r_IORjlBdE/hqdefault.jpg"
-    },
-    {
-      "video_id": "Caf5KQHkOtk",
-      "channel": "blacksincybersecurity",
-      "title": "Cloud Security and DevSecOps w/ Damien Burks - BIC Podcast Ep. #31",
-      "link": "https://www.youtube.com/watch?v=Caf5KQHkOtk",
-      "published_at": "2026-12-05T16:20:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Caf5KQHkOtk/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "FHoyQ4PRPxI",
-      "channel": "blacksincybersecurity",
-      "title": "Why does your API take 10 seconds? \u26a1\ud83e\udde0 #Coding #APIs",
-      "link": "https://www.youtube.com/watch?v=FHoyQ4PRPxI",
-      "published_at": "2026-12-05T16:13:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FHoyQ4PRPxI/hqdefault.jpg"
     }
   ]
 }
