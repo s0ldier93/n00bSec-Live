@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:36:30Z",
+  "updated": "2026-12-07T14:46:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,26 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 13,
   "videos": [
+    {
+      "video_id": "0BnawvsK-Ic",
+      "channel": "CyberWarriorStudios",
+      "title": "Don't Wait for New Year's: Finish 2026 Strong \ud83d\udcaa #Shorts",
+      "link": "https://www.youtube.com/watch?v=0BnawvsK-Ic",
+      "published_at": "2026-12-07T14:28:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0BnawvsK-Ic/hqdefault.jpg"
+    },
     {
       "video_id": "cdGvFnwqJZs",
       "channel": "LuNiZz",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
       "published_at": "2026-12-05T19:08:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Y7wvh5kX-ks/hqdefault.jpg"
-    },
-    {
-      "video_id": "8ZUc6r2UTz8",
-      "channel": "mbcrump",
-      "title": "PS4 14.04 Update and Kernel-Dumping Claim",
-      "link": "https://www.youtube.com/watch?v=8ZUc6r2UTz8",
-      "published_at": "2026-12-05T19:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8ZUc6r2UTz8/hqdefault.jpg"
     }
   ]
 }
