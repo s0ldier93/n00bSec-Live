@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-07T21:26:28Z",
+  "updated": "2026-12-07T21:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS - Talkin' Bout [infosec] News 2026-12-07",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 20
+      "viewers": 17
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 36,
+  "viewers_total": 32,
   "videos": [
     {
       "video_id": "RWAWmRFKueI",
