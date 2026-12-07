@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:46:29Z",
+  "updated": "2026-12-07T19:56:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 20
+      "viewers": 29
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 41,
   "videos": [
     {
       "video_id": "b77gZa-ZFIQ",
