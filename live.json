@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-07T03:36:29Z",
+  "updated": "2026-12-07T03:46:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 29
+      "viewers": 36
+    },
+    {
+      "platform": "twitch",
+      "name": "c04tl",
+      "title": "Farmeando Aura en age o mythology retold \ud83e\udd75",
+      "link": "https://twitch.tv/c04tl",
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -34,7 +41,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=f7BUEgIUJs0",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -44,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 60,
   "videos": [
     {
       "video_id": "f7BUEgIUJs0",
