@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-07T07:36:29Z",
+  "updated": "2026-12-07T07:46:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "w_HzcD5plAg",
+      "channel": "Khaos_Farbauti",
+      "title": "LE VILAIN PETIT CHATBOT | HTB Paper",
+      "link": "https://www.youtube.com/watch?v=w_HzcD5plAg",
+      "published_at": "2026-12-07T07:35:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w_HzcD5plAg/hqdefault.jpg"
+    },
     {
       "video_id": "aQX176Nl-hk",
       "channel": "MDISEC",
@@ -338,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=GfoKiRdMhSs",
       "published_at": "2026-12-05T15:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/GfoKiRdMhSs/hqdefault.jpg"
-    },
-    {
-      "video_id": "0MKSicDUy_8",
-      "channel": "hack_smarter",
-      "title": "[Day 5] - Hack Smarter Christmas! (Edge)",
-      "link": "https://www.youtube.com/watch?v=0MKSicDUy_8",
-      "published_at": "2026-12-05T13:22:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0MKSicDUy_8/hqdefault.jpg"
     }
   ]
 }
