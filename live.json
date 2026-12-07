@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-07T20:26:29Z",
+  "updated": "2026-12-07T20:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "nasa",
       "title": "First Images From NASA's Nancy Grace Roman Space Telescope",
       "link": "https://twitch.tv/nasa",
-      "viewers": 0
+      "viewers": 9056
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 9094,
   "videos": [
     {
       "video_id": "tnvpBFF6l3A",
