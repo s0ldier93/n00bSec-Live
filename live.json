@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07T11:06:30Z",
+  "updated": "2026-12-07T11:16:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,8 +23,24 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "OEG9dIGpKCg",
+      "channel": "ElPinguinoDeMario",
+      "title": "Truco para Encontrar Vulnerabilidad F\u00e1cilmente",
+      "link": "https://www.youtube.com/watch?v=OEG9dIGpKCg",
+      "published_at": "2026-12-07T11:09:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OEG9dIGpKCg/hqdefault.jpg"
+    },
+    {
+      "video_id": "RTlL0qGwzuU",
+      "channel": "DCCyberSec",
+      "title": "Sam Altman vs. The World",
+      "link": "https://www.youtube.com/watch?v=RTlL0qGwzuU",
+      "published_at": "2026-12-07T11:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RTlL0qGwzuU/hqdefault.jpg"
+    },
     {
       "video_id": "Jio3KFaqm8E",
       "channel": "TheGoodHackerTV",
@@ -330,22 +346,6 @@
       "link": "https://www.youtube.com/watch?v=FHoyQ4PRPxI",
       "published_at": "2026-12-05T16:13:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FHoyQ4PRPxI/hqdefault.jpg"
-    },
-    {
-      "video_id": "Q4fag_XOR_g",
-      "channel": "CyberWarriorStudios",
-      "title": "Title: If Your System Crashes During a Pen Test, Fix It \ud83d\udca5 #shorts",
-      "link": "https://www.youtube.com/watch?v=Q4fag_XOR_g",
-      "published_at": "2026-12-05T15:58:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Q4fag_XOR_g/hqdefault.jpg"
-    },
-    {
-      "video_id": "rI9NxqZYffE",
-      "channel": "ippsec",
-      "title": "HackThebox - Bedside",
-      "link": "https://www.youtube.com/watch?v=rI9NxqZYffE",
-      "published_at": "2026-12-05T15:04:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rI9NxqZYffE/hqdefault.jpg"
     }
   ]
 }
