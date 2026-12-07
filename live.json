@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T22:16:29Z",
+  "updated": "2026-12-07T22:26:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS - Talkin' Bout [infosec] News 2026-12-07",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 12
+      "viewers": 9
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 20,
   "videos": [
     {
       "video_id": "RWAWmRFKueI",
