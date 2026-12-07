@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T16:56:29Z",
+  "updated": "2026-12-07T17:06:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -16,15 +16,45 @@
       "viewers": 6
     },
     {
+      "platform": "twitch",
+      "name": "johnhammond010",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "link": "https://twitch.tv/johnhammond010",
+      "viewers": 6
+    },
+    {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "JohnHammond010",
+      "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
+      "link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+      "viewers": 30
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 49,
   "videos": [
+    {
+      "video_id": "pryzRTl0zK4",
+      "channel": "gerald_auger_simplycyber",
+      "title": "How Do You Prove a User Opened a Malicious Attachment? | DFIR Interview (3/5)",
+      "link": "https://www.youtube.com/watch?v=pryzRTl0zK4",
+      "published_at": "2026-12-07T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pryzRTl0zK4/hqdefault.jpg"
+    },
+    {
+      "video_id": "PncAkluF98E",
+      "channel": "CyberWarriorStudios",
+      "title": "Cybersecurity Isn't Entry-Level: Build Your IT Skills First \ud83d\udee1\ufe0f #shorts",
+      "link": "https://www.youtube.com/watch?v=PncAkluF98E",
+      "published_at": "2026-12-07T16:47:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PncAkluF98E/hqdefault.jpg"
+    },
     {
       "video_id": "v4LfwrgUpus",
       "channel": "Critical_Thinking",
@@ -329,22 +359,6 @@
       "link": "https://www.youtube.com/watch?v=ZtYixCqsGJM",
       "published_at": "2026-12-06T02:00:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZtYixCqsGJM/hqdefault.jpg"
-    },
-    {
-      "video_id": "pOkZyX7F-kI",
-      "channel": "mbcrump",
-      "title": "Kstuff-NG 1.03 Beta: PS5 FPKG Installation Fixes",
-      "link": "https://www.youtube.com/watch?v=pOkZyX7F-kI",
-      "published_at": "2026-12-05T23:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pOkZyX7F-kI/hqdefault.jpg"
-    },
-    {
-      "video_id": "mKoEDakw7jE",
-      "channel": "pebl3",
-      "title": "In 2015 a power worker watched his own mouse pointer switch off the lights.",
-      "link": "https://www.youtube.com/watch?v=mKoEDakw7jE",
-      "published_at": "2026-12-05T22:01:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mKoEDakw7jE/hqdefault.jpg"
     }
   ]
 }
