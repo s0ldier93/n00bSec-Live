@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:06:30Z",
+  "updated": "2026-12-07T16:16:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "v4LfwrgUpus",
+      "channel": "Critical_Thinking",
+      "title": "This tip changed how they hack forever",
+      "link": "https://www.youtube.com/watch?v=v4LfwrgUpus",
+      "published_at": "2026-12-07T16:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/v4LfwrgUpus/hqdefault.jpg"
+    },
     {
       "video_id": "sppViicNWyc",
       "channel": "SecurityWeekly",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=mKoEDakw7jE",
       "published_at": "2026-12-05T22:01:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mKoEDakw7jE/hqdefault.jpg"
-    },
-    {
-      "video_id": "No-kW6_kmLI",
-      "channel": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
-      "published_at": "2026-12-05T20:37:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/No-kW6_kmLI/hqdefault.jpg"
     }
   ]
 }
