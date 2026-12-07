@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:16:28Z",
+  "updated": "2026-12-07T02:26:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 12
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -41,14 +41,14 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=f7BUEgIUJs0",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -58,7 +58,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "f7BUEgIUJs0",
