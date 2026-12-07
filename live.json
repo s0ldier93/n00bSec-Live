@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T20:06:30Z",
+  "updated": "2026-12-07T20:16:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 36
+      "viewers": 46
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 57,
   "videos": [
     {
       "video_id": "tnvpBFF6l3A",
