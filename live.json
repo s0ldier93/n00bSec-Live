@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:46:29Z",
+  "updated": "2026-12-07T13:56:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,11 +27,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 7's Top Cyber News NOW! - Ep 1302",
       "link": "https://www.youtube.com/watch?v=WXz6Z-8Pmuc",
-      "viewers": 354
+      "viewers": 325
     }
   ],
-  "viewers_total": 364,
+  "viewers_total": 335,
   "videos": [
+    {
+      "video_id": "1jygR80A9Hs",
+      "channel": "NahamSec",
+      "title": "I Hosted My First Hacker Conference With Live Targets",
+      "link": "https://www.youtube.com/watch?v=1jygR80A9Hs",
+      "published_at": "2026-12-07T13:45:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1jygR80A9Hs/hqdefault.jpg"
+    },
     {
       "video_id": "3h4W-M6iwHQ",
       "channel": "TheShyHat",
@@ -344,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=i1Ov8ou3CSM",
       "published_at": "2026-12-05T17:16:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/i1Ov8ou3CSM/hqdefault.jpg"
-    },
-    {
-      "video_id": "9r_IORjlBdE",
-      "channel": "Cyber_Insecurity",
-      "title": "If he sold the chips, it is treason",
-      "link": "https://www.youtube.com/watch?v=9r_IORjlBdE",
-      "published_at": "2026-12-05T16:58:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9r_IORjlBdE/hqdefault.jpg"
     }
   ]
 }
