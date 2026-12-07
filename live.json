@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-07T18:16:09Z",
+  "updated": "2026-12-07T18:26:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 8
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 24
+      "viewers": 33
     },
     {
       "platform": "youtube",
@@ -34,10 +34,10 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://www.youtube.com/watch?v=jQAFYtocOYM",
-      "viewers": 59
+      "viewers": 60
     }
   ],
-  "viewers_total": 99,
+  "viewers_total": 105,
   "videos": [
     {
       "video_id": "Qsh7MimQoVs",
