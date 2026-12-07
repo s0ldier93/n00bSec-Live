@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-07T10:46:29Z",
+  "updated": "2026-12-07T10:56:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 2
     }
   ],
   "viewers_total": 13,
   "videos": [
+    {
+      "video_id": "Jio3KFaqm8E",
+      "channel": "TheGoodHackerTV",
+      "title": "S\u00edgueme y aprende ciberseguridad! #ciberseguridad #hacking",
+      "link": "https://www.youtube.com/watch?v=Jio3KFaqm8E",
+      "published_at": "2026-12-07T10:49:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Jio3KFaqm8E/hqdefault.jpg"
+    },
     {
       "video_id": "ahdrYDaf8xQ",
       "channel": "SecurityWeekly",
@@ -338,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=rI9NxqZYffE",
       "published_at": "2026-12-05T15:04:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rI9NxqZYffE/hqdefault.jpg"
-    },
-    {
-      "video_id": "V1J_I3Wk5ns",
-      "channel": "HackerMentor",
-      "title": "\u00bfTu PC est\u00e1 enviando datos a un hacker? Rev\u00edsalo con netstat y tasklist #shorts",
-      "link": "https://www.youtube.com/watch?v=V1J_I3Wk5ns",
-      "published_at": "2026-12-05T15:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/V1J_I3Wk5ns/hqdefault.jpg"
     }
   ]
 }
