@@ -1,37 +1,45 @@
 {
-  "updated": "2026-12-07T19:56:29Z",
+  "updated": "2026-12-07T20:06:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 29
+      "viewers": 36
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 46,
   "videos": [
+    {
+      "video_id": "tnvpBFF6l3A",
+      "channel": "SecurityWeekly",
+      "title": "Your Vendors May Not Be Quantum Ready",
+      "link": "https://www.youtube.com/watch?v=tnvpBFF6l3A",
+      "published_at": "2026-12-07T20:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tnvpBFF6l3A/hqdefault.jpg"
+    },
     {
       "video_id": "b77gZa-ZFIQ",
       "channel": "hack_smarter",
@@ -344,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=STKhb2Hrcvg",
       "published_at": "2026-12-06T13:53:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/STKhb2Hrcvg/hqdefault.jpg"
-    },
-    {
-      "video_id": "Y_BdsyyLEBU",
-      "channel": "overgrowncarrot1",
-      "title": "Edge",
-      "link": "https://www.youtube.com/watch?v=Y_BdsyyLEBU",
-      "published_at": "2026-12-06T13:00:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y_BdsyyLEBU/hqdefault.jpg"
     }
   ]
 }
