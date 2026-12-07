@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:36:28Z",
+  "updated": "2026-12-07T02:46:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 17
+      "viewers": 14
     },
     {
       "platform": "twitch",
@@ -27,21 +27,21 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "AI Bubble bursting| Annual Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-6-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 12
+      "viewers": 11
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=f7BUEgIUJs0",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 41,
   "videos": [
     {
       "video_id": "f7BUEgIUJs0",
