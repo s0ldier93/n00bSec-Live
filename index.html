@@ -298,7 +298,106 @@
     -webkit-box-orient: vertical;
   }
   .recentItem .rmeta { font-size: 11px; color: #9aa0ab; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  /* ---- Resource Library (resources.json, curated from Discord #resource-videos) ---- */
+  #libraryBtn {
+    background: #161920; color: #e6e6e6; border: 1px solid #2b2f3a; padding: 8px 14px;
+    border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600;
+  }
+  #libraryBtn:hover { background: #1d2129; border-color: #39d98a; }
+  #librarySection { padding: 16px 20px 24px; border-top: 1px solid #23262e; scroll-margin-top: 64px; }
+  #librarySection[hidden] { display: none; }
+  .libHead { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .libHead h2 { font-size: 18px; margin: 0; }
+  .libHead .libSub { color: #9aa0ab; font-size: 13px; }
+  .libHead .libSub a { color: #a970ff; }
+  #libSearch {
+    margin-left: auto; background: #0d0f14; color: #e6e6e6; border: 1px solid #2b2f3a; border-radius: 6px;
+    padding: 7px 10px; font-size: 13px; width: 240px; max-width: 100%;
+  }
+  #libSearch:focus { outline: none; border-color: #39d98a; }
+  #libCats { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  .libCat {
+    background: #161920; color: #c9ccd3; border: 1px solid #2b2f3a; border-radius: 999px; padding: 5px 11px;
+    font-size: 12.5px; cursor: pointer; white-space: nowrap;
+  }
+  .libCat:hover { border-color: #39d98a; color: #fff; }
+  .libCat.active { background: #12352a; border-color: #39d98a; color: #fff; font-weight: 600; }
+  .libCat .n { color: #7d8390; margin-left: 4px; font-size: 11px; }
+  .libCat.active .n { color: #8fe3b9; }
+  #libBody { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 16px; align-items: start; }
+  #libPlayer {
+    background: #161920; border: 1px solid #23262e; border-radius: 10px; overflow: hidden;
+    position: sticky; top: 70px;
+  }
+  #libPlayer .libBar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-bottom: 1px solid #23262e; min-width: 0; }
+  #libPlayer .libNow { flex: 1; min-width: 0; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #libPlayer .libNow b { color: #39d98a; font-weight: 600; }
+  #libPlayer .libBar button, #libPlayer .libBar a {
+    background: #0d0f14; color: #e6e6e6; border: 1px solid #2b2f3a; border-radius: 6px; padding: 5px 9px;
+    font-size: 12.5px; cursor: pointer; text-decoration: none; white-space: nowrap; flex-shrink: 0;
+  }
+  #libPlayer .libBar button:hover, #libPlayer .libBar a:hover { border-color: #39d98a; }
+  #libPlayer .libBar button:disabled { opacity: .4; cursor: default; border-color: #2b2f3a; }
+  #libScreen { position: relative; aspect-ratio: 16 / 9; background: #000; }
+  #libScreen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  #libScreen .libIdle {
+    position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 8px; color: #9aa0ab; font-size: 14px; text-align: center; padding: 20px;
+    background: radial-gradient(ellipse at center, #14261f 0%, #000 70%);
+  }
+  #libScreen .libIdle .big { font-size: 40px; }
+  /* Fullscreen: the whole player (bar + screen) so prev/next stay usable. */
+  #libPlayer:fullscreen { display: flex; flex-direction: column; border-radius: 0; border: 0; position: static; }
+  #libPlayer:fullscreen #libScreen { flex: 1; aspect-ratio: auto; }
+  #libPlayer:-webkit-full-screen { display: flex; flex-direction: column; width: 100%; height: 100%; }
+  #libPlayer:-webkit-full-screen #libScreen { flex: 1; aspect-ratio: auto; }
+  #libList { max-height: calc(100vh - 140px); overflow-y: auto; padding-right: 4px; }
+  .libGroupTitle {
+    font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: #8fe3b9;
+    margin: 14px 0 6px; padding-bottom: 4px; border-bottom: 1px solid #23262e;
+  }
+  .libGroupTitle:first-child { margin-top: 0; }
+  .libGroupTitle .cat { color: #7d8390; }
+  .libItem {
+    display: flex; gap: 10px; align-items: center; padding: 7px; border-radius: 8px; cursor: pointer;
+    background: #161920; margin-bottom: 6px; border: 1px solid transparent; text-decoration: none; color: inherit;
+  }
+  .libItem:hover { border-color: #2f6b52; background: #19201d; }
+  .libItem.current { border-color: #39d98a; background: #12352a; }
+  .libItem.gone { opacity: .45; cursor: default; }
+  .libItem .th {
+    width: 96px; height: 54px; flex-shrink: 0; border-radius: 5px; background: #0d0f14 center / cover no-repeat;
+    position: relative; display: flex; align-items: center; justify-content: center; font-size: 22px;
+  }
+  .libItem .th.round { width: 54px; margin: 0 21px; border-radius: 50%; }
+  .libItem .th .stack {
+    position: absolute; right: 0; top: 0; bottom: 0; width: 40%; background: rgba(0,0,0,.72); color: #fff;
+    font-size: 11px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 0 5px 5px 0;
+  }
+  .libItem .info { min-width: 0; flex: 1; }
+  .libItem .lt {
+    font-size: 13px; font-weight: 600; line-height: 1.3; overflow: hidden;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  }
+  .libItem .lm { font-size: 11.5px; color: #9aa0ab; margin-top: 3px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .libBadge { font-size: 10px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; background: #23262e; color: #c9ccd3; }
+  .libBadge.video { background: #3a1d1d; color: #ff8a8a; }
+  .libBadge.playlist { background: #1d2a3a; color: #7cc4ff; }
+  .libBadge.channel { background: #2c1f3d; color: #c9a3ff; }
+  .libBadge.link { background: #2a2a1d; color: #e6d27a; }
+  .libBadge.new { background: #12352a; color: #39d98a; }
+  .libBadge.warn { background: #3a2c14; color: #ffb454; }
+  .libEmpty { color: #9aa0ab; font-size: 13px; padding: 20px 4px; }
+  @media (max-width: 1100px) {
+    #libBody { grid-template-columns: 1fr; }
+    #libPlayer { position: static; }
+    #libList { max-height: none; }
+  }
+
   @media (max-width: 800px) {
+    #librarySection { padding: 14px 12px 20px; }
+    #libSearch { margin-left: 0; width: 100%; }
+    #libPlayer .libBar .hideSm { display: none; }
     #layout { flex-direction: column; }
     #sidebar {
       width: 100%;
@@ -321,6 +420,7 @@
   <div id="presenceNote" title="People with this page open right now"></div>
   <div id="errorNote">⚠ last check failed</div>
   <div id="headerActions">
+    <button id="libraryBtn" type="button" title="Curated learning videos and playlists from the n00b_Sec Discord">📚 Library</button>
     <button id="recentBtn" type="button">▶️ Recent uploads</button>
     <button id="multitwitchBtn" type="button">📺 Watch all on Multitwitch</button>
     <a id="discordBtn" href="https://discord.gg/n00b" target="_blank" rel="noopener noreferrer">💬 Join the Discord</a>
@@ -365,6 +465,31 @@
   </aside>
   <div id="content">
     <main id="grid"></main>
+    <!-- Resource Library: categories + list from resources.json (curated from Discord #resource-videos),
+         played in its own player window (fullscreen-able). Built by the library script at the bottom. -->
+    <section id="librarySection" hidden>
+      <div class="libHead">
+        <h2>📚 n00bSec Library</h2>
+        <span class="libSub" id="libSub"></span>
+        <input id="libSearch" type="search" placeholder="Search the library…" aria-label="Search the library">
+      </div>
+      <nav id="libCats" aria-label="Library categories"></nav>
+      <div id="libBody">
+        <div id="libPlayer">
+          <div class="libBar">
+            <button type="button" id="libPrev" title="Previous in list" disabled>◀</button>
+            <button type="button" id="libNext" title="Next in list" disabled>▶</button>
+            <div class="libNow" id="libNow">Pick a video, playlist or channel →</div>
+            <a id="libExt" class="hideSm" href="#" target="_blank" rel="noopener noreferrer" hidden>YouTube ↗</a>
+            <button type="button" id="libFs" title="Fullscreen (F)">⛶ Fullscreen</button>
+          </div>
+          <div id="libScreen">
+            <div class="libIdle"><div class="big">📚</div><div>Choose a category, then click anything in the list to watch it here.</div></div>
+          </div>
+        </div>
+        <div id="libList" aria-live="polite"></div>
+      </div>
+    </section>
     <!-- Click-to-play panes for the same uploads; rebuilt incrementally so a playing video survives the poll. -->
     <section id="recentSection">
       <h2 id="recentHeading">Recent YouTube uploads</h2>
@@ -839,11 +964,12 @@
     btn.textContent = '📺 Resume n00bSec TV';
     btn.addEventListener('click', function () {
       videoEls.forEach(function (entry) { resetVideo(entry); });
+      if (window.n00bLib) window.n00bLib.stop();
       startTv(tvVideos());
       idle.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     box.appendChild(btn);
-    setTvBody(box, '📺 n00bSec TV', 'Paused while you watch a video below');
+    setTvBody(box, '📺 n00bSec TV', 'Paused while you watch another video');
     idle.playing = false;
   }
 
@@ -949,8 +1075,9 @@
     if (!entry) return;
     if (scroll) entry.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
     if (entry.playing) return;
-    // Only one player at a time: stop the idle TV and reset any other card back to its poster.
+    // Only one player at a time: stop the idle TV, the library player, and reset any other card back to its poster.
     stopTv();
+    if (window.n00bLib) window.n00bLib.stop();
     videoEls.forEach(function (other, otherId) {
       if (otherId !== id && other.playing) resetVideo(other);
     });
@@ -1136,6 +1263,281 @@
     }
   }
   startPresence();
+
+  /* Lets the library (separate script below) pause the idle TV and the recent-upload panes. */
+  window.n00bTV = {
+    quiet: function () {
+      stopTv();
+      videoEls.forEach(function (entry) { resetVideo(entry); });
+    }
+  };
+})();
+</script>
+<script>
+/* ---- n00bSec Library ----
+   resources.json = the curated videos/playlists/channels from Discord #resource-videos (categorised; the
+   loose posts were slotted into the best-fitting category, flagged "new"). Visitors pick a category chip
+   (or search), click an item, and it plays in the library's own player window, which can go fullscreen.
+   Videos embed directly, playlists as videoseries, channels as their uploads playlist (UU…), and plain
+   websites open in a new tab. Deep links: #library or #library/<category-id>. */
+(function () {
+  'use strict';
+  var section = document.getElementById('librarySection');
+  var catsEl = document.getElementById('libCats');
+  var listEl = document.getElementById('libList');
+  var screen = document.getElementById('libScreen');
+  var player = document.getElementById('libPlayer');
+  var nowEl = document.getElementById('libNow');
+  var extEl = document.getElementById('libExt');
+  var prevBtn = document.getElementById('libPrev');
+  var nextBtn = document.getElementById('libNext');
+  var fsBtn = document.getElementById('libFs');
+  var search = document.getElementById('libSearch');
+  var idleHtml = screen.innerHTML;
+
+  var data = null;
+  var activeCat = 'all';
+  var visible = [];     // playable items currently listed, in order (for prev/next)
+  var current = null;   // item playing
+  var rowEls = new Map();
+
+  var TYPE_LABEL = { video: 'VIDEO', playlist: 'PLAYLIST', channel: 'CHANNEL', link: 'WEBSITE' };
+  var TYPE_ICON = { video: '▶️', playlist: '📃', channel: '📺', link: '🔗' };
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function playable(it) { return it.t !== 'link' && !it.flag; }
+  function label(it) { return it.title || it.yt || it.handle || it.url; }
+
+  function embedUrl(it) {
+    var base = 'https://www.youtube.com/embed/';
+    var q = 'autoplay=1&rel=0&playsinline=1';
+    if (it.t === 'video') return base + encodeURIComponent(it.id) + '?' + q;
+    return base + 'videoseries?list=' + encodeURIComponent(it.id) + '&' + q;   // playlist or channel uploads (UU…)
+  }
+
+  function allItems() {
+    var out = [];
+    data.categories.forEach(function (c) {
+      c.groups.forEach(function (g) {
+        g.items.forEach(function (it) { out.push({ it: it, cat: c, group: g }); });
+      });
+    });
+    return out;
+  }
+
+  function renderCats() {
+    catsEl.textContent = '';
+    var total = allItems().length;
+    function chip(id, text, n) {
+      var b = el('button', 'libCat' + (id === activeCat ? ' active' : ''));
+      b.type = 'button';
+      b.textContent = text;
+      b.appendChild(el('span', 'n', String(n)));
+      b.addEventListener('click', function () { selectCat(id, true); });
+      catsEl.appendChild(b);
+    }
+    chip('all', '🗂️ All', total);
+    data.categories.forEach(function (c) {
+      var n = c.groups.reduce(function (s, g) { return s + g.items.length; }, 0);
+      chip(c.id, c.icon + ' ' + c.name, n);
+    });
+  }
+
+  function makeRow(it) {
+    var a = el('a', 'libItem' + (it.flag === 'gone' ? ' gone' : ''));
+    a.href = it.url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    var th = el('div', 'th' + (it.t === 'channel' ? ' round' : ''));
+    if (it.thumb) th.style.backgroundImage = 'url("' + it.thumb.replace(/"/g, '%22') + '")';
+    else th.textContent = TYPE_ICON[it.t] || '▶️';
+    if (it.t === 'playlist' && it.thumb) {
+      var st = el('div', 'stack');
+      st.appendChild(el('div', null, '☰'));
+      if (it.count) st.appendChild(el('div', null, String(it.count)));
+      th.appendChild(st);
+    }
+    var info = el('div', 'info');
+    var t = el('div', 'lt', label(it));
+    t.title = it.yt && it.yt !== it.title ? it.yt : label(it);
+    info.appendChild(t);
+    var m = el('div', 'lm');
+    m.appendChild(el('span', 'libBadge ' + it.t, TYPE_LABEL[it.t] || it.t));
+    if (it.new) m.appendChild(el('span', 'libBadge new', 'NEW'));
+    if (it.flag === 'noembed') m.appendChild(el('span', 'libBadge warn', 'OPENS ON YOUTUBE'));
+    if (it.flag === 'gone') m.appendChild(el('span', 'libBadge warn', 'UNAVAILABLE'));
+    if (it.by) m.appendChild(el('span', null, it.by));
+    if (it.t === 'playlist' && it.count) m.appendChild(el('span', null, '· ' + it.count + ' videos'));
+    info.appendChild(m);
+    a.appendChild(th);
+    a.appendChild(info);
+    a.addEventListener('click', function (e) {
+      if (it.flag === 'gone') { e.preventDefault(); return; }
+      if (!playable(it)) return;                                   // websites / no-embed: follow the link
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1) return;   // let ctrl/middle-click open YouTube
+      e.preventDefault();
+      play(it);
+    });
+    rowEls.set(it, a);
+    return a;
+  }
+
+  function renderList() {
+    listEl.textContent = '';
+    rowEls.clear();
+    visible = [];
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    data.categories.forEach(function (c) {
+      if (!q && activeCat !== 'all' && c.id !== activeCat) return;
+      c.groups.forEach(function (g) {
+        var items = g.items.filter(function (it) {
+          if (!q) return true;
+          return [it.title, it.by, it.yt, it.handle, g.name, c.name].join(' ').toLowerCase().indexOf(q) !== -1;
+        });
+        if (!items.length) return;
+        var head = el('div', 'libGroupTitle');
+        if (activeCat === 'all' || q) {
+          head.appendChild(el('span', 'cat', c.icon + ' ' + c.name + (g.name ? ' · ' : '')));
+        }
+        if (g.name) head.appendChild(document.createTextNode(g.name));
+        if (head.childNodes.length) listEl.appendChild(head);
+        items.forEach(function (it) {
+          listEl.appendChild(makeRow(it));
+          if (playable(it)) visible.push(it);
+          shown++;
+        });
+      });
+    });
+    if (!shown) listEl.appendChild(el('div', 'libEmpty', q ? 'Nothing matches “' + search.value + '”.' : 'Nothing here yet.'));
+    markCurrent();
+    updateNav();
+  }
+
+  function markCurrent() {
+    rowEls.forEach(function (row, it) { row.classList.toggle('current', it === current); });
+  }
+  function updateNav() {
+    var i = visible.indexOf(current);
+    prevBtn.disabled = !current || i <= 0;
+    nextBtn.disabled = !visible.length || (!!current && i === visible.length - 1);
+  }
+
+  function play(it) {
+    if (window.n00bTV) window.n00bTV.quiet();   // one sound source at a time
+    current = it;
+    screen.textContent = '';
+    var f = document.createElement('iframe');
+    f.src = embedUrl(it);
+    f.allowFullscreen = true;
+    f.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
+    f.title = label(it);
+    screen.appendChild(f);
+    nowEl.textContent = '';
+    nowEl.appendChild(el('b', null, (TYPE_ICON[it.t] || '') + ' '));
+    nowEl.appendChild(document.createTextNode(label(it) + (it.by ? ' — ' + it.by : '')));
+    nowEl.title = nowEl.textContent;
+    extEl.href = it.url;
+    extEl.hidden = false;
+    markCurrent();
+    updateNav();
+    var row = rowEls.get(it);
+    if (row && row.scrollIntoViewIfNeeded) row.scrollIntoViewIfNeeded(false);
+  }
+
+  function stop() {
+    if (!current) return;
+    current = null;
+    screen.innerHTML = idleHtml;
+    nowEl.textContent = 'Pick a video, playlist or channel →';
+    extEl.hidden = true;
+    markCurrent();
+    updateNav();
+  }
+
+  function step(d) {
+    if (!visible.length) return;
+    var i = visible.indexOf(current);
+    var n = i === -1 ? 0 : i + d;
+    if (n >= 0 && n < visible.length) play(visible[n]);
+  }
+  prevBtn.addEventListener('click', function () { step(-1); });
+  nextBtn.addEventListener('click', function () { step(1); });
+
+  function isFs() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function toggleFs() {
+    if (isFs()) {
+      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    } else if (player.requestFullscreen) {
+      player.requestFullscreen().catch(function () {});
+    } else if (player.webkitRequestFullscreen) {
+      player.webkitRequestFullscreen();
+    } else {
+      // iOS Safari: no element fullscreen — the YouTube player's own ⛶ button still works.
+      var f = screen.querySelector('iframe');
+      if (f && f.webkitEnterFullscreen) f.webkitEnterFullscreen();
+    }
+  }
+  function syncFsLabel() { fsBtn.textContent = isFs() ? '✕ Exit fullscreen' : '⛶ Fullscreen'; }
+  fsBtn.addEventListener('click', toggleFs);
+  document.addEventListener('fullscreenchange', syncFsLabel);
+  document.addEventListener('webkitfullscreenchange', syncFsLabel);
+  document.addEventListener('keydown', function (e) {
+    if (e.target && /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+    if ((e.key === 'f' || e.key === 'F') && current && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); toggleFs(); }
+  });
+
+  function selectCat(id, fromClick) {
+    activeCat = id;
+    if (fromClick && search.value) search.value = '';
+    renderCats();
+    renderList();
+    try { history.replaceState(null, '', '#library' + (id !== 'all' ? '/' + id : '')); } catch (e) {}
+  }
+
+  var searchTimer = null;
+  search.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(renderList, 120);
+  });
+
+  function openFromHash(scroll) {
+    var m = /^#library(?:\/([\w-]+))?$/.exec(location.hash);
+    if (!m) return;
+    var id = m[1] && data.categories.some(function (c) { return c.id === m[1]; }) ? m[1] : 'all';
+    selectCat(id, false);
+    if (scroll) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  document.getElementById('libraryBtn').addEventListener('click', function () {
+    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  fetch('resources.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      data = d;
+      var n = allItems().length;
+      var sub = document.getElementById('libSub');
+      sub.textContent = n + ' hand-picked videos, playlists & channels from the ';
+      var a = el('a', null, '#resource-videos');
+      a.href = 'https://discord.gg/n00b'; a.target = '_blank'; a.rel = 'noopener noreferrer';
+      sub.appendChild(a);
+      sub.appendChild(document.createTextNode(' channel'));
+      section.hidden = false;
+      renderCats();
+      renderList();
+      if (location.hash.indexOf('#library') === 0) openFromHash(true);
+      window.addEventListener('hashchange', function () { openFromHash(true); });
+    })
+    .catch(function () { document.getElementById('libraryBtn').style.display = 'none'; });
+
+  window.n00bLib = { stop: stop };
 })();
 </script>
 </body>
