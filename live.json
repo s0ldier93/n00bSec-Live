@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:56:28Z",
+  "updated": "2026-12-07T13:06:13Z",
   "streams": [
     {
       "platform": "twitch",
@@ -21,9 +21,16 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 7's Top Cyber News NOW! - Ep 1302",
+      "link": "https://www.youtube.com/watch?v=WXz6Z-8Pmuc",
+      "viewers": 139
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 154,
   "videos": [
     {
       "video_id": "3h4W-M6iwHQ",
