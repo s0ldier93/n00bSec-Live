@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T20:56:29Z",
+  "updated": "2026-12-07T21:06:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "nasa",
       "title": "First Images From NASA's Nancy Grace Roman Space Telescope",
       "link": "https://twitch.tv/nasa",
-      "viewers": 16924
+      "viewers": 17911
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 25
+      "viewers": 24
     },
     {
       "platform": "youtube",
@@ -37,8 +37,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 16963,
+  "viewers_total": 17947,
   "videos": [
+    {
+      "video_id": "RWAWmRFKueI",
+      "channel": "HackerMentor",
+      "title": "La vida como hacker \u00faltimamente \ud83e\udee0 #shorts",
+      "link": "https://www.youtube.com/watch?v=RWAWmRFKueI",
+      "published_at": "2026-12-07T20:59:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/RWAWmRFKueI/hqdefault.jpg"
+    },
     {
       "video_id": "tnvpBFF6l3A",
       "channel": "SecurityWeekly",
@@ -351,14 +359,6 @@
       "link": "https://www.youtube.com/watch?v=YasAI8rFOjQ",
       "published_at": "2026-12-06T16:05:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/YasAI8rFOjQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "STKhb2Hrcvg",
-      "channel": "CyberWarriorStudios",
-      "title": "AI Without Human Oversight Can Crash Your Systems \ud83e\udd16 #shorts",
-      "link": "https://www.youtube.com/watch?v=STKhb2Hrcvg",
-      "published_at": "2026-12-06T13:53:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/STKhb2Hrcvg/hqdefault.jpg"
     }
   ]
 }
