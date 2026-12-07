@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T00:56:29Z",
+  "updated": "2026-12-07T01:06:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "the migration path from X11 to wayland (i3 to sway)",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 461
+      "viewers": 500
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -44,7 +44,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 488,
+  "viewers_total": 528,
   "videos": [
     {
       "video_id": "Ucm4UD0-GbI",
