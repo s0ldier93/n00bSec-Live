@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:06:29Z",
+  "updated": "2026-12-07T23:16:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "1ycRZ5bJwSs",
+      "channel": "mbcrump",
+      "title": "OnionHEN v1.0.0-beta2: PS5 Toolbox Update",
+      "link": "https://www.youtube.com/watch?v=1ycRZ5bJwSs",
+      "published_at": "2026-12-07T23:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1ycRZ5bJwSs/hqdefault.jpg"
+    },
     {
       "video_id": "RWAWmRFKueI",
       "channel": "HackerMentor",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
       "published_at": "2026-12-06T16:53:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/s71Irn6XsCU/hqdefault.jpg"
-    },
-    {
-      "video_id": "YasAI8rFOjQ",
-      "channel": "TheGoodHackerTV",
-      "title": "AS\u00cd LOS HACKERS TE VIGILAN (Te muestro todo)",
-      "link": "https://www.youtube.com/watch?v=YasAI8rFOjQ",
-      "published_at": "2026-12-06T16:05:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/YasAI8rFOjQ/hqdefault.jpg"
     }
   ]
 }
