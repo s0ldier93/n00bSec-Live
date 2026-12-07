@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T17:26:19Z",
+  "updated": "2026-12-07T17:36:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 10
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 28
+      "viewers": 19
     },
     {
       "platform": "youtube",
@@ -41,18 +41,26 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://www.youtube.com/watch?v=jQAFYtocOYM",
-      "viewers": 36
+      "viewers": 42
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
       "link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
-      "viewers": 37
+      "viewers": 43
     }
   ],
-  "viewers_total": 126,
+  "viewers_total": 139,
   "videos": [
+    {
+      "video_id": "Qsh7MimQoVs",
+      "channel": "LiveOverflow",
+      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
+      "link": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
+      "published_at": "2026-12-07T17:30:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Qsh7MimQoVs/hqdefault.jpg"
+    },
     {
       "video_id": "1xAOqx1Y87Y",
       "channel": "HackerMentor",
@@ -365,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=DR7TfvwjguM",
       "published_at": "2026-12-06T09:05:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DR7TfvwjguM/hqdefault.jpg"
-    },
-    {
-      "video_id": "GbmPxKD3uD0",
-      "channel": "EJSA",
-      "title": "SPACE NERD PLAYS GTA VI! (PART 17) 12/5/26",
-      "link": "https://www.youtube.com/watch?v=GbmPxKD3uD0",
-      "published_at": "2026-12-06T07:14:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GbmPxKD3uD0/hqdefault.jpg"
     }
   ]
 }
