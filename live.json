@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:26:29Z",
+  "updated": "2026-12-07T02:36:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,42 +13,35 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 16
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "AI Bubble bursting| Annual Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-6-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 11
-    },
-    {
-      "platform": "twitch",
-      "name": "msec",
-      "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
-      "link": "https://twitch.tv/msec",
-      "viewers": 7
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=f7BUEgIUJs0",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -58,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 49,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "f7BUEgIUJs0",
