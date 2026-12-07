@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:56:29Z",
+  "updated": "2026-12-07T15:06:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "sppViicNWyc",
+      "channel": "SecurityWeekly",
+      "title": "Your Patch Strategy May Be Failing",
+      "link": "https://www.youtube.com/watch?v=sppViicNWyc",
+      "published_at": "2026-12-07T15:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sppViicNWyc/hqdefault.jpg"
+    },
     {
       "video_id": "0BnawvsK-Ic",
       "channel": "CyberWarriorStudios",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=No-kW6_kmLI",
       "published_at": "2026-12-05T20:37:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/No-kW6_kmLI/hqdefault.jpg"
-    },
-    {
-      "video_id": "Y7wvh5kX-ks",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - 'Tis The Season For Hacking! (12/5/26)",
-      "link": "https://www.youtube.com/watch?v=Y7wvh5kX-ks",
-      "published_at": "2026-12-05T19:08:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y7wvh5kX-ks/hqdefault.jpg"
     }
   ]
 }
