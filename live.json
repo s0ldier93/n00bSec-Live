@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T01:16:28Z",
+  "updated": "2026-12-07T01:26:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "the migration path from X11 to wayland (i3 to sway)",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 475
+      "viewers": 517
     },
     {
       "platform": "twitch",
@@ -34,24 +34,24 @@
       "name": "chiefgyk3d",
       "title": "AI Bubble bursting| Annual Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-6-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 21
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 10
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 513,
+  "viewers_total": 546,
   "videos": [
     {
       "video_id": "Ucm4UD0-GbI",
