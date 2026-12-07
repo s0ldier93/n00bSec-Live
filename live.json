@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-07T19:06:30Z",
+  "updated": "2026-12-07T19:16:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 6
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
-    },
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 41
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -28,17 +21,18 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
-      "link": "https://www.youtube.com/watch?v=jQAFYtocOYM",
-      "viewers": 61
     }
   ],
-  "viewers_total": 118,
+  "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "1e6CNQkZCCE",
+      "channel": "mbcrump",
+      "title": "PS4 Homebrew Store 4.7 Gets a New UI",
+      "link": "https://www.youtube.com/watch?v=1e6CNQkZCCE",
+      "published_at": "2026-12-07T19:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1e6CNQkZCCE/hqdefault.jpg"
+    },
     {
       "video_id": "Qsh7MimQoVs",
       "channel": "LiveOverflow",
@@ -351,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=0THCvGei2vU",
       "published_at": "2026-12-06T12:00:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0THCvGei2vU/hqdefault.jpg"
-    },
-    {
-      "video_id": "DR7TfvwjguM",
-      "channel": "Pour1nfo",
-      "title": "D\u00e9cryptage : est ce que l'IA a cass\u00e9 toute la cryptographie ? Cyber caf\u00e9 du 5 d\u00e9cembre",
-      "link": "https://www.youtube.com/watch?v=DR7TfvwjguM",
-      "published_at": "2026-12-06T09:05:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DR7TfvwjguM/hqdefault.jpg"
     }
   ]
 }
