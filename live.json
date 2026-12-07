@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T20:46:29Z",
+  "updated": "2026-12-07T20:56:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "nasa",
       "title": "First Images From NASA's Nancy Grace Roman Space Telescope",
       "link": "https://twitch.tv/nasa",
-      "viewers": 15130
+      "viewers": 16924
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "unboxing de l'avant en 5G",
       "link": "https://twitch.tv/topklean",
-      "viewers": 20
+      "viewers": 25
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 15161,
+  "viewers_total": 16963,
   "videos": [
     {
       "video_id": "tnvpBFF6l3A",
