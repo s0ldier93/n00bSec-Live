@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:26:29Z",
+  "updated": "2026-12-07T19:36:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "b77gZa-ZFIQ",
+      "channel": "hack_smarter",
+      "title": "[Day 7] - Hack Smarter Christmas! (Welcome)",
+      "link": "https://www.youtube.com/watch?v=b77gZa-ZFIQ",
+      "published_at": "2026-12-07T19:25:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b77gZa-ZFIQ/hqdefault.jpg"
+    },
     {
       "video_id": "1e6CNQkZCCE",
       "channel": "mbcrump",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=Y_BdsyyLEBU",
       "published_at": "2026-12-06T13:00:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Y_BdsyyLEBU/hqdefault.jpg"
-    },
-    {
-      "video_id": "0THCvGei2vU",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 3 - Phishing Awareness - Gone Phishing",
-      "link": "https://www.youtube.com/watch?v=0THCvGei2vU",
-      "published_at": "2026-12-06T12:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0THCvGei2vU/hqdefault.jpg"
     }
   ]
 }
