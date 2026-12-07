@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:46:28Z",
+  "updated": "2026-12-07T04:56:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 39
+      "viewers": 38
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -34,10 +34,10 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 1
+      "viewers": 3
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 56,
   "videos": [
     {
       "video_id": "aQX176Nl-hk",
