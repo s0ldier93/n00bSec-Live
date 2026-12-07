@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T08:26:28Z",
+  "updated": "2026-12-07T08:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "w_HzcD5plAg",
