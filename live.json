@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T10:16:31Z",
+  "updated": "2026-12-07T10:26:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 13,
   "videos": [
+    {
+      "video_id": "ahdrYDaf8xQ",
+      "channel": "SecurityWeekly",
+      "title": "AI exploits drive new high for ransomware, are cyber stocks linked to AI, & the news - ESW #488",
+      "link": "https://www.youtube.com/watch?v=ahdrYDaf8xQ",
+      "published_at": "2026-12-07T10:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ahdrYDaf8xQ/hqdefault.jpg"
+    },
     {
       "video_id": "w_HzcD5plAg",
       "channel": "Khaos_Farbauti",
@@ -338,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=V1J_I3Wk5ns",
       "published_at": "2026-12-05T15:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/V1J_I3Wk5ns/hqdefault.jpg"
-    },
-    {
-      "video_id": "GfoKiRdMhSs",
-      "channel": "SecurityWeekly",
-      "title": "AI-Assisted Intrusions Move at Machine Speed",
-      "link": "https://www.youtube.com/watch?v=GfoKiRdMhSs",
-      "published_at": "2026-12-05T15:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GfoKiRdMhSs/hqdefault.jpg"
     }
   ]
 }
