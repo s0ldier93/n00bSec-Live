@@ -1,18 +1,25 @@
 {
-  "updated": "2026-12-07T01:06:29Z",
+  "updated": "2026-12-07T01:16:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "the migration path from X11 to wayland (i3 to sway)",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 500
+      "viewers": 475
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
+      "viewers": 1
+    },
+    {
+      "platform": "twitch",
+      "name": "c04tl",
+      "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
+      "link": "https://twitch.tv/c04tl",
       "viewers": 1
     },
     {
@@ -27,14 +34,14 @@
       "name": "chiefgyk3d",
       "title": "AI Bubble bursting| Annual Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-6-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 14
+      "viewers": 21
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -44,7 +51,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 528,
+  "viewers_total": 513,
   "videos": [
     {
       "video_id": "Ucm4UD0-GbI",
