@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:46:30Z",
+  "updated": "2026-12-07T12:56:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 15,
   "videos": [
     {
       "video_id": "3h4W-M6iwHQ",
