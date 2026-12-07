@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-07T17:46:30Z",
+  "updated": "2026-12-07T17:56:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 21
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 24
+      "viewers": 33
     },
     {
       "platform": "youtube",
@@ -41,17 +41,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
       "link": "https://www.youtube.com/watch?v=jQAFYtocOYM",
-      "viewers": 47
+      "viewers": 54
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "Payload Podcast 013 - Privilege Inheritance via MCP",
       "link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
-      "viewers": 42
+      "viewers": 46
     }
   ],
-  "viewers_total": 145,
+  "viewers_total": 172,
   "videos": [
     {
       "video_id": "Qsh7MimQoVs",
