@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-07T01:26:29Z",
+  "updated": "2026-12-07T01:36:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "the migration path from X11 to wayland (i3 to sway)",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 517
+      "viewers": 500
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "c04tl",
       "title": "Rankeds | Saquenme de Hierro 2 \ud83d\ude2d",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 1
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -41,7 +41,7 @@
       "name": "msec",
       "title": "TryHackMe Advent of Shitmas... Streaming until TryHackMe cancel and stop attempting to take payments for the sub I didnt start.",
       "link": "https://twitch.tv/msec",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 546,
+  "viewers_total": 535,
   "videos": [
     {
       "video_id": "Ucm4UD0-GbI",
