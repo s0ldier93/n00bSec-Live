@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:45:54Z",
+  "updated": "2026-12-08T10:05:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "4fCgdzE4Tfk",
+      "channel": "SecurityWeekly",
+      "title": "Building Confidence in Automation to Build Defenses Against Attackers - Omer Cohen - ASW #412",
+      "link": "https://www.youtube.com/watch?v=4fCgdzE4Tfk",
+      "published_at": "2026-12-08T10:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4fCgdzE4Tfk/hqdefault.jpg"
+    },
     {
       "video_id": "3ubdUrs-BjI",
       "channel": "TheShyHat",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=pqTjVXF_1jc",
       "published_at": "2026-12-06T17:40:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg"
-    },
-    {
-      "video_id": "Yvafn9iwH0E",
-      "channel": "HackerMentor",
-      "title": "\u00bfCaer\u00edas con este SMS? \ud83d\udce6 Real o estafa #shorts #ciberseguridad",
-      "link": "https://www.youtube.com/watch?v=Yvafn9iwH0E",
-      "published_at": "2026-12-06T17:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Yvafn9iwH0E/hqdefault.jpg"
     }
   ]
 }
