@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:46:29Z",
+  "updated": "2026-12-08T01:56:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 14
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Investigating an Amazon Fire TV Stick with Linux \ud83d\udd75\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -37,8 +37,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 26,
   "videos": [
+    {
+      "video_id": "IuAOVF_RyWs",
+      "channel": "mbcrump",
+      "title": "PS5 13.60 Jailbreak Just Got a LOT Faster and Offline Support with Wobkot!",
+      "link": "https://www.youtube.com/watch?v=IuAOVF_RyWs",
+      "published_at": "2026-12-08T01:47:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IuAOVF_RyWs/hqdefault.jpg"
+    },
     {
       "video_id": "1ycRZ5bJwSs",
       "channel": "mbcrump",
@@ -351,14 +359,6 @@
       "link": "https://www.youtube.com/watch?v=Kq3Azsr1NUw",
       "published_at": "2026-12-06T16:59:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Kq3Azsr1NUw/hqdefault.jpg"
-    },
-    {
-      "video_id": "s71Irn6XsCU",
-      "channel": "pebl3",
-      "title": "Hacking Shiz",
-      "link": "https://www.youtube.com/watch?v=s71Irn6XsCU",
-      "published_at": "2026-12-06T16:53:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s71Irn6XsCU/hqdefault.jpg"
     }
   ]
 }
