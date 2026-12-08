@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:56:27Z",
+  "updated": "2026-12-08T06:06:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 45
+      "viewers": 15
     },
     {
       "platform": "youtube",
@@ -34,10 +34,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "viewers": 16
+      "viewers": 10
     }
   ],
-  "viewers_total": 69,
+  "viewers_total": 33,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
