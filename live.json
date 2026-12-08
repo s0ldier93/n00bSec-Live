@@ -1,30 +1,126 @@
 {
-  "updated": "2026-12-08T11:15:54Z",
+  "updated": "2026-12-08T19:50:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "yourcyberdoctor",
+      "title": "Cyber & Quantum - What's the big deal ? \ud83e\udd14",
+      "link": "https://twitch.tv/yourcyberdoctor",
+      "viewers": 19
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 29,
   "videos": [
+    {
+      "video_id": "bgl0XP_4YDc",
+      "channel": "hack_smarter",
+      "title": "[Day 8] - Hack Smarter Christmas! (PivotSmarter)",
+      "link": "https://www.youtube.com/watch?v=bgl0XP_4YDc",
+      "published_at": "2026-12-08T18:49:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bgl0XP_4YDc/hqdefault.jpg"
+    },
+    {
+      "video_id": "MmJkxzzOgoc",
+      "channel": "ElPinguinoDeMario",
+      "title": "Reto de Hacking 5000\u20ac en Premios",
+      "link": "https://www.youtube.com/watch?v=MmJkxzzOgoc",
+      "published_at": "2026-12-08T17:56:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MmJkxzzOgoc/hqdefault.jpg",
+      "upcoming": true
+    },
+    {
+      "video_id": "tzsInx2b0wY",
+      "channel": "JohnHammond010",
+      "title": "Industrial Control Logic",
+      "link": "https://www.youtube.com/watch?v=tzsInx2b0wY",
+      "published_at": "2026-12-08T17:06:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg"
+    },
+    {
+      "video_id": "r9ovzvtofOQ",
+      "channel": "Cyber_Insecurity",
+      "title": "No, AI did not just break RSA.",
+      "link": "https://www.youtube.com/watch?v=r9ovzvtofOQ",
+      "published_at": "2026-12-08T17:02:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r9ovzvtofOQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "_myNJNy772s",
+      "channel": "HackerMentor",
+      "title": "C\u00f3mo ver qu\u00e9 USB y discos se conectaron a tu PC (regedit) #shorts",
+      "link": "https://www.youtube.com/watch?v=_myNJNy772s",
+      "published_at": "2026-12-08T17:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_myNJNy772s/hqdefault.jpg"
+    },
+    {
+      "video_id": "8ZnX12PK_2E",
+      "channel": "Critical_Thinking",
+      "title": "AI CAN'T Think Critically",
+      "link": "https://www.youtube.com/watch?v=8ZnX12PK_2E",
+      "published_at": "2026-12-08T16:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8ZnX12PK_2E/hqdefault.jpg"
+    },
+    {
+      "video_id": "cP4kxei1W6o",
+      "channel": "thecybermentor",
+      "title": "New Free PowerShell Course From TCM Security!",
+      "link": "https://www.youtube.com/watch?v=cP4kxei1W6o",
+      "published_at": "2026-12-08T16:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cP4kxei1W6o/hqdefault.jpg"
+    },
+    {
+      "video_id": "Csxw7A8HISM",
+      "channel": "SecurityWeekly",
+      "title": "The Human Is Now the AI Bottleneck",
+      "link": "https://www.youtube.com/watch?v=Csxw7A8HISM",
+      "published_at": "2026-12-08T15:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Csxw7A8HISM/hqdefault.jpg"
+    },
+    {
+      "video_id": "m5hfFQLAdPI",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 8's Top Cyber News NOW! - Ep 1303",
+      "link": "https://www.youtube.com/watch?v=m5hfFQLAdPI",
+      "published_at": "2026-12-08T14:37:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/m5hfFQLAdPI/hqdefault.jpg"
+    },
+    {
+      "video_id": "gDQ2n8HH6q4",
+      "channel": "CyberWarriorStudios",
+      "title": "V Carr Is Back! Security Happy Hour LIVE Fri Dec 11 @ 7 PM ET #Shorts",
+      "link": "https://www.youtube.com/watch?v=gDQ2n8HH6q4",
+      "published_at": "2026-12-08T13:21:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gDQ2n8HH6q4/hqdefault.jpg"
+    },
+    {
+      "video_id": "bw4x7tFITvc",
+      "channel": "TheGoodHackerTV",
+      "title": "Herramienta de vigilancia gratuita #ciberseguridad #hacking #osint",
+      "link": "https://www.youtube.com/watch?v=bw4x7tFITvc",
+      "published_at": "2026-12-08T11:57:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bw4x7tFITvc/hqdefault.jpg"
+    },
     {
       "video_id": "4fCgdzE4Tfk",
       "channel": "SecurityWeekly",
@@ -256,95 +352,6 @@
       "link": "https://www.youtube.com/watch?v=f7BUEgIUJs0",
       "published_at": "2026-12-07T02:06:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/f7BUEgIUJs0/hqdefault.jpg"
-    },
-    {
-      "video_id": "UYhz475dFyc",
-      "channel": "mbcrump",
-      "title": "PS4 NoBD Toolkit 2.05: Update With a Broken Blu-ray Drive",
-      "link": "https://www.youtube.com/watch?v=UYhz475dFyc",
-      "published_at": "2026-12-07T02:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UYhz475dFyc/hqdefault.jpg"
-    },
-    {
-      "video_id": "Ucm4UD0-GbI",
-      "channel": "censoredHacker",
-      "title": "Studying quietly with Jazz Noir",
-      "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "published_at": "2026-12-06T23:26:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ucm4UD0-GbI/hqdefault.jpg"
-    },
-    {
-      "video_id": "yDuqBig5DWw",
-      "channel": "mbcrump",
-      "title": "GTA 6 Custom Radio: VI-Patch 1.9.2 Fixes",
-      "link": "https://www.youtube.com/watch?v=yDuqBig5DWw",
-      "published_at": "2026-12-06T23:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yDuqBig5DWw/hqdefault.jpg"
-    },
-    {
-      "video_id": "6FRKkhq8368",
-      "channel": "pebl3",
-      "title": "A 20 year old student found military bases on a running app's map.",
-      "link": "https://www.youtube.com/watch?v=6FRKkhq8368",
-      "published_at": "2026-12-06T22:02:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6FRKkhq8368/hqdefault.jpg"
-    },
-    {
-      "video_id": "tjseTlrjb04",
-      "channel": "mbcrump",
-      "title": "From Stock Switch 2 to Homebrew using CivSwitch (Complete Guide)",
-      "link": "https://www.youtube.com/watch?v=tjseTlrjb04",
-      "published_at": "2026-12-06T19:50:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tjseTlrjb04/hqdefault.jpg"
-    },
-    {
-      "video_id": "p4WmggaQsBQ",
-      "channel": "MDISEC",
-      "title": "MDI LIVE. HACK THE PLANET !insta",
-      "link": "https://www.youtube.com/watch?v=p4WmggaQsBQ",
-      "published_at": "2026-12-06T19:42:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p4WmggaQsBQ/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "Zv4MRviP0eY",
-      "channel": "mbcrump",
-      "title": "GTA 6 Frame Generation: Sword vs LPZ Research",
-      "link": "https://www.youtube.com/watch?v=Zv4MRviP0eY",
-      "published_at": "2026-12-06T19:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zv4MRviP0eY/hqdefault.jpg"
-    },
-    {
-      "video_id": "j9ytuPBGJVQ",
-      "channel": "CyberWarriorStudios",
-      "title": "Sunday Reset: Win, Lose or Draw, Be Ready for Monday \ud83d\udda4\ud83d\udc9b #Shorts",
-      "link": "https://www.youtube.com/watch?v=j9ytuPBGJVQ",
-      "published_at": "2026-12-06T18:37:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/j9ytuPBGJVQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "CREX_6aIItU",
-      "channel": "MDISEC",
-      "title": "MDI LIVE. HACK THE PLANET !insta",
-      "link": "https://www.youtube.com/watch?v=CREX_6aIItU",
-      "published_at": "2026-12-06T18:16:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CREX_6aIItU/hqdefault.jpg"
-    },
-    {
-      "video_id": "_Qf1qv9yJgc",
-      "channel": "Hackavis",
-      "title": "La app de mensajer\u00eda que usan pol\u00edticos y cuerpos de inteligencia",
-      "link": "https://www.youtube.com/watch?v=_Qf1qv9yJgc",
-      "published_at": "2026-12-06T18:06:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_Qf1qv9yJgc/hqdefault.jpg"
-    },
-    {
-      "video_id": "pqTjVXF_1jc",
-      "channel": "JohnHammond010",
-      "title": "Cybersecurity Never Stops",
-      "link": "https://www.youtube.com/watch?v=pqTjVXF_1jc",
-      "published_at": "2026-12-06T17:40:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pqTjVXF_1jc/hqdefault.jpg"
     }
   ]
 }
