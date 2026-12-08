@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08T22:00:30Z",
+  "updated": "2026-12-08T22:10:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling & piano",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 171
+      "viewers": 376
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -27,14 +27,14 @@
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 26
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 30
+      "viewers": 29
     },
     {
       "platform": "youtube",
@@ -51,8 +51,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 238,
+  "viewers_total": 444,
   "videos": [
+    {
+      "video_id": "AncgTdOeAMo",
+      "channel": "SecurityWeekly",
+      "title": "Agentic AI at Speed, Bad Lawyers, a conversation with Brent Midwood, and More - SWN #640",
+      "link": "https://www.youtube.com/watch?v=AncgTdOeAMo",
+      "published_at": "2026-12-08T22:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AncgTdOeAMo/hqdefault.jpg"
+    },
     {
       "video_id": "Zf2ILE6FZHs",
       "channel": "SecurityWeekly",
@@ -365,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=ahdrYDaf8xQ",
       "published_at": "2026-12-07T10:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ahdrYDaf8xQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "w_HzcD5plAg",
-      "channel": "Khaos_Farbauti",
-      "title": "LE VILAIN PETIT CHATBOT | HTB Paper",
-      "link": "https://www.youtube.com/watch?v=w_HzcD5plAg",
-      "published_at": "2026-12-07T07:35:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w_HzcD5plAg/hqdefault.jpg"
     }
   ]
 }
