@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:40:30Z",
+  "updated": "2026-12-08T20:50:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 36
     },
     {
       "platform": "twitch",
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 35
+      "viewers": 28
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
-      "viewers": 5
+      "viewers": 2
     }
   ],
-  "viewers_total": 81,
+  "viewers_total": 74,
   "videos": [
     {
       "video_id": "Zf2ILE6FZHs",
