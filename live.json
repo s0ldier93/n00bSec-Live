@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:59:55Z",
+  "updated": "2026-12-08T23:00:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,21 +20,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 16
-    },
-    {
-      "platform": "twitch",
-      "name": "TheLaluka",
-      "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
-      "link": "https://twitch.tv/TheLaluka",
-      "viewers": 22
+      "viewers": 21
     },
     {
       "platform": "youtube",
@@ -44,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 654,
+  "viewers_total": 634,
   "videos": [
     {
       "video_id": "AncgTdOeAMo",
