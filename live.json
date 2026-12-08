@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-08T22:40:30Z",
+  "updated": "2026-12-08T22:50:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling & piano",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 600
+      "viewers": 623
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 25
+      "viewers": 22
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 652,
+  "viewers_total": 671,
   "videos": [
     {
       "video_id": "AncgTdOeAMo",
