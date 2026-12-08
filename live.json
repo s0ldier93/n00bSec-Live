@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:36:29Z",
+  "updated": "2026-12-08T02:46:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 9
+      "viewers": 14
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
