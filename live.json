@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:46:29Z",
+  "updated": "2026-12-08T02:55:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -35,9 +35,16 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
+      "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
+      "viewers": 5
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
