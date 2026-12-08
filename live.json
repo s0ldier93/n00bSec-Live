@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T00:46:29Z",
+  "updated": "2026-12-08T00:56:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 1
+      "viewers": 12
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 20,
   "videos": [
     {
       "video_id": "1ycRZ5bJwSs",
