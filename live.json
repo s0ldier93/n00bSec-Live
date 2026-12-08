@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08T07:16:28Z",
+  "updated": "2026-12-08T07:26:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 12
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 17,
   "videos": [
+    {
+      "video_id": "3ubdUrs-BjI",
+      "channel": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
+      "link": "https://www.youtube.com/watch?v=3ubdUrs-BjI",
+      "published_at": "2026-12-08T07:16:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3ubdUrs-BjI/hqdefault.jpg"
+    },
     {
       "video_id": "IuAOVF_RyWs",
       "channel": "mbcrump",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=Yvafn9iwH0E",
       "published_at": "2026-12-06T17:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Yvafn9iwH0E/hqdefault.jpg"
-    },
-    {
-      "video_id": "Kq3Azsr1NUw",
-      "channel": "Cyber_Insecurity",
-      "title": "TSMC told Nvidia: pay in full, or no chips",
-      "link": "https://www.youtube.com/watch?v=Kq3Azsr1NUw",
-      "published_at": "2026-12-06T16:59:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Kq3Azsr1NUw/hqdefault.jpg"
     }
   ]
 }
