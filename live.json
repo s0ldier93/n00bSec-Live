@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:16:29Z",
+  "updated": "2026-12-08T02:26:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 13
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Investigating an Amazon Fire TV Stick with Linux \ud83d\udd75\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
