@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T02:56:27Z",
+  "updated": "2026-12-08T03:06:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 11
+      "viewers": 9
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "viewers": 5
+      "viewers": 9
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
