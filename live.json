@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T23:10:31Z",
+  "updated": "2026-12-08T23:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling & piano",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 598
+      "viewers": 595
     },
     {
       "platform": "twitch",
@@ -27,18 +27,26 @@
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 21
+      "viewers": 18
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 626,
+  "viewers_total": 621,
   "videos": [
+    {
+      "video_id": "afSR7SzaV3c",
+      "channel": "SecurityWeekly",
+      "title": "What If AI Becomes Its Own Threat?",
+      "link": "https://www.youtube.com/watch?v=afSR7SzaV3c",
+      "published_at": "2026-12-08T23:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/afSR7SzaV3c/hqdefault.jpg"
+    },
     {
       "video_id": "AncgTdOeAMo",
       "channel": "SecurityWeekly",
@@ -351,14 +359,6 @@
       "link": "https://www.youtube.com/watch?v=Jio3KFaqm8E",
       "published_at": "2026-12-07T10:49:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Jio3KFaqm8E/hqdefault.jpg"
-    },
-    {
-      "video_id": "ahdrYDaf8xQ",
-      "channel": "SecurityWeekly",
-      "title": "AI exploits drive new high for ransomware, are cyber stocks linked to AI, & the news - ESW #488",
-      "link": "https://www.youtube.com/watch?v=ahdrYDaf8xQ",
-      "published_at": "2026-12-07T10:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ahdrYDaf8xQ/hqdefault.jpg"
     }
   ]
 }
