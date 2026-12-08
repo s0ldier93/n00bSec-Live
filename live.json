@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-08T20:10:30Z",
+  "updated": "2026-12-08T20:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 19
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 17
+      "viewers": 30
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Cyber & Quantum - What's the big deal ? \ud83e\udd14",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 15
+      "viewers": 20
     },
     {
       "platform": "youtube",
@@ -48,11 +48,19 @@
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
-      "viewers": 1
+      "viewers": 4
     }
   ],
-  "viewers_total": 64,
+  "viewers_total": 86,
   "videos": [
+    {
+      "video_id": "Zf2ILE6FZHs",
+      "channel": "SecurityWeekly",
+      "title": "Can AI Verify Its Own Code?",
+      "link": "https://www.youtube.com/watch?v=Zf2ILE6FZHs",
+      "published_at": "2026-12-08T20:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Zf2ILE6FZHs/hqdefault.jpg"
+    },
     {
       "video_id": "WCNXmkQIZrA",
       "channel": "TheLaluka",
@@ -365,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=w_HzcD5plAg",
       "published_at": "2026-12-07T07:35:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/w_HzcD5plAg/hqdefault.jpg"
-    },
-    {
-      "video_id": "aQX176Nl-hk",
-      "channel": "MDISEC",
-      "title": "90 Y\u0131l\u0131n En B\u00fcy\u00fck F\u0131rt\u0131nas\u0131nda Konferans D\u00fczenlemek | @LatentShiftAI  2026 Nas\u0131l Ge\u00e7ti?",
-      "link": "https://www.youtube.com/watch?v=aQX176Nl-hk",
-      "published_at": "2026-12-07T04:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/aQX176Nl-hk/hqdefault.jpg"
     }
   ]
 }
