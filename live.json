@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:36:29Z",
+  "updated": "2026-12-08T01:46:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "freshforensics",
       "title": "\ud83d\udd25Investigating an Amazon Fire TV Stick with Linux \ud83d\udd75\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "1ycRZ5bJwSs",
