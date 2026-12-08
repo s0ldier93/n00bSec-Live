@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-08T01:06:28Z",
+  "updated": "2026-12-08T01:16:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 16
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Investigating an Amazon Fire TV Stick with Linux \ud83d\udd75\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "1ycRZ5bJwSs",
