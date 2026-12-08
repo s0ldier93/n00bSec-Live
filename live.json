@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T22:50:30Z",
+  "updated": "2026-12-08T22:59:55Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling & piano",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 623
+      "viewers": 607
     },
     {
       "platform": "twitch",
@@ -42,16 +42,9 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "TheLaluka",
-      "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
-      "link": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
-      "viewers": 1
     }
   ],
-  "viewers_total": 671,
+  "viewers_total": 654,
   "videos": [
     {
       "video_id": "AncgTdOeAMo",
