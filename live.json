@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-08T08:36:29Z",
+  "updated": "2026-12-08T08:46:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 10
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 4
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "3ubdUrs-BjI",
