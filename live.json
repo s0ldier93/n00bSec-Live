@@ -1,33 +1,26 @@
 {
-  "updated": "2026-12-08T04:06:27Z",
+  "updated": "2026-12-08T04:16:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
-    },
-    {
-      "platform": "twitch",
-      "name": "chiefgyk3d",
-      "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
-      "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 8
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 17
+      "viewers": 20
     },
     {
       "platform": "youtube",
@@ -41,7 +34,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "viewers": 7
+      "viewers": 9
     }
   ],
   "viewers_total": 39,
