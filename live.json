@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:16:29Z",
+  "updated": "2026-12-08T03:26:28Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,28 +13,28 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Nvidia Secret China Deal| Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-7-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 11
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Investigating an Amazon Fire TV Stick with Linux \ud83d\udd75\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 7
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "viewers": 9
+      "viewers": 6
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 35,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
