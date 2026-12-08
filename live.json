@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08T04:56:29Z",
+  "updated": "2026-12-08T05:06:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 5\u20137 + Android Development",
       "link": "https://www.youtube.com/watch?v=OGZSFD267X4",
-      "viewers": 12
+      "viewers": 8
     }
   ],
-  "viewers_total": 81,
+  "viewers_total": 80,
   "videos": [
     {
       "video_id": "IuAOVF_RyWs",
