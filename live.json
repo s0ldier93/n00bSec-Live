@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-08T20:00:30Z",
+  "updated": "2026-12-08T20:10:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "eating suspicious stew",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 1
+      "viewers": 19
     },
     {
       "platform": "twitch",
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 7
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Cyber & Quantum - What's the big deal ? \ud83e\udd14",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 20
+      "viewers": 15
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 64,
   "videos": [
     {
       "video_id": "WCNXmkQIZrA",
