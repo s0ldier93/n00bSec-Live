@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:06:29Z",
+  "updated": "2026-12-08T00:16:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 7
+    },
+    {
+      "platform": "twitch",
+      "name": "team_whoami",
+      "title": "Bypass ASLR y PEDA",
+      "link": "https://twitch.tv/team_whoami",
+      "viewers": 1
     },
     {
       "platform": "youtube",
@@ -23,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 13,
   "videos": [
     {
       "video_id": "1ycRZ5bJwSs",
