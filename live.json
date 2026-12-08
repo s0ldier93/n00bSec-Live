@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T20:50:30Z",
+  "updated": "2026-12-08T21:00:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "TheLaluka",
       "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent \ud83d\udd75\ufe0f\u200d\u2640\ufe0f",
       "link": "https://twitch.tv/TheLaluka",
-      "viewers": 28
+      "viewers": 29
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 74,
+  "viewers_total": 76,
   "videos": [
     {
       "video_id": "Zf2ILE6FZHs",
