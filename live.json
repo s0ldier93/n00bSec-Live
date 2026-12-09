@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T17:00:32Z",
+  "updated": "2026-12-09T17:10:33Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -34,32 +34,40 @@
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 45
+      "viewers": 46
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "viewers": 56
+      "viewers": 50
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 173
+      "viewers": 174
     }
   ],
-  "viewers_total": 317,
+  "viewers_total": 309,
   "videos": [
+    {
+      "video_id": "VGgisDeznCw",
+      "channel": "CyberWarriorStudios",
+      "title": "Midweek Crash? Don't Let the Holidays Make You Quit Early \ud83c\udf84 #Shorts",
+      "link": "https://www.youtube.com/watch?v=VGgisDeznCw",
+      "published_at": "2026-12-09T17:00:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VGgisDeznCw/hqdefault.jpg"
+    },
     {
       "video_id": "e5wuGThsTRQ",
       "channel": "TheGoodHackerTV",
@@ -372,14 +380,6 @@
       "link": "https://www.youtube.com/watch?v=bTHx_zWKTrY",
       "published_at": "2026-12-07T17:01:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bTHx_zWKTrY/hqdefault.jpg"
-    },
-    {
-      "video_id": "pryzRTl0zK4",
-      "channel": "gerald_auger_simplycyber",
-      "title": "How Do You Prove a User Opened a Malicious Attachment? | DFIR Interview (3/5)",
-      "link": "https://www.youtube.com/watch?v=pryzRTl0zK4",
-      "published_at": "2026-12-07T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pryzRTl0zK4/hqdefault.jpg"
     }
   ]
 }
