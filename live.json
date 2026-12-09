@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T18:00:33Z",
+  "updated": "2026-12-09T18:10:11Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -27,7 +27,14 @@
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 56
+      "viewers": 63
+    },
+    {
+      "platform": "youtube",
+      "name": "blacksincybersecurity",
+      "title": "Cloud Security and DevSecOps w/ Damien Burks - BIC Podcast Ep. #31",
+      "link": "https://www.youtube.com/watch?v=Caf5KQHkOtk",
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -41,11 +48,19 @@
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 165
+      "viewers": 170
     }
   ],
-  "viewers_total": 234,
+  "viewers_total": 249,
   "videos": [
+    {
+      "video_id": "FjB5IqnJRwA",
+      "channel": "SecurityWeekly",
+      "title": "What If Your AI Spends Everything?",
+      "link": "https://www.youtube.com/watch?v=FjB5IqnJRwA",
+      "published_at": "2026-12-09T18:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FjB5IqnJRwA/hqdefault.jpg"
+    },
     {
       "video_id": "UrQfPnqbwWw",
       "channel": "hack_smarter",
@@ -358,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
       "published_at": "2026-12-07T17:30:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Qsh7MimQoVs/hqdefault.jpg"
-    },
-    {
-      "video_id": "1xAOqx1Y87Y",
-      "channel": "HackerMentor",
-      "title": "La IA encontr\u00f3 algo en el cifrado y Bitcoin se desplom\u00f3: la alerta de la NSA #shorts",
-      "link": "https://www.youtube.com/watch?v=1xAOqx1Y87Y",
-      "published_at": "2026-12-07T17:22:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1xAOqx1Y87Y/hqdefault.jpg"
     }
   ]
 }
