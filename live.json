@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:50:30Z",
+  "updated": "2026-12-09T12:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "_QvNv58bPO0",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 5 - OSINT-Assisted Phishing - Open House",
+      "link": "https://www.youtube.com/watch?v=_QvNv58bPO0",
+      "published_at": "2026-12-09T12:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_QvNv58bPO0/hqdefault.jpg"
+    },
     {
       "video_id": "WIG2Do9_YYU",
       "channel": "SecurityWeekly",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=1jygR80A9Hs",
       "published_at": "2026-12-07T13:45:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1jygR80A9Hs/hqdefault.jpg"
-    },
-    {
-      "video_id": "3h4W-M6iwHQ",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 4 - Linux CLI - /home Alone",
-      "link": "https://www.youtube.com/watch?v=3h4W-M6iwHQ",
-      "published_at": "2026-12-07T12:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3h4W-M6iwHQ/hqdefault.jpg"
     }
   ]
 }
