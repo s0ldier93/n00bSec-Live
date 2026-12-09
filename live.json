@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T08:40:31Z",
+  "updated": "2026-12-09T08:50:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & Tooling",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 13,
   "videos": [
     {
       "video_id": "I8aqrGpUctI",
