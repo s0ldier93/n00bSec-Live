@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T14:20:30Z",
+  "updated": "2026-12-09T14:30:12Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -28,16 +28,9 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 9's Top Cyber News NOW! - Ep 1304",
-      "link": "https://www.youtube.com/watch?v=VfIu8mc72is",
-      "viewers": 191
     }
   ],
-  "viewers_total": 208,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "KYLuIGvLak4",
