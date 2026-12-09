@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:10:31Z",
+  "updated": "2026-12-09T03:20:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "Free AI Security Lessons Out|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-8-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 18
+      "viewers": 17
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "C1juQzNdUkc",
