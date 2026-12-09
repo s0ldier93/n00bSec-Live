@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T00:10:30Z",
+  "updated": "2026-12-09T00:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 462
+      "viewers": 484
     },
     {
       "platform": "twitch",
@@ -20,18 +20,26 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 4
+      "viewers": 2
     }
   ],
-  "viewers_total": 473,
+  "viewers_total": 491,
   "videos": [
+    {
+      "video_id": "C1juQzNdUkc",
+      "channel": "mbcrump",
+      "title": "nexHEN for PS5 and PS4 Released! Let\u2019s Give It a Spin!",
+      "link": "https://www.youtube.com/watch?v=C1juQzNdUkc",
+      "published_at": "2026-12-09T00:12:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C1juQzNdUkc/hqdefault.jpg"
+    },
     {
       "video_id": "afSR7SzaV3c",
       "channel": "SecurityWeekly",
@@ -344,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=RTlL0qGwzuU",
       "published_at": "2026-12-07T11:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RTlL0qGwzuU/hqdefault.jpg"
-    },
-    {
-      "video_id": "Jio3KFaqm8E",
-      "channel": "TheGoodHackerTV",
-      "title": "S\u00edgueme y aprende ciberseguridad! #ciberseguridad #hacking",
-      "link": "https://www.youtube.com/watch?v=Jio3KFaqm8E",
-      "published_at": "2026-12-07T10:49:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Jio3KFaqm8E/hqdefault.jpg"
     }
   ]
 }
