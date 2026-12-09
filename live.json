@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T15:00:31Z",
+  "updated": "2026-12-09T15:10:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Hacking AWS instead of Studying for Finals | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 6
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 15,
   "videos": [
     {
       "video_id": "Qz6vXRf6fcM",
