@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:10:30Z",
+  "updated": "2026-12-09T14:20:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "nthsec",
       "title": "Hacking AWS instead of Studying for Finals | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -34,10 +34,10 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 9's Top Cyber News NOW! - Ep 1304",
       "link": "https://www.youtube.com/watch?v=VfIu8mc72is",
-      "viewers": 213
+      "viewers": 191
     }
   ],
-  "viewers_total": 229,
+  "viewers_total": 208,
   "videos": [
     {
       "video_id": "KYLuIGvLak4",
