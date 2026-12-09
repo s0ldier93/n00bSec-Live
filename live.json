@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:20:30Z",
+  "updated": "2026-12-09T23:30:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,21 +20,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
-    },
-    {
-      "platform": "twitch",
-      "name": "Jbeers11",
-      "title": "Mind Of A Hacker: come kick it",
-      "link": "https://twitch.tv/Jbeers11",
-      "viewers": 9
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "BySepa",
       "title": "El fin del mundo digital - Versi\u00f3n Criptograf\u00eda",
       "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -44,7 +37,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "oY7ST_kXF1Q",
