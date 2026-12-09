@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T21:00:32Z",
+  "updated": "2026-12-09T21:10:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 7
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -30,8 +30,17 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "4txGX8tcG-0",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 18's Top Cyber News NOW! - Ep 1311",
+      "link": "https://www.youtube.com/watch?v=4txGX8tcG-0",
+      "published_at": "2026-12-09T20:59:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4txGX8tcG-0/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Tr6yWDB0f0c",
       "channel": "JohnHammond010",
@@ -344,14 +353,6 @@
       "link": "https://www.youtube.com/watch?v=tnvpBFF6l3A",
       "published_at": "2026-12-07T20:00:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tnvpBFF6l3A/hqdefault.jpg"
-    },
-    {
-      "video_id": "b77gZa-ZFIQ",
-      "channel": "hack_smarter",
-      "title": "[Day 7] - Hack Smarter Christmas! (Welcome)",
-      "link": "https://www.youtube.com/watch?v=b77gZa-ZFIQ",
-      "published_at": "2026-12-07T19:25:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b77gZa-ZFIQ/hqdefault.jpg"
     }
   ]
 }
