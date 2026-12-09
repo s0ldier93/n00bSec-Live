@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:09:56Z",
+  "updated": "2026-12-09T22:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,6 +7,13 @@
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
       "viewers": 1
+    },
+    {
+      "platform": "twitch",
+      "name": "BySepa",
+      "title": "El fin del mundo digital - Versi\u00f3n Criptograf\u00eda #hacktheplanet #teaminvierno",
+      "link": "https://twitch.tv/BySepa",
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -37,7 +44,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "APfUMJSZLlM",
