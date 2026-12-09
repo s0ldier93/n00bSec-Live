@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:20:32Z",
+  "updated": "2026-12-09T18:30:34Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 60
+      "viewers": 69
     },
     {
       "platform": "youtube",
@@ -41,18 +41,26 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 173
+      "viewers": 167
     }
   ],
-  "viewers_total": 247,
+  "viewers_total": 249,
   "videos": [
+    {
+      "video_id": "18_wUU6IhMA",
+      "channel": "ElPinguinoDeMario",
+      "title": "C\u00f3mo ORQUESTAR AGENTES de IA para HACKING \u00c9TICO",
+      "link": "https://www.youtube.com/watch?v=18_wUU6IhMA",
+      "published_at": "2026-12-09T18:25:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/18_wUU6IhMA/hqdefault.jpg"
+    },
     {
       "video_id": "FjB5IqnJRwA",
       "channel": "SecurityWeekly",
@@ -365,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=1e6CNQkZCCE",
       "published_at": "2026-12-07T19:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1e6CNQkZCCE/hqdefault.jpg"
-    },
-    {
-      "video_id": "Qsh7MimQoVs",
-      "channel": "LiveOverflow",
-      "title": "Heap Buffer Overflow With a Custom HEIF Image // libheif",
-      "link": "https://www.youtube.com/watch?v=Qsh7MimQoVs",
-      "published_at": "2026-12-07T17:30:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Qsh7MimQoVs/hqdefault.jpg"
     }
   ]
 }
