@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-09T08:00:31Z",
+  "updated": "2026-12-09T08:10:30Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & Tooling",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 3
+    },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -25,6 +32,14 @@
   ],
   "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "I8aqrGpUctI",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - It's cold outside so... HACK EVERYTHING!",
+      "link": "https://www.youtube.com/watch?v=I8aqrGpUctI",
+      "published_at": "2026-12-09T06:52:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I8aqrGpUctI/hqdefault.jpg"
+    },
     {
       "video_id": "cHcZEz-IZC8",
       "channel": "Khaos_Farbauti",
@@ -337,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=p1QmAQ2_us8",
       "published_at": "2026-12-07T12:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/p1QmAQ2_us8/hqdefault.jpg"
-    },
-    {
-      "video_id": "OEG9dIGpKCg",
-      "channel": "ElPinguinoDeMario",
-      "title": "Truco para Encontrar Vulnerabilidad F\u00e1cilmente",
-      "link": "https://www.youtube.com/watch?v=OEG9dIGpKCg",
-      "published_at": "2026-12-07T11:09:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OEG9dIGpKCg/hqdefault.jpg"
     }
   ]
 }
