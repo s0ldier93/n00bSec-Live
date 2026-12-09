@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:50:29Z",
+  "updated": "2026-12-09T23:59:57Z",
   "streams": [
     {
       "platform": "twitch",
@@ -21,10 +21,25 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 3
+    },
+    {
+      "platform": "youtube",
+      "name": "djax_1",
+      "title": "Alpha Cybersecurity: Intro to Linux Workshop",
+      "link": "https://www.youtube.com/watch?v=6MUNCP69p1Q",
+      "viewers": 1
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "6MUNCP69p1Q",
+      "channel": "djax_1",
+      "title": "Alpha Cybersecurity: Intro to Linux Workshop",
+      "link": "https://www.youtube.com/watch?v=6MUNCP69p1Q",
+      "published_at": "2026-12-09T23:58:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6MUNCP69p1Q/hqdefault.jpg"
+    },
     {
       "video_id": "oY7ST_kXF1Q",
       "channel": "B7H30",
@@ -339,14 +354,6 @@
       "link": "https://www.youtube.com/watch?v=bw4x7tFITvc",
       "published_at": "2026-12-08T11:57:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bw4x7tFITvc/hqdefault.jpg"
-    },
-    {
-      "video_id": "4fCgdzE4Tfk",
-      "channel": "SecurityWeekly",
-      "title": "Building Confidence in Automation to Build Defenses Against Attackers - Omer Cohen - ASW #412",
-      "link": "https://www.youtube.com/watch?v=4fCgdzE4Tfk",
-      "published_at": "2026-12-08T10:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4fCgdzE4Tfk/hqdefault.jpg"
     }
   ]
 }
