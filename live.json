@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:30:12Z",
+  "updated": "2026-12-09T14:30:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "nthsec",
       "title": "Hacking AWS instead of Studying for Finals | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 10
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "KYLuIGvLak4",
