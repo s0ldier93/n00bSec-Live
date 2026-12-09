@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T00:30:31Z",
+  "updated": "2026-12-09T00:40:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 475
+      "viewers": 412
     },
     {
       "platform": "twitch",
@@ -20,17 +20,17 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 484,
+  "viewers_total": 418,
   "videos": [
     {
       "video_id": "C1juQzNdUkc",
