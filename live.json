@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T08:20:30Z",
+  "updated": "2026-12-09T08:30:30Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & Tooling",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
@@ -13,7 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "I8aqrGpUctI",
