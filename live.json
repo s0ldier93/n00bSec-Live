@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-09T20:00:31Z",
+  "updated": "2026-12-09T20:10:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "acloudsecninja",
       "title": "Job Hunting and Next Steps in Career Conversations and some coding with local AI models #cybersecurity #aisecurity #cloud #security",
       "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 6
+      "viewers": 8
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "18_wUU6IhMA",
