@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-09T21:10:31Z",
+  "updated": "2026-12-09T21:20:32Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "antisyphon",
-      "title": "What in the Actual Cyber?! 2026 in Review",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
-    },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
@@ -23,15 +16,31 @@
       "viewers": 3
     },
     {
+      "platform": "twitch",
+      "name": "Jbeers11",
+      "title": "Mind Of A Hacker: come kick it",
+      "link": "https://twitch.tv/Jbeers11",
+      "viewers": 5
+    },
+    {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "APfUMJSZLlM",
+      "channel": "BySepa",
+      "title": "Ciberseguridad para Mortales - Phishing - La amenaza latente #hacktheplanet #teaminvierno",
+      "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
+      "published_at": "2026-12-09T21:18:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/APfUMJSZLlM/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "4txGX8tcG-0",
       "channel": "gerald_auger_simplycyber",
@@ -345,14 +354,6 @@
       "link": "https://www.youtube.com/watch?v=RWAWmRFKueI",
       "published_at": "2026-12-07T20:59:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/RWAWmRFKueI/hqdefault.jpg"
-    },
-    {
-      "video_id": "tnvpBFF6l3A",
-      "channel": "SecurityWeekly",
-      "title": "Your Vendors May Not Be Quantum Ready",
-      "link": "https://www.youtube.com/watch?v=tnvpBFF6l3A",
-      "published_at": "2026-12-07T20:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tnvpBFF6l3A/hqdefault.jpg"
     }
   ]
 }
