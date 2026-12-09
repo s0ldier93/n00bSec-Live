@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-09T01:50:30Z",
+  "updated": "2026-12-09T02:00:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Free AI Security Lessons Out|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-8-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 21
+      "viewers": 17
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "C1juQzNdUkc",
