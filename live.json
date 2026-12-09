@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T18:50:09Z",
+  "updated": "2026-12-09T19:00:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "18_wUU6IhMA",
