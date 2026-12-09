@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T06:10:29Z",
+  "updated": "2026-12-09T06:50:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "cHcZEz-IZC8",
+      "channel": "Khaos_Farbauti",
+      "title": "Le d\u00e9bat sur systemd",
+      "link": "https://www.youtube.com/watch?v=cHcZEz-IZC8",
+      "published_at": "2026-12-09T06:47:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cHcZEz-IZC8/hqdefault.jpg"
+    },
     {
       "video_id": "C1juQzNdUkc",
       "channel": "mbcrump",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=OEG9dIGpKCg",
       "published_at": "2026-12-07T11:09:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OEG9dIGpKCg/hqdefault.jpg"
-    },
-    {
-      "video_id": "RTlL0qGwzuU",
-      "channel": "DCCyberSec",
-      "title": "Sam Altman vs. The World",
-      "link": "https://www.youtube.com/watch?v=RTlL0qGwzuU",
-      "published_at": "2026-12-07T11:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RTlL0qGwzuU/hqdefault.jpg"
     }
   ]
 }
