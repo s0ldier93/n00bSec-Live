@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-09T20:10:31Z",
+  "updated": "2026-12-09T20:20:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "acloudsecninja",
       "title": "Job Hunting and Next Steps in Career Conversations and some coding with local AI models #cybersecurity #aisecurity #cloud #security",
       "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 8
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -34,11 +34,19 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 14,
   "videos": [
+    {
+      "video_id": "Tr6yWDB0f0c",
+      "channel": "JohnHammond010",
+      "title": "Patching NemesIIS Isn't Enough",
+      "link": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
+      "published_at": "2026-12-09T20:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Tr6yWDB0f0c/hqdefault.jpg"
+    },
     {
       "video_id": "18_wUU6IhMA",
       "channel": "ElPinguinoDeMario",
@@ -351,14 +359,6 @@
       "link": "https://www.youtube.com/watch?v=b77gZa-ZFIQ",
       "published_at": "2026-12-07T19:25:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/b77gZa-ZFIQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "1e6CNQkZCCE",
-      "channel": "mbcrump",
-      "title": "PS4 Homebrew Store 4.7 Gets a New UI",
-      "link": "https://www.youtube.com/watch?v=1e6CNQkZCCE",
-      "published_at": "2026-12-07T19:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1e6CNQkZCCE/hqdefault.jpg"
     }
   ]
 }
