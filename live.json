@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T16:30:32Z",
+  "updated": "2026-12-09T16:40:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 0
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 27
+      "viewers": 32
     },
     {
       "platform": "twitch",
@@ -41,24 +41,24 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "viewers": 69
+      "viewers": 65
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 159
+      "viewers": 140
     }
   ],
-  "viewers_total": 311,
+  "viewers_total": 296,
   "videos": [
     {
       "video_id": "1jUbTGX5UMM",
