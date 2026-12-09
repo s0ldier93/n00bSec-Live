@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T19:30:32Z",
+  "updated": "2026-12-09T19:40:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "18_wUU6IhMA",
