@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-09T20:50:32Z",
+  "updated": "2026-12-09T21:00:32Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "acloudsecninja",
-      "title": "Job Hunting and Next Steps in Career Conversations and some coding with local AI models #cybersecurity #aisecurity #cloud #security",
-      "link": "https://twitch.tv/acloudsecninja",
-      "viewers": 4
-    },
     {
       "platform": "twitch",
       "name": "antisyphon",
@@ -20,14 +13,14 @@
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -37,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "Tr6yWDB0f0c",
