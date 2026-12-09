@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T16:50:32Z",
+  "updated": "2026-12-09T17:00:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -27,14 +27,14 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 29
+      "viewers": 28
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 52
+      "viewers": 45
     },
     {
       "platform": "youtube",
@@ -48,17 +48,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "viewers": 66
+      "viewers": 56
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 147
+      "viewers": 173
     }
   ],
-  "viewers_total": 305,
+  "viewers_total": 317,
   "videos": [
     {
       "video_id": "e5wuGThsTRQ",
