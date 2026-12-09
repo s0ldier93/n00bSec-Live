@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T19:00:32Z",
+  "updated": "2026-12-09T19:10:07Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -24,20 +24,13 @@
     },
     {
       "platform": "youtube",
-      "name": "blacksincybersecurity",
-      "title": "Cloud Security and DevSecOps w/ Damien Burks - BIC Podcast Ep. #31",
-      "link": "https://www.youtube.com/watch?v=Caf5KQHkOtk",
-      "viewers": 1
-    },
-    {
-      "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "18_wUU6IhMA",
