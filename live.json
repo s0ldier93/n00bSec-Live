@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:10:30Z",
+  "updated": "2026-12-09T10:20:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "WIG2Do9_YYU",
+      "channel": "SecurityWeekly",
+      "title": "AI Benefits w/o Risks as CSOs Own the Whole Picture and Cybersecurity Spending Is Up - BSW #477",
+      "link": "https://www.youtube.com/watch?v=WIG2Do9_YYU",
+      "published_at": "2026-12-09T10:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WIG2Do9_YYU/hqdefault.jpg"
+    },
     {
       "video_id": "I8aqrGpUctI",
       "channel": "hack_smarter",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=3h4W-M6iwHQ",
       "published_at": "2026-12-07T12:00:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3h4W-M6iwHQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "p1QmAQ2_us8",
-      "channel": "jarnobaselier",
-      "title": "MCP Tool Poisoning Explained: Hack AI Agents & Steal Data with Hidden Instructions",
-      "link": "https://www.youtube.com/watch?v=p1QmAQ2_us8",
-      "published_at": "2026-12-07T12:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p1QmAQ2_us8/hqdefault.jpg"
     }
   ]
 }
