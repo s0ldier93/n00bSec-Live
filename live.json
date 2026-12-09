@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:10:31Z",
+  "updated": "2026-12-09T22:20:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,21 +13,21 @@
       "name": "BySepa",
       "title": "El fin del mundo digital - Versi\u00f3n Criptograf\u00eda #hacktheplanet #teaminvierno",
       "link": "https://twitch.tv/BySepa",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "Jbeers11",
       "title": "Mind Of A Hacker: come kick it",
       "link": "https://twitch.tv/Jbeers11",
-      "viewers": 14
+      "viewers": 16
     },
     {
       "platform": "youtube",
@@ -44,8 +44,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 28,
   "videos": [
+    {
+      "video_id": "PfJtKZ8dhmg",
+      "channel": "SecurityWeekly",
+      "title": "AI Can't Replace These Human Skills",
+      "link": "https://www.youtube.com/watch?v=PfJtKZ8dhmg",
+      "published_at": "2026-12-09T22:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PfJtKZ8dhmg/hqdefault.jpg"
+    },
     {
       "video_id": "APfUMJSZLlM",
       "channel": "BySepa",
@@ -359,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=1ycRZ5bJwSs",
       "published_at": "2026-12-07T23:00:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1ycRZ5bJwSs/hqdefault.jpg"
-    },
-    {
-      "video_id": "RWAWmRFKueI",
-      "channel": "HackerMentor",
-      "title": "La vida como hacker \u00faltimamente \ud83e\udee0 #shorts",
-      "link": "https://www.youtube.com/watch?v=RWAWmRFKueI",
-      "published_at": "2026-12-07T20:59:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/RWAWmRFKueI/hqdefault.jpg"
     }
   ]
 }
