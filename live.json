@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:50:30Z",
+  "updated": "2026-12-09T13:10:14Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -21,10 +21,25 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 3
+    },
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 9's Top Cyber News NOW! - Ep 1304",
+      "link": "https://www.youtube.com/watch?v=VfIu8mc72is",
+      "viewers": 190
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 197,
   "videos": [
+    {
+      "video_id": "KYLuIGvLak4",
+      "channel": "team_whoami",
+      "title": "Prueba ROP2",
+      "link": "https://www.youtube.com/watch?v=KYLuIGvLak4",
+      "published_at": "2026-12-09T13:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KYLuIGvLak4/hqdefault.jpg"
+    },
     {
       "video_id": "_QvNv58bPO0",
       "channel": "TheShyHat",
@@ -337,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=_czIWRE3ngM",
       "published_at": "2026-12-07T14:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_czIWRE3ngM/hqdefault.jpg"
-    },
-    {
-      "video_id": "1jygR80A9Hs",
-      "channel": "NahamSec",
-      "title": "I Hosted My First Hacker Conference With Live Targets",
-      "link": "https://www.youtube.com/watch?v=1jygR80A9Hs",
-      "published_at": "2026-12-07T13:45:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1jygR80A9Hs/hqdefault.jpg"
     }
   ]
 }
