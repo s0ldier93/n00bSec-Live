@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T18:40:32Z",
+  "updated": "2026-12-09T18:50:09Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 6
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -20,14 +20,7 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 2
-    },
-    {
-      "platform": "twitch",
-      "name": "johnhammond010",
-      "title": "nemesIIS",
-      "link": "https://twitch.tv/johnhammond010",
-      "viewers": 65
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -42,16 +35,9 @@
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "JohnHammond010",
-      "title": "nemesIIS",
-      "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 144
     }
   ],
-  "viewers_total": 221,
+  "viewers_total": 16,
   "videos": [
     {
       "video_id": "18_wUU6IhMA",
