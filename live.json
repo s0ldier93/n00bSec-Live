@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:30:31Z",
+  "updated": "2026-12-09T23:49:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -24,20 +24,13 @@
     },
     {
       "platform": "youtube",
-      "name": "BySepa",
-      "title": "El fin del mundo digital - Versi\u00f3n Criptograf\u00eda",
-      "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
-      "viewers": 6
-    },
-    {
-      "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
       "viewers": 3
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 15,
   "videos": [
     {
       "video_id": "oY7ST_kXF1Q",
