@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:20:32Z",
+  "updated": "2026-12-09T22:30:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,21 +20,21 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "Jbeers11",
       "title": "Mind Of A Hacker: come kick it",
       "link": "https://twitch.tv/Jbeers11",
-      "viewers": 16
+      "viewers": 21
     },
     {
       "platform": "youtube",
       "name": "BySepa",
       "title": "El fin del mundo digital - Versi\u00f3n Criptograf\u00eda",
       "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -44,8 +44,16 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 33,
   "videos": [
+    {
+      "video_id": "NdU16TVf1Dg",
+      "channel": "mbcrump",
+      "title": "PlayStation Homebrew News (PS5 14.40/PS4 14.04 Jailbreaks, Backups & nexHEN)",
+      "link": "https://www.youtube.com/watch?v=NdU16TVf1Dg",
+      "published_at": "2026-12-09T22:20:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NdU16TVf1Dg/hqdefault.jpg"
+    },
     {
       "video_id": "PfJtKZ8dhmg",
       "channel": "SecurityWeekly",
@@ -359,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=IuAOVF_RyWs",
       "published_at": "2026-12-08T01:47:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IuAOVF_RyWs/hqdefault.jpg"
-    },
-    {
-      "video_id": "1ycRZ5bJwSs",
-      "channel": "mbcrump",
-      "title": "OnionHEN v1.0.0-beta2: PS5 Toolbox Update",
-      "link": "https://www.youtube.com/watch?v=1ycRZ5bJwSs",
-      "published_at": "2026-12-07T23:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1ycRZ5bJwSs/hqdefault.jpg"
     }
   ]
 }
