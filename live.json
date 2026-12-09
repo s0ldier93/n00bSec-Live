@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:50:07Z",
+  "updated": "2026-12-09T18:00:33Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -27,25 +27,33 @@
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 67
+      "viewers": 56
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 196
+      "viewers": 165
     }
   ],
-  "viewers_total": 273,
+  "viewers_total": 234,
   "videos": [
+    {
+      "video_id": "UrQfPnqbwWw",
+      "channel": "hack_smarter",
+      "title": "[Day 9] - Hack Smarter Christmas! (Queued)",
+      "link": "https://www.youtube.com/watch?v=UrQfPnqbwWw",
+      "published_at": "2026-12-09T17:47:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UrQfPnqbwWw/hqdefault.jpg"
+    },
     {
       "video_id": "bBqgOHaO1jI",
       "channel": "Cyber_Insecurity",
@@ -358,14 +366,6 @@
       "link": "https://www.youtube.com/watch?v=1xAOqx1Y87Y",
       "published_at": "2026-12-07T17:22:52+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1xAOqx1Y87Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "jQAFYtocOYM",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - 'Tis The Season For Hacking! (12/6/26)",
-      "link": "https://www.youtube.com/watch?v=jQAFYtocOYM",
-      "published_at": "2026-12-07T17:15:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jQAFYtocOYM/hqdefault.jpg"
     }
   ]
 }
