@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-09T15:40:31Z",
+  "updated": "2026-12-09T15:50:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 10
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 31
+      "viewers": 36
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Hacking AWS instead of Studying for Finals | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 8
+      "viewers": 11
     },
     {
       "platform": "youtube",
@@ -48,17 +48,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "viewers": 48
+      "viewers": 57
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 124
+      "viewers": 136
     }
   ],
-  "viewers_total": 231,
+  "viewers_total": 260,
   "videos": [
     {
       "video_id": "a2Jw3ptO7_8",
