@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09T18:10:11Z",
+  "updated": "2026-12-09T18:20:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "What in the Actual Cyber?! 2026 in Review",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 63
+      "viewers": 60
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 170
+      "viewers": 173
     }
   ],
-  "viewers_total": 249,
+  "viewers_total": 247,
   "videos": [
     {
       "video_id": "FjB5IqnJRwA",
