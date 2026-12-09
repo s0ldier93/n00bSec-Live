@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:40:30Z",
+  "updated": "2026-12-09T13:50:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 9's Top Cyber News NOW! - Ep 1304",
       "link": "https://www.youtube.com/watch?v=VfIu8mc72is",
-      "viewers": 307
+      "viewers": 290
     }
   ],
-  "viewers_total": 314,
+  "viewers_total": 301,
   "videos": [
     {
       "video_id": "KYLuIGvLak4",
