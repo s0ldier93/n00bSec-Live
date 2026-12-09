@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T01:30:30Z",
+  "updated": "2026-12-09T01:40:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 418
+      "viewers": 365
     },
     {
       "platform": "twitch",
@@ -20,24 +20,24 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Free AI Security Lessons Out|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-8-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 28
+      "viewers": 23
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://www.youtube.com/watch?v=Ucm4UD0-GbI",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 453,
+  "viewers_total": 393,
   "videos": [
     {
       "video_id": "C1juQzNdUkc",
