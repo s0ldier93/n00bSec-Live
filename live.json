@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-09T16:10:31Z",
+  "updated": "2026-12-09T16:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -20,21 +20,21 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 18
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "nemesIIS",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 47
+      "viewers": 44
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "Hacking AWS instead of Studying for Finals | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 10
+      "viewers": 13
     },
     {
       "platform": "youtube",
@@ -48,18 +48,26 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Hacking AWS for the lulz",
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "viewers": 51
+      "viewers": 54
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "nemesIIS",
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "viewers": 151
+      "viewers": 157
     }
   ],
-  "viewers_total": 282,
+  "viewers_total": 299,
   "videos": [
+    {
+      "video_id": "1jUbTGX5UMM",
+      "channel": "Critical_Thinking",
+      "title": "Using AI doesn't have to make you dumber",
+      "link": "https://www.youtube.com/watch?v=1jUbTGX5UMM",
+      "published_at": "2026-12-09T16:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1jUbTGX5UMM/hqdefault.jpg"
+    },
     {
       "video_id": "a2Jw3ptO7_8",
       "channel": "hack_smarter",
@@ -372,14 +380,6 @@
       "link": "https://www.youtube.com/watch?v=PncAkluF98E",
       "published_at": "2026-12-07T16:47:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PncAkluF98E/hqdefault.jpg"
-    },
-    {
-      "video_id": "v4LfwrgUpus",
-      "channel": "Critical_Thinking",
-      "title": "This tip changed how they hack forever",
-      "link": "https://www.youtube.com/watch?v=v4LfwrgUpus",
-      "published_at": "2026-12-07T16:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/v4LfwrgUpus/hqdefault.jpg"
     }
   ]
 }
