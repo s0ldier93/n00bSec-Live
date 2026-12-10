@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:30:31Z",
+  "updated": "2026-12-10T16:40:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 28
+      "viewers": 29
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 50
+      "viewers": 51
     }
   ],
-  "viewers_total": 79,
+  "viewers_total": 81,
   "videos": [
     {
       "video_id": "L3HsdJaWm-k",
