@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-10T22:50:30Z",
+  "updated": "2026-12-10T23:09:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "13CieZ4gBaM",
+      "channel": "SecurityWeekly",
+      "title": "Using AI Without Learning Has a Cost",
+      "link": "https://www.youtube.com/watch?v=13CieZ4gBaM",
+      "published_at": "2026-12-10T23:00:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/13CieZ4gBaM/hqdefault.jpg"
+    },
     {
       "video_id": "PftLy_UVxd8",
       "channel": "pebl3",
@@ -318,14 +326,6 @@
       "link": "https://www.youtube.com/watch?v=_QvNv58bPO0",
       "published_at": "2026-12-09T12:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_QvNv58bPO0/hqdefault.jpg"
-    },
-    {
-      "video_id": "WIG2Do9_YYU",
-      "channel": "SecurityWeekly",
-      "title": "AI Benefits w/o Risks as CSOs Own the Whole Picture and Cybersecurity Spending Is Up - BSW #477",
-      "link": "https://www.youtube.com/watch?v=WIG2Do9_YYU",
-      "published_at": "2026-12-09T10:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WIG2Do9_YYU/hqdefault.jpg"
     }
   ]
 }
