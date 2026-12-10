@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T19:00:33Z",
+  "updated": "2026-12-10T19:10:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,22 @@
   ],
   "viewers_total": 107,
   "videos": [
+    {
+      "video_id": "STiPon8VqtI",
+      "channel": "HackerMentor",
+      "title": "La NSA perdi\u00f3 un arma digital y un chico de 22 a\u00f1os salv\u00f3 al mundo \ud83d\udc80",
+      "link": "https://www.youtube.com/watch?v=STiPon8VqtI",
+      "published_at": "2026-12-10T19:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/STiPon8VqtI/hqdefault.jpg"
+    },
+    {
+      "video_id": "D5CL0z2Gwog",
+      "channel": "hack_smarter",
+      "title": "[Day 10] - Hack Smarter Christmas! (Walnut)",
+      "link": "https://www.youtube.com/watch?v=D5CL0z2Gwog",
+      "published_at": "2026-12-10T18:50:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/D5CL0z2Gwog/hqdefault.jpg"
+    },
     {
       "video_id": "JzhSfsRNr98",
       "channel": "CyberWarriorStudios",
@@ -332,22 +348,6 @@
       "link": "https://www.youtube.com/watch?v=afSR7SzaV3c",
       "published_at": "2026-12-08T23:00:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/afSR7SzaV3c/hqdefault.jpg"
-    },
-    {
-      "video_id": "AncgTdOeAMo",
-      "channel": "SecurityWeekly",
-      "title": "Agentic AI at Speed, Bad Lawyers, a conversation with Brent Midwood, and More - SWN #640",
-      "link": "https://www.youtube.com/watch?v=AncgTdOeAMo",
-      "published_at": "2026-12-08T22:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AncgTdOeAMo/hqdefault.jpg"
-    },
-    {
-      "video_id": "Zf2ILE6FZHs",
-      "channel": "SecurityWeekly",
-      "title": "Can AI Verify Its Own Code?",
-      "link": "https://www.youtube.com/watch?v=Zf2ILE6FZHs",
-      "published_at": "2026-12-08T20:00:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Zf2ILE6FZHs/hqdefault.jpg"
     }
   ]
 }
