@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:00:30Z",
+  "updated": "2026-12-10T13:10:10Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,10 +7,25 @@
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 10's Top Cyber News NOW! - Ep 1305",
+      "link": "https://www.youtube.com/watch?v=Qgpn9PoNE0Y",
+      "viewers": 191
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 193,
   "videos": [
+    {
+      "video_id": "HPplypWqkcA",
+      "channel": "team_whoami",
+      "title": "Bypass ASLR y PEDA",
+      "link": "https://www.youtube.com/watch?v=HPplypWqkcA",
+      "published_at": "2026-12-10T13:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HPplypWqkcA/hqdefault.jpg"
+    },
     {
       "video_id": "Wlp2fNfnPlQ",
       "channel": "TheShyHat",
@@ -326,14 +341,6 @@
       "link": "https://www.youtube.com/watch?v=_myNJNy772s",
       "published_at": "2026-12-08T17:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_myNJNy772s/hqdefault.jpg"
-    },
-    {
-      "video_id": "8ZnX12PK_2E",
-      "channel": "Critical_Thinking",
-      "title": "AI CAN'T Think Critically",
-      "link": "https://www.youtube.com/watch?v=8ZnX12PK_2E",
-      "published_at": "2026-12-08T16:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8ZnX12PK_2E/hqdefault.jpg"
     }
   ]
 }
