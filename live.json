@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T08:00:29Z",
+  "updated": "2026-12-10T08:30:31Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & Tooling",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "blackhatnoc",
@@ -9,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 1,
+  "viewers_total": 2,
   "videos": [
     {
       "video_id": "SlOTn-oZrys",
