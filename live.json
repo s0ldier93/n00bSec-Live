@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:29:53Z",
+  "updated": "2026-12-10T00:30:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,20 +10,13 @@
     },
     {
       "platform": "twitch",
-      "name": "censoredHacker",
-      "title": "Studying quietly with Jazz Noir",
-      "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
       "name": "djax_1",
       "title": "TEAM WOLFPACK ESPORTS PLAYOFFS: ROCKET LEAGUE",
       "link": "https://twitch.tv/djax_1",
       "viewers": 0
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 1,
   "videos": [
     {
       "video_id": "6MUNCP69p1Q",
