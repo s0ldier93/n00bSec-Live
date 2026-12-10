@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:20:30Z",
+  "updated": "2026-12-10T07:29:58Z",
   "streams": [
     {
       "platform": "twitch",
@@ -24,21 +24,23 @@
     },
     {
       "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=1wUOX4u3tzg",
-      "viewers": 6
-    },
-    {
-      "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
       "viewers": 9
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "SlOTn-oZrys",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
+      "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
+      "published_at": "2026-12-10T07:27:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SlOTn-oZrys/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "1wUOX4u3tzg",
       "channel": "censoredHacker",
@@ -353,14 +355,6 @@
       "link": "https://www.youtube.com/watch?v=Csxw7A8HISM",
       "published_at": "2026-12-08T15:00:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Csxw7A8HISM/hqdefault.jpg"
-    },
-    {
-      "video_id": "m5hfFQLAdPI",
-      "channel": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 8's Top Cyber News NOW! - Ep 1303",
-      "link": "https://www.youtube.com/watch?v=m5hfFQLAdPI",
-      "published_at": "2026-12-08T14:37:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m5hfFQLAdPI/hqdefault.jpg"
     }
   ]
 }
