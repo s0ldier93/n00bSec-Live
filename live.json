@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-10T18:10:32Z",
+  "updated": "2026-12-10T18:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 37
+      "viewers": 40
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "3D Modeling, Yapping, Then Live Hacking",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 24
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 40
+      "viewers": 42
     }
   ],
-  "viewers_total": 109,
+  "viewers_total": 106,
   "videos": [
     {
       "video_id": "P9rMEncQeOw",
@@ -32,6 +32,15 @@
       "link": "https://www.youtube.com/watch?v=P9rMEncQeOw",
       "published_at": "2026-12-10T18:07:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/P9rMEncQeOw/hqdefault.jpg"
+    },
+    {
+      "video_id": "mEr0KoEuaM4",
+      "channel": "CyberWarriorStudios",
+      "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
+      "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
+      "published_at": "2026-12-10T17:58:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mEr0KoEuaM4/hqdefault.jpg",
+      "upcoming": true
     },
     {
       "video_id": "EZlp8cMjAKU",
@@ -339,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
       "published_at": "2026-12-08T19:55:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WCNXmkQIZrA/hqdefault.jpg"
-    },
-    {
-      "video_id": "bgl0XP_4YDc",
-      "channel": "hack_smarter",
-      "title": "[Day 8] - Hack Smarter Christmas! (PivotSmarter)",
-      "link": "https://www.youtube.com/watch?v=bgl0XP_4YDc",
-      "published_at": "2026-12-08T18:49:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bgl0XP_4YDc/hqdefault.jpg"
     }
   ]
 }
