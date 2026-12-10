@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:00:31Z",
+  "updated": "2026-12-10T01:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "chiefgyk3d",
       "title": "Yubikeys required for my AI|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-9-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 16
+      "viewers": 20
     },
     {
       "platform": "twitch",
@@ -23,8 +23,16 @@
       "viewers": 8
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 29,
   "videos": [
+    {
+      "video_id": "pPmvMe53rF8",
+      "channel": "pebl3",
+      "title": "Four digits of a credit card wiped a reporter's phone, tablet and laptop.",
+      "link": "https://www.youtube.com/watch?v=pPmvMe53rF8",
+      "published_at": "2026-12-10T01:00:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pPmvMe53rF8/hqdefault.jpg"
+    },
     {
       "video_id": "6MUNCP69p1Q",
       "channel": "djax_1",
@@ -339,14 +347,6 @@
       "link": "https://www.youtube.com/watch?v=gDQ2n8HH6q4",
       "published_at": "2026-12-08T13:21:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gDQ2n8HH6q4/hqdefault.jpg"
-    },
-    {
-      "video_id": "bw4x7tFITvc",
-      "channel": "TheGoodHackerTV",
-      "title": "Herramienta de vigilancia gratuita #ciberseguridad #hacking #osint",
-      "link": "https://www.youtube.com/watch?v=bw4x7tFITvc",
-      "published_at": "2026-12-08T11:57:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bw4x7tFITvc/hqdefault.jpg"
     }
   ]
 }
