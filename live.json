@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:59:56Z",
+  "updated": "2026-12-10T08:00:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,16 +7,9 @@
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
       "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "TheShyHat",
-      "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
-      "link": "https://twitch.tv/TheShyHat",
-      "viewers": 25
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 1,
   "videos": [
     {
       "video_id": "SlOTn-oZrys",
