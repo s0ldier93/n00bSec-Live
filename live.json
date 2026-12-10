@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T09:50:32Z",
+  "updated": "2026-12-10T10:00:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "SlOTn-oZrys",
