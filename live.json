@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:00:10Z",
+  "updated": "2026-12-10T16:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,26 @@
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 1
+      "viewers": 8
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 13
+      "viewers": 33
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 42,
   "videos": [
+    {
+      "video_id": "L3HsdJaWm-k",
+      "channel": "Critical_Thinking",
+      "title": "Who never wanted to give up everything to chase a dream",
+      "link": "https://www.youtube.com/watch?v=L3HsdJaWm-k",
+      "published_at": "2026-12-10T16:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L3HsdJaWm-k/hqdefault.jpg"
+    },
     {
       "video_id": "bURTv10R-l8",
       "channel": "hack_smarter",
@@ -340,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=tzsInx2b0wY",
       "published_at": "2026-12-08T17:06:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg"
-    },
-    {
-      "video_id": "r9ovzvtofOQ",
-      "channel": "Cyber_Insecurity",
-      "title": "No, AI did not just break RSA.",
-      "link": "https://www.youtube.com/watch?v=r9ovzvtofOQ",
-      "published_at": "2026-12-08T17:02:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r9ovzvtofOQ/hqdefault.jpg"
     }
   ]
 }
