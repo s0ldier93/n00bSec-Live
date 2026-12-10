@@ -1,30 +1,24 @@
 {
-  "updated": "2026-12-10T19:10:32Z",
+  "updated": "2026-12-10T19:20:07Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "[LIVE] - All I want for Christmas is reverse shells",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 32
-    },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Live Hacking",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "[LIVE] - All I want for Christmas is reverse shells",
-      "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 43
+      "viewers": 53
     }
   ],
-  "viewers_total": 107,
+  "viewers_total": 53,
   "videos": [
+    {
+      "video_id": "_fiQfXfkjbk",
+      "channel": "LowLevelTV",
+      "title": "this bug is a HUGE deal #hacking #cyber #windows #sysadmin #linux",
+      "link": "https://www.youtube.com/watch?v=_fiQfXfkjbk",
+      "published_at": "2026-12-10T19:14:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_fiQfXfkjbk/hqdefault.jpg"
+    },
     {
       "video_id": "STiPon8VqtI",
       "channel": "HackerMentor",
@@ -340,14 +334,6 @@
       "link": "https://www.youtube.com/watch?v=C1juQzNdUkc",
       "published_at": "2026-12-09T00:12:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/C1juQzNdUkc/hqdefault.jpg"
-    },
-    {
-      "video_id": "afSR7SzaV3c",
-      "channel": "SecurityWeekly",
-      "title": "What If AI Becomes Its Own Threat?",
-      "link": "https://www.youtube.com/watch?v=afSR7SzaV3c",
-      "published_at": "2026-12-08T23:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/afSR7SzaV3c/hqdefault.jpg"
     }
   ]
 }
