@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-10T14:10:31Z",
+  "updated": "2026-12-10T14:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 10's Top Cyber News NOW! - Ep 1305",
       "link": "https://www.youtube.com/watch?v=Qgpn9PoNE0Y",
-      "viewers": 311
+      "viewers": 300
     }
   ],
-  "viewers_total": 312,
+  "viewers_total": 302,
   "videos": [
     {
       "video_id": "HPplypWqkcA",
