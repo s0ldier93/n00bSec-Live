@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>n00bSec TV — Live Now</title>
 <meta name="description" content="Watch every cybersecurity streamer that's Live-Now, all at once. The Twitch and YouTube streams auto-update every minute.">
 <!-- Link preview (Open Graph / Twitter Card) — what Discord, Slack, iMessage etc. show when the URL is posted. -->
@@ -197,7 +197,7 @@
     white-space: nowrap;
     min-width: 0;
   }
-  .playerFrame { position: relative; width: 100%; padding-bottom: 56.25%; background: #000; }
+  .playerFrame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
   .playerFrame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .linkCard {
     display: flex;
@@ -351,6 +351,13 @@
   #libPlayer:fullscreen #libScreen { flex: 1; aspect-ratio: auto; }
   #libPlayer:-webkit-full-screen { display: flex; flex-direction: column; width: 100%; height: 100%; }
   #libPlayer:-webkit-full-screen #libScreen { flex: 1; aspect-ratio: auto; }
+  #libPlayer.libFake {
+    position: fixed !important; inset: 0; z-index: 1000; margin: 0 !important; border: 0; border-radius: 0;
+    display: flex; flex-direction: column; background: #000;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  #libPlayer.libFake #libScreen { flex: 1; aspect-ratio: auto; }
+  html.libFakeOpen, html.libFakeOpen body { overflow: hidden; }
   #libList { max-height: calc(100vh - 140px); overflow-y: auto; padding-right: 4px; }
   .libGroupTitle {
     font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: #8fe3b9;
@@ -398,7 +405,8 @@
     #librarySection { padding: 14px 12px 20px; }
     #libSearch { margin-left: 0; width: 100%; }
     #libPlayer .libBar .hideSm { display: none; }
-    #layout { flex-direction: column; }
+    #layout { flex-direction: column; align-items: stretch; }
+    #content { width: 100%; }
     #sidebar {
       width: 100%;
       height: auto;
@@ -409,6 +417,41 @@
     }
     #grid.hasLive { min-height: auto; }
     #recentGrid { grid-template-columns: 1fr; }
+
+    /* ---- Phones / small tablets ---- */
+    html, body { overflow-x: clip; }
+    header { position: static; padding: 10px 12px; gap: 6px 10px; }
+    header h1 { font-size: 16px; white-space: normal; flex-basis: 100%; }
+    #updatedNote, #viewerNote, #presenceNote { font-size: 12px; }
+    #headerActions { margin-left: 0; width: 100%; flex-wrap: wrap; gap: 6px; }
+    #headerActions > * { flex: 1 1 auto; text-align: center; padding: 8px 10px; font-size: 12.5px; }
+    #multitwitchBtn { display: none !important; }   /* multi-stream wall isn't usable on a phone */
+    #sidebar { top: auto; max-height: 240px; padding: 10px 12px; }
+    #grid { padding: 10px; gap: 10px; grid-template-columns: minmax(0, 1fr) !important; }
+    #recentSection { padding-left: 10px; padding-right: 10px; }
+    .playerHeader { flex-wrap: wrap; row-gap: 2px; }
+    .playerHeader .ptitle { flex-basis: 100%; }
+    #librarySection { scroll-margin-top: 0; }
+    /* Category chips become one swipeable row. */
+    #libCats { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px 12px; padding: 0 12px 2px;
+      -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
+    #libCats::-webkit-scrollbar { display: none; }
+    .libCat { flex-shrink: 0; scroll-snap-align: start; padding: 7px 12px; font-size: 13px; }
+    /* Player sticks to the top while the list scrolls under it, so a tapped video is always in view. */
+    #libPlayer { position: sticky; top: 0; z-index: 5; margin: 0 -12px; border-radius: 0; border-left: 0; border-right: 0;
+      box-shadow: 0 6px 16px rgba(0,0,0,.55); }
+    #libPlayer .libBar { padding: 6px 8px; }
+    #libPlayer .libBar button { padding: 7px 11px; font-size: 13px; }
+    #libPlayer .libNow { font-size: 12.5px; }
+    #libScreen .libIdle { font-size: 13px; padding: 12px; }
+    #libScreen .libIdle .big { font-size: 28px; }
+    .libItem { padding: 6px; gap: 9px; }
+    .libItem .th { width: 80px; height: 45px; }
+    .libItem .th.round { width: 45px; margin: 0 17.5px; }
+    .libItem .lt { font-size: 13px; }
+  }
+  @media (max-width: 800px) and (orientation: landscape) and (max-height: 500px) {
+    #libPlayer { position: static; }   /* a sticky 16:9 player would fill a landscape phone */
   }
 </style>
 </head>
@@ -792,7 +835,7 @@
     var cols = 1;
     if (count > 4) cols = 3;
     else if (count > 1) cols = 2;
-    els.grid.style.gridTemplateColumns = 'repeat(' + cols + ', 1fr)';
+    els.grid.style.gridTemplateColumns = 'repeat(' + cols + ', minmax(0, 1fr))';
     els.grid.classList.toggle('hasLive', streams.length > 0);
 
     renderIdle(vids, streams.length > 0);
@@ -1469,21 +1512,30 @@
   prevBtn.addEventListener('click', function () { step(-1); });
   nextBtn.addEventListener('click', function () { step(1); });
 
-  function isFs() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  /* Real fullscreen where the browser allows it on an element; iPhone Safari doesn't, so there the
+     player expands to fill the window instead (.libFake), with an Exit button in its bar. */
+  function nativeFs() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function isFs() { return nativeFs() || player.classList.contains('libFake'); }
+  function setFake(on) {
+    player.classList.toggle('libFake', on);
+    document.documentElement.classList.toggle('libFakeOpen', on);
+    syncFsLabel();
+  }
   function toggleFs() {
-    if (isFs()) {
-      (document.exitFullscreen || document.webkitExitFullscreen).call(document);
-    } else if (player.requestFullscreen) {
-      player.requestFullscreen().catch(function () {});
+    if (player.classList.contains('libFake')) { setFake(false); return; }
+    if (nativeFs()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+    if (player.requestFullscreen) {
+      player.requestFullscreen().catch(function () { setFake(true); });
     } else if (player.webkitRequestFullscreen) {
       player.webkitRequestFullscreen();
     } else {
-      // iOS Safari: no element fullscreen — the YouTube player's own ⛶ button still works.
-      var f = screen.querySelector('iframe');
-      if (f && f.webkitEnterFullscreen) f.webkitEnterFullscreen();
+      setFake(true);
     }
   }
-  function syncFsLabel() { fsBtn.textContent = isFs() ? '✕ Exit fullscreen' : '⛶ Fullscreen'; }
+  function syncFsLabel() { fsBtn.textContent = isFs() ? '✕ Exit' : '⛶ Fullscreen'; }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && player.classList.contains('libFake')) setFake(false);
+  });
   fsBtn.addEventListener('click', toggleFs);
   document.addEventListener('fullscreenchange', syncFsLabel);
   document.addEventListener('webkitfullscreenchange', syncFsLabel);
