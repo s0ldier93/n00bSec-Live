@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:40:31Z",
+  "updated": "2026-12-10T00:50:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,13 +10,27 @@
     },
     {
       "platform": "twitch",
+      "name": "chiefgyk3d",
+      "title": "Yubikeys required for my AI|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-9-26",
+      "link": "https://twitch.tv/chiefgyk3d",
+      "viewers": 12
+    },
+    {
+      "platform": "twitch",
       "name": "djax_1",
       "title": "TEAM WOLFPACK ESPORTS PLAYOFFS: ROCKET LEAGUE",
       "link": "https://twitch.tv/djax_1",
       "viewers": 1
+    },
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "moar gaming | ty: @taniwha3 @overgrowncarrot1",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 2
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 16,
   "videos": [
     {
       "video_id": "6MUNCP69p1Q",
