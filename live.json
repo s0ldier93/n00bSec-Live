@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T22:30:30Z",
+  "updated": "2026-12-10T22:40:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "mchow01",
       "title": "Where Do You Go From Here? (Episode 12, Season 13)",
       "link": "https://twitch.tv/mchow01",
-      "viewers": 20
+      "viewers": 19
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "PftLy_UVxd8",
