@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:59:57Z",
+  "updated": "2026-12-10T00:00:33Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,14 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "djax_1",
+      "title": "Alpha Cybersecurity: Intro to Linux Workshop",
+      "link": "https://twitch.tv/djax_1",
+      "viewers": 0
     },
     {
       "platform": "youtube",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "6MUNCP69p1Q",
