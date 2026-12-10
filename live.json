@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:20:31Z",
+  "updated": "2026-12-10T03:30:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,27 +10,20 @@
     },
     {
       "platform": "twitch",
-      "name": "chiefgyk3d",
-      "title": "Yubikeys required for my AI|Holiday Wolfenstein Gaming|Cybersecurity,Rants,&Gaming on Linux|12-9-26",
-      "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 10
-    },
-    {
-      "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 8
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
-      "viewers": 9
+      "viewers": 16
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 34,
   "videos": [
     {
       "video_id": "pPmvMe53rF8",
