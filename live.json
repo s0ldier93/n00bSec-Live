@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:29:58Z",
+  "updated": "2026-12-10T07:30:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,17 +10,10 @@
     },
     {
       "platform": "twitch",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe Walkthrough",
-      "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
-    },
-    {
-      "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 18
+      "viewers": 21
     },
     {
       "platform": "youtube",
@@ -30,7 +23,7 @@
       "viewers": 9
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "SlOTn-oZrys",
