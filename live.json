@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:40:31Z",
+  "updated": "2026-12-10T16:50:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,24 @@
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 29
+      "viewers": 34
+    },
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "3D Modeling, Yapping, Then Live Hacking",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 11
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 51
+      "viewers": 65
     }
   ],
-  "viewers_total": 81,
+  "viewers_total": 111,
   "videos": [
     {
       "video_id": "L3HsdJaWm-k",
