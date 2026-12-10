@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:40:30Z",
+  "updated": "2026-12-10T01:50:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "Jbeers11",
       "title": "Mind Of A Hacker: come kick it",
       "link": "https://twitch.tv/Jbeers11",
-      "viewers": 4
+      "viewers": 5
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "pPmvMe53rF8",
