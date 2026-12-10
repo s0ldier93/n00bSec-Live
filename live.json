@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:09:56Z",
+  "updated": "2026-12-10T00:10:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,12 +13,12 @@
       "name": "censoredHacker",
       "title": "Studying quietly with Jazz Noir",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "djax_1",
-      "title": "Alpha Cybersecurity: Intro to Linux Workshop",
+      "title": "TEAM WOLFPACK ESPORTS PLAYOFFS: ROCKET LEAGUE",
       "link": "https://twitch.tv/djax_1",
       "viewers": 0
     },
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "6MUNCP69p1Q",
