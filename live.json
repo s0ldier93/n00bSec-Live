@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-10T23:09:34Z",
+  "updated": "2026-12-10T23:39:33Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "HwcMlEs4WFY",
+      "channel": "HackerMentor",
+      "title": "La IA te dijo que no... y Metasploit se levant\u00f3 \u26b0\ufe0f #shorts",
+      "link": "https://www.youtube.com/watch?v=HwcMlEs4WFY",
+      "published_at": "2026-12-10T23:32:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HwcMlEs4WFY/hqdefault.jpg"
+    },
     {
       "video_id": "13CieZ4gBaM",
       "channel": "SecurityWeekly",
@@ -318,14 +326,6 @@
       "link": "https://www.youtube.com/watch?v=KYLuIGvLak4",
       "published_at": "2026-12-09T13:00:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KYLuIGvLak4/hqdefault.jpg"
-    },
-    {
-      "video_id": "_QvNv58bPO0",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 5 - OSINT-Assisted Phishing - Open House",
-      "link": "https://www.youtube.com/watch?v=_QvNv58bPO0",
-      "published_at": "2026-12-09T12:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_QvNv58bPO0/hqdefault.jpg"
     }
   ]
 }
