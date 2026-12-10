@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:00:31Z",
+  "updated": "2026-12-10T06:09:55Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,14 +17,29 @@
     },
     {
       "platform": "youtube",
+      "name": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
+      "link": "https://www.youtube.com/watch?v=1wUOX4u3tzg",
+      "viewers": 1
+    },
+    {
+      "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
-      "viewers": 11
+      "viewers": 9
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 25,
   "videos": [
+    {
+      "video_id": "1wUOX4u3tzg",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
+      "link": "https://www.youtube.com/watch?v=1wUOX4u3tzg",
+      "published_at": "2026-12-10T05:52:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1wUOX4u3tzg/hqdefault.jpg"
+    },
     {
       "video_id": "pPmvMe53rF8",
       "channel": "pebl3",
@@ -339,14 +354,6 @@
       "link": "https://www.youtube.com/watch?v=m5hfFQLAdPI",
       "published_at": "2026-12-08T14:37:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/m5hfFQLAdPI/hqdefault.jpg"
-    },
-    {
-      "video_id": "gDQ2n8HH6q4",
-      "channel": "CyberWarriorStudios",
-      "title": "V Carr Is Back! Security Happy Hour LIVE Fri Dec 11 @ 7 PM ET #Shorts",
-      "link": "https://www.youtube.com/watch?v=gDQ2n8HH6q4",
-      "published_at": "2026-12-08T13:21:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gDQ2n8HH6q4/hqdefault.jpg"
     }
   ]
 }
