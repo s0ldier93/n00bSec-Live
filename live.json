@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:10:32Z",
+  "updated": "2026-12-10T11:20:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 1,
   "videos": [
+    {
+      "video_id": "hLVZKCFgVxw",
+      "channel": "Critical_Thinking",
+      "title": "Feeding Claude 1500 Reports (Ep.203)",
+      "link": "https://www.youtube.com/watch?v=hLVZKCFgVxw",
+      "published_at": "2026-12-10T11:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hLVZKCFgVxw/hqdefault.jpg"
+    },
     {
       "video_id": "SlOTn-oZrys",
       "channel": "censoredHacker",
@@ -326,14 +334,6 @@
       "link": "https://www.youtube.com/watch?v=cP4kxei1W6o",
       "published_at": "2026-12-08T16:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cP4kxei1W6o/hqdefault.jpg"
-    },
-    {
-      "video_id": "Csxw7A8HISM",
-      "channel": "SecurityWeekly",
-      "title": "The Human Is Now the AI Bottleneck",
-      "link": "https://www.youtube.com/watch?v=Csxw7A8HISM",
-      "published_at": "2026-12-08T15:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Csxw7A8HISM/hqdefault.jpg"
     }
   ]
 }
