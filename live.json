@@ -1,16 +1,39 @@
 {
-  "updated": "2026-12-10T22:00:31Z",
+  "updated": "2026-12-10T22:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "mchow01",
       "title": "Where Do You Go From Here? (Episode 12, Season 13)",
       "link": "https://twitch.tv/mchow01",
-      "viewers": 16
+      "viewers": 17
+    },
+    {
+      "platform": "twitch",
+      "name": "pwncollege",
+      "title": "pwn.college Fall 2026 BELTING CEREMONY!!!",
+      "link": "https://twitch.tv/pwncollege",
+      "viewers": 8
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 25,
   "videos": [
+    {
+      "video_id": "PftLy_UVxd8",
+      "channel": "pebl3",
+      "title": "Two men with a laptop switched off a car on the highway from 10 miles away.",
+      "link": "https://www.youtube.com/watch?v=PftLy_UVxd8",
+      "published_at": "2026-12-10T22:01:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/PftLy_UVxd8/hqdefault.jpg"
+    },
+    {
+      "video_id": "w0eL7pSOc3Q",
+      "channel": "SecurityWeekly",
+      "title": "Are we still doing IIS? - PSW #956",
+      "link": "https://www.youtube.com/watch?v=w0eL7pSOc3Q",
+      "published_at": "2026-12-10T22:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w0eL7pSOc3Q/hqdefault.jpg"
+    },
     {
       "video_id": "m_DW6iMb2Sk",
       "channel": "blacksincybersecurity",
@@ -318,22 +341,6 @@
       "link": "https://www.youtube.com/watch?v=WIG2Do9_YYU",
       "published_at": "2026-12-09T10:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WIG2Do9_YYU/hqdefault.jpg"
-    },
-    {
-      "video_id": "I8aqrGpUctI",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - It's cold outside so... HACK EVERYTHING!",
-      "link": "https://www.youtube.com/watch?v=I8aqrGpUctI",
-      "published_at": "2026-12-09T06:52:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I8aqrGpUctI/hqdefault.jpg"
-    },
-    {
-      "video_id": "cHcZEz-IZC8",
-      "channel": "Khaos_Farbauti",
-      "title": "Le d\u00e9bat sur systemd",
-      "link": "https://www.youtube.com/watch?v=cHcZEz-IZC8",
-      "published_at": "2026-12-09T06:47:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cHcZEz-IZC8/hqdefault.jpg"
     }
   ]
 }
