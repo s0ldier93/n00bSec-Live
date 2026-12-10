@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:30:29Z",
+  "updated": "2026-12-10T07:40:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 21
+      "viewers": 23
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe, Advent of Pwn & HackSmarter",
       "link": "https://www.youtube.com/watch?v=fe5p8OwNa7s",
-      "viewers": 9
+      "viewers": 13
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "SlOTn-oZrys",
