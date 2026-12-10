@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-10T18:00:31Z",
+  "updated": "2026-12-10T18:10:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 43
+      "viewers": 37
     },
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 53
+      "viewers": 40
     }
   ],
-  "viewers_total": 128,
+  "viewers_total": 109,
   "videos": [
+    {
+      "video_id": "P9rMEncQeOw",
+      "channel": "CyberWarriorStudios",
+      "title": "Quantum, AI Breaches & Deepfakes \ud83d\udd10 LIVE Fri 7 PM ET #securityhappyhour",
+      "link": "https://www.youtube.com/watch?v=P9rMEncQeOw",
+      "published_at": "2026-12-10T18:07:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P9rMEncQeOw/hqdefault.jpg"
+    },
     {
       "video_id": "EZlp8cMjAKU",
       "channel": "Cyber_Insecurity",
@@ -339,15 +347,6 @@
       "link": "https://www.youtube.com/watch?v=bgl0XP_4YDc",
       "published_at": "2026-12-08T18:49:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bgl0XP_4YDc/hqdefault.jpg"
-    },
-    {
-      "video_id": "MmJkxzzOgoc",
-      "channel": "ElPinguinoDeMario",
-      "title": "Reto de Hacking 5000\u20ac en Premios",
-      "link": "https://www.youtube.com/watch?v=MmJkxzzOgoc",
-      "published_at": "2026-12-08T17:56:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MmJkxzzOgoc/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
