@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-10T15:50:31Z",
+  "updated": "2026-12-10T16:00:10Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "blackhatnoc",
       "title": "Black Hat NOC",
       "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 2
+      "viewers": 1
+    },
+    {
+      "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "[LIVE] - All I want for Christmas is reverse shells",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - All I want for Christmas is reverse shells",
+      "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
+      "viewers": 13
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 15,
   "videos": [
+    {
+      "video_id": "bURTv10R-l8",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - All I want for Christmas is reverse shells",
+      "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
+      "published_at": "2026-12-10T15:54:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bURTv10R-l8/hqdefault.jpg"
+    },
     {
       "video_id": "HPplypWqkcA",
       "channel": "team_whoami",
@@ -326,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=r9ovzvtofOQ",
       "published_at": "2026-12-08T17:02:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/r9ovzvtofOQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "_myNJNy772s",
-      "channel": "HackerMentor",
-      "title": "C\u00f3mo ver qu\u00e9 USB y discos se conectaron a tu PC (regedit) #shorts",
-      "link": "https://www.youtube.com/watch?v=_myNJNy772s",
-      "published_at": "2026-12-08T17:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_myNJNy772s/hqdefault.jpg"
     }
   ]
 }
