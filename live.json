@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T19:20:07Z",
+  "updated": "2026-12-10T19:30:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Live Hacking",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 53
+      "viewers": 51
     }
   ],
-  "viewers_total": 53,
+  "viewers_total": 51,
   "videos": [
     {
       "video_id": "_fiQfXfkjbk",
