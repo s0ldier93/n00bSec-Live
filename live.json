@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-10T17:00:31Z",
+  "updated": "2026-12-10T17:10:31Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "blackhatnoc",
-      "title": "Black Hat NOC",
-      "link": "https://twitch.tv/blackhatnoc",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "hack_smarter",
@@ -20,18 +13,26 @@
       "name": "panekopanko",
       "title": "3D Modeling, Yapping, Then Live Hacking",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 27
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - All I want for Christmas is reverse shells",
       "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "viewers": 65
+      "viewers": 50
     }
   ],
-  "viewers_total": 134,
+  "viewers_total": 115,
   "videos": [
+    {
+      "video_id": "EZlp8cMjAKU",
+      "channel": "Cyber_Insecurity",
+      "title": "An AI agent solved 3 of 4 hard CTF challenges. Untuned.",
+      "link": "https://www.youtube.com/watch?v=EZlp8cMjAKU",
+      "published_at": "2026-12-10T17:00:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EZlp8cMjAKU/hqdefault.jpg"
+    },
     {
       "video_id": "L3HsdJaWm-k",
       "channel": "Critical_Thinking",
@@ -347,14 +348,6 @@
       "published_at": "2026-12-08T17:56:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MmJkxzzOgoc/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "tzsInx2b0wY",
-      "channel": "JohnHammond010",
-      "title": "Industrial Control Logic",
-      "link": "https://www.youtube.com/watch?v=tzsInx2b0wY",
-      "published_at": "2026-12-08T17:06:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tzsInx2b0wY/hqdefault.jpg"
     }
   ]
 }
