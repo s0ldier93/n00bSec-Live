@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T23:50:31Z",
+  "updated": "2026-12-11T23:59:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling !sponsor",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 370
+      "viewers": 360
     },
     {
       "platform": "twitch",
@@ -17,10 +17,17 @@
     },
     {
       "platform": "twitch",
+      "name": "CyberWarriorStudios",
+      "title": "\ud83c\udf7b Security Happy Hour ft. V Carr | Quantum Threats, AI Breaches & Deepfakes | !discord",
+      "link": "https://twitch.tv/CyberWarriorStudios",
+      "viewers": 0
+    },
+    {
+      "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -28,9 +35,16 @@
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
       "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "CyberWarriorStudios",
+      "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
+      "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
+      "viewers": 1
     }
   ],
-  "viewers_total": 375,
+  "viewers_total": 368,
   "videos": [
     {
       "video_id": "LjcRWxAhl6o",
@@ -299,8 +313,7 @@
       "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
       "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
       "published_at": "2026-12-10T17:58:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mEr0KoEuaM4/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/mEr0KoEuaM4/hqdefault.jpg"
     },
     {
       "video_id": "EZlp8cMjAKU",
