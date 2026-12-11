@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T14:10:30Z",
+  "updated": "2026-12-11T14:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -27,11 +27,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 11's Top Cyber News NOW! - Ep 1306",
       "link": "https://www.youtube.com/watch?v=Hwkx0G76aU8",
-      "viewers": 263
+      "viewers": 252
     }
   ],
-  "viewers_total": 316,
+  "viewers_total": 303,
   "videos": [
+    {
+      "video_id": "uOl963VB3oA",
+      "channel": "JohnHammond010",
+      "title": "This Malware Hides Inside a Google DNS Lookup",
+      "link": "https://www.youtube.com/watch?v=uOl963VB3oA",
+      "published_at": "2026-12-11T14:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uOl963VB3oA/hqdefault.jpg"
+    },
     {
       "video_id": "bWI9VoeXQJ8",
       "channel": "IC_null",
@@ -346,14 +354,6 @@
       "link": "https://www.youtube.com/watch?v=1jUbTGX5UMM",
       "published_at": "2026-12-09T16:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1jUbTGX5UMM/hqdefault.jpg"
-    },
-    {
-      "video_id": "a2Jw3ptO7_8",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - Hacking AWS for the lulz",
-      "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
-      "published_at": "2026-12-09T15:18:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/a2Jw3ptO7_8/hqdefault.jpg"
     }
   ]
 }
