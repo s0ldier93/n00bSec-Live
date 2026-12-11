@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-11T05:09:33Z",
+  "updated": "2026-12-11T07:09:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "UunedRJ-OU8",
+      "channel": "Khaos_Farbauti",
+      "title": "L'importance du format \"live\"",
+      "link": "https://www.youtube.com/watch?v=UunedRJ-OU8",
+      "published_at": "2026-12-11T06:55:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UunedRJ-OU8/hqdefault.jpg"
+    },
     {
       "video_id": "DLVLvFlLk8M",
       "channel": "0xTib3rius",
@@ -154,8 +162,7 @@
       "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
       "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
       "published_at": "2026-12-10T07:27:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SlOTn-oZrys/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/SlOTn-oZrys/hqdefault.jpg"
     },
     {
       "video_id": "1wUOX4u3tzg",
@@ -317,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=4O8z161jnbA",
       "published_at": "2026-12-09T15:00:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4O8z161jnbA/hqdefault.jpg"
-    },
-    {
-      "video_id": "Qz6vXRf6fcM",
-      "channel": "LuNiZz",
-      "title": "Kod Yazd\u0131r\u0131yordum, \u0130\u015f Animeye D\u00f6nd\u00fc",
-      "link": "https://www.youtube.com/watch?v=Qz6vXRf6fcM",
-      "published_at": "2026-12-09T14:30:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Qz6vXRf6fcM/hqdefault.jpg"
     }
   ]
 }
