@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T22:10:31Z",
+  "updated": "2026-12-11T22:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 309
+      "viewers": 324
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 314,
+  "viewers_total": 329,
   "videos": [
     {
       "video_id": "JmWgSfAXxgM",
@@ -32,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=JmWgSfAXxgM",
       "published_at": "2026-12-11T22:02:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JmWgSfAXxgM/hqdefault.jpg"
+    },
+    {
+      "video_id": "Y-r8i_aKTRw",
+      "channel": "SecurityWeekly",
+      "title": "Wardogs, PDP-10, IIS, FBI, GitHub, Ivanti, Dr. GPT, Josh Marpet, and More - SWN #641",
+      "link": "https://www.youtube.com/watch?v=Y-r8i_aKTRw",
+      "published_at": "2026-12-11T22:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y-r8i_aKTRw/hqdefault.jpg"
     },
     {
       "video_id": "w9C2k4mWpds",
@@ -342,14 +350,6 @@
       "link": "https://www.youtube.com/watch?v=1wUOX4u3tzg",
       "published_at": "2026-12-10T05:52:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1wUOX4u3tzg/hqdefault.jpg"
-    },
-    {
-      "video_id": "pPmvMe53rF8",
-      "channel": "pebl3",
-      "title": "Four digits of a credit card wiped a reporter's phone, tablet and laptop.",
-      "link": "https://www.youtube.com/watch?v=pPmvMe53rF8",
-      "published_at": "2026-12-10T01:00:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pPmvMe53rF8/hqdefault.jpg"
     }
   ]
 }
