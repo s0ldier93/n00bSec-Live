@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-11T08:40:30Z",
+  "updated": "2026-12-11T09:00:31Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & Tooling",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "youtube",
