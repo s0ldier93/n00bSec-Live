@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:00:33Z",
+  "updated": "2026-12-11T15:10:05Z",
   "streams": [
     {
       "platform": "twitch",
@@ -21,16 +21,9 @@
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
       "viewers": 1
-    },
-    {
-      "platform": "youtube",
-      "name": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 11's Top Cyber News NOW! - Ep 1306",
-      "link": "https://www.youtube.com/watch?v=Hwkx0G76aU8",
-      "viewers": 230
     }
   ],
-  "viewers_total": 278,
+  "viewers_total": 48,
   "videos": [
     {
       "video_id": "uOl963VB3oA",
