@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T02:50:30Z",
+  "updated": "2026-12-11T03:00:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Avatar Legends campaign starts now with @dmnickm | not the blue people | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 13
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -16,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "HwcMlEs4WFY",
