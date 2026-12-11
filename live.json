@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T18:10:31Z",
+  "updated": "2026-12-11T18:20:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -20,11 +20,20 @@
       "name": "IC_null",
       "title": "Blind gaming accessibility showcase",
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "viewers": 2
+      "viewers": 4
     }
   ],
   "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "xqKADlq55ls",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
+      "link": "https://www.youtube.com/watch?v=xqKADlq55ls",
+      "published_at": "2026-12-11T18:10:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xqKADlq55ls/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "Yl406nPdsa8",
       "channel": "Cyber_Insecurity",
@@ -339,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=PfJtKZ8dhmg",
       "published_at": "2026-12-09T22:00:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PfJtKZ8dhmg/hqdefault.jpg"
-    },
-    {
-      "video_id": "APfUMJSZLlM",
-      "channel": "BySepa",
-      "title": "Ciberseguridad para Mortales - Phishing - La amenaza latente #hacktheplanet #teaminvierno",
-      "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
-      "published_at": "2026-12-09T21:18:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/APfUMJSZLlM/hqdefault.jpg"
     }
   ]
 }
