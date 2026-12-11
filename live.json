@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-11T16:20:32Z",
+  "updated": "2026-12-11T16:30:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
-    },
-    {
-      "platform": "twitch",
-      "name": "topklean",
-      "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
-      "link": "https://twitch.tv/topklean",
-      "viewers": 42
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -23,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "hgXSw0M6uXE",
