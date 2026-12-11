@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T15:20:31Z",
+  "updated": "2026-12-11T15:30:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 47
+      "viewers": 48
     },
     {
       "platform": "youtube",
@@ -23,8 +23,17 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 54,
   "videos": [
+    {
+      "video_id": "WUjgwNTjDFg",
+      "channel": "B7H30",
+      "title": "Avatar Legends campaign starts now | not the blue people",
+      "link": "https://www.youtube.com/watch?v=WUjgwNTjDFg",
+      "published_at": "2026-12-11T15:23:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WUjgwNTjDFg/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "jRmx7zaC4Ng",
       "channel": "SecurityWeekly",
@@ -32,6 +41,14 @@
       "link": "https://www.youtube.com/watch?v=jRmx7zaC4Ng",
       "published_at": "2026-12-11T15:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jRmx7zaC4Ng/hqdefault.jpg"
+    },
+    {
+      "video_id": "zlZOw_PjeH0",
+      "channel": "Across the Pondcast",
+      "title": "Episode 51: ARTEX with Kiwi!",
+      "link": "https://www.youtube.com/watch?v=zlZOw_PjeH0",
+      "published_at": "2026-12-11T15:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zlZOw_PjeH0/hqdefault.jpg"
     },
     {
       "video_id": "uOl963VB3oA",
@@ -331,22 +348,6 @@
       "link": "https://www.youtube.com/watch?v=bBqgOHaO1jI",
       "published_at": "2026-12-09T17:01:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bBqgOHaO1jI/hqdefault.jpg"
-    },
-    {
-      "video_id": "VGgisDeznCw",
-      "channel": "CyberWarriorStudios",
-      "title": "Midweek Crash? Don't Let the Holidays Make You Quit Early \ud83c\udf84 #Shorts",
-      "link": "https://www.youtube.com/watch?v=VGgisDeznCw",
-      "published_at": "2026-12-09T17:00:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VGgisDeznCw/hqdefault.jpg"
-    },
-    {
-      "video_id": "e5wuGThsTRQ",
-      "channel": "TheGoodHackerTV",
-      "title": "S\u00edgueme si conoces la serie \u2705 #ciberseguridad #hacking #mrtobot",
-      "link": "https://www.youtube.com/watch?v=e5wuGThsTRQ",
-      "published_at": "2026-12-09T16:42:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/e5wuGThsTRQ/hqdefault.jpg"
     }
   ]
 }
