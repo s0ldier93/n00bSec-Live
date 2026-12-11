@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T14:30:31Z",
+  "updated": "2026-12-11T14:40:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 43
+      "viewers": 48
     },
     {
       "platform": "youtube",
@@ -27,10 +27,10 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 11's Top Cyber News NOW! - Ep 1306",
       "link": "https://www.youtube.com/watch?v=Hwkx0G76aU8",
-      "viewers": 239
+      "viewers": 243
     }
   ],
-  "viewers_total": 290,
+  "viewers_total": 300,
   "videos": [
     {
       "video_id": "uOl963VB3oA",
