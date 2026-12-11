@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T00:39:54Z",
+  "updated": "2026-12-11T00:50:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Avatar Legends campaign starts now | not the blue people | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "HwcMlEs4WFY",
