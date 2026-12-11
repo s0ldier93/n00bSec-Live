@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T15:10:30Z",
+  "updated": "2026-12-11T15:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 41
+      "viewers": 47
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "jRmx7zaC4Ng",
+      "channel": "SecurityWeekly",
+      "title": "Script Kiddies Now Have Nukes",
+      "link": "https://www.youtube.com/watch?v=jRmx7zaC4Ng",
+      "published_at": "2026-12-11T15:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jRmx7zaC4Ng/hqdefault.jpg"
+    },
     {
       "video_id": "uOl963VB3oA",
       "channel": "JohnHammond010",
@@ -339,14 +347,6 @@
       "link": "https://www.youtube.com/watch?v=e5wuGThsTRQ",
       "published_at": "2026-12-09T16:42:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/e5wuGThsTRQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "1jUbTGX5UMM",
-      "channel": "Critical_Thinking",
-      "title": "Using AI doesn't have to make you dumber",
-      "link": "https://www.youtube.com/watch?v=1jUbTGX5UMM",
-      "published_at": "2026-12-09T16:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1jUbTGX5UMM/hqdefault.jpg"
     }
   ]
 }
