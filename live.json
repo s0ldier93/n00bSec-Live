@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T12:50:30Z",
+  "updated": "2026-12-11T13:00:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 18
+      "viewers": 25
     },
     {
       "platform": "youtube",
@@ -23,8 +23,17 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "bWI9VoeXQJ8",
+      "channel": "IC_null",
+      "title": "Blind gaming accessibility showcase",
+      "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
+      "published_at": "2026-12-11T12:49:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bWI9VoeXQJ8/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "o3voOW7XVCk",
       "channel": "TheShyHat",
@@ -338,14 +347,6 @@
       "link": "https://www.youtube.com/watch?v=a2Jw3ptO7_8",
       "published_at": "2026-12-09T15:18:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/a2Jw3ptO7_8/hqdefault.jpg"
-    },
-    {
-      "video_id": "wQmqdYomwac",
-      "channel": "JohnHammond010",
-      "title": "nemesIIS",
-      "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-      "published_at": "2026-12-09T15:14:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wQmqdYomwac/hqdefault.jpg"
     }
   ]
 }
