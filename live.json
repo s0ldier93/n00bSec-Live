@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T19:40:31Z",
+  "updated": "2026-12-11T19:50:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -20,10 +20,10 @@
       "name": "IC_null",
       "title": "Blind gaming accessibility showcase",
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "w9C2k4mWpds",
