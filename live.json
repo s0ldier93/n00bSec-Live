@@ -1,15 +1,29 @@
 {
-  "updated": "2026-12-11T00:30:31Z",
+  "updated": "2026-12-11T00:39:54Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "b7h30",
+      "title": "Avatar Legends campaign starts now | not the blue people | !discord !botcmds",
+      "link": "https://twitch.tv/b7h30",
+      "viewers": 3
+    },
     {
       "platform": "twitch",
       "name": "Jbeers11",
       "title": "Mind Of A Hacker: come kick it",
       "link": "https://twitch.tv/Jbeers11",
-      "viewers": 6
+      "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "B7H30",
+      "title": "Avatar Legends campaign starts now | not the blue people",
+      "link": "https://www.youtube.com/watch?v=oY7ST_kXF1Q",
+      "viewers": 1
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "HwcMlEs4WFY",
@@ -187,8 +201,7 @@
       "title": "Build your phishing landing page on Hugging face. use code HACKHUG for 10% off | OSCP Study on HTB",
       "link": "https://www.youtube.com/watch?v=oY7ST_kXF1Q",
       "published_at": "2026-12-09T23:16:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oY7ST_kXF1Q/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/oY7ST_kXF1Q/hqdefault.jpg"
     },
     {
       "video_id": "4346SiROsOE",
