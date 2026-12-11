@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:10:30Z",
+  "updated": "2026-12-11T12:20:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 7,
   "videos": [
+    {
+      "video_id": "o3voOW7XVCk",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 7 - Web Basics - Home (Page) Alone",
+      "link": "https://www.youtube.com/watch?v=o3voOW7XVCk",
+      "published_at": "2026-12-11T12:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/o3voOW7XVCk/hqdefault.jpg"
+    },
     {
       "video_id": "UunedRJ-OU8",
       "channel": "Khaos_Farbauti",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=wQmqdYomwac",
       "published_at": "2026-12-09T15:14:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/wQmqdYomwac/hqdefault.jpg"
-    },
-    {
-      "video_id": "4O8z161jnbA",
-      "channel": "SecurityWeekly",
-      "title": "What Happens When AI Security Overreaches?",
-      "link": "https://www.youtube.com/watch?v=4O8z161jnbA",
-      "published_at": "2026-12-09T15:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4O8z161jnbA/hqdefault.jpg"
     }
   ]
 }
