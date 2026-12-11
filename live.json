@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T17:00:32Z",
+  "updated": "2026-12-11T17:10:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "Yl406nPdsa8",
+      "channel": "Cyber_Insecurity",
+      "title": "Local AI already outruns your reading speed.",
+      "link": "https://www.youtube.com/watch?v=Yl406nPdsa8",
+      "published_at": "2026-12-11T17:02:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Yl406nPdsa8/hqdefault.jpg"
+    },
     {
       "video_id": "TNzjxU_yfbY",
       "channel": "JohnHammond010",
@@ -333,15 +341,6 @@
       "link": "https://www.youtube.com/watch?v=APfUMJSZLlM",
       "published_at": "2026-12-09T21:18:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/APfUMJSZLlM/hqdefault.jpg"
-    },
-    {
-      "video_id": "4txGX8tcG-0",
-      "channel": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 18's Top Cyber News NOW! - Ep 1311",
-      "link": "https://www.youtube.com/watch?v=4txGX8tcG-0",
-      "published_at": "2026-12-09T20:59:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4txGX8tcG-0/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
