@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:00:31Z",
+  "updated": "2026-12-11T19:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "IC_null",
       "title": "Blind gaming accessibility showcase",
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "w9C2k4mWpds",
+      "channel": "CyberWarriorStudios",
+      "title": "How Are You Spending Your Friday? \ud83c\udf7b Security Happy Hour LIVE Tonight 7 PM ET",
+      "link": "https://www.youtube.com/watch?v=w9C2k4mWpds",
+      "published_at": "2026-12-11T19:01:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w9C2k4mWpds/hqdefault.jpg"
+    },
     {
       "video_id": "EiE9cyw-liI",
       "channel": "TheShyHat",
@@ -341,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=oY7ST_kXF1Q",
       "published_at": "2026-12-09T23:16:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/oY7ST_kXF1Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "4346SiROsOE",
-      "channel": "HackerMentor",
-      "title": "\"Hola mam\u00e1, cambi\u00e9 de n\u00famero\" \u00bfReal o estafa? \ud83d\udcf1 #shorts #ciberseguridad",
-      "link": "https://www.youtube.com/watch?v=4346SiROsOE",
-      "published_at": "2026-12-09T23:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4346SiROsOE/hqdefault.jpg"
     }
   ]
 }
