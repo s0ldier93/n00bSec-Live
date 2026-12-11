@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T19:10:31Z",
+  "updated": "2026-12-11T19:20:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "w9C2k4mWpds",
@@ -32,6 +32,15 @@
       "link": "https://www.youtube.com/watch?v=w9C2k4mWpds",
       "published_at": "2026-12-11T19:01:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/w9C2k4mWpds/hqdefault.jpg"
+    },
+    {
+      "video_id": "_WtFqM3Nr5s",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
+      "link": "https://www.youtube.com/watch?v=_WtFqM3Nr5s",
+      "published_at": "2026-12-11T19:01:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_WtFqM3Nr5s/hqdefault.jpg",
+      "upcoming": true
     },
     {
       "video_id": "EiE9cyw-liI",
@@ -341,14 +350,6 @@
       "link": "https://www.youtube.com/watch?v=6MUNCP69p1Q",
       "published_at": "2026-12-09T23:58:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6MUNCP69p1Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "oY7ST_kXF1Q",
-      "channel": "B7H30",
-      "title": "Build your phishing landing page on Hugging face. use code HACKHUG for 10% off | OSCP Study on HTB",
-      "link": "https://www.youtube.com/watch?v=oY7ST_kXF1Q",
-      "published_at": "2026-12-09T23:16:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oY7ST_kXF1Q/hqdefault.jpg"
     }
   ]
 }
