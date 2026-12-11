@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T16:30:32Z",
+  "updated": "2026-12-11T16:50:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "TNzjxU_yfbY",
+      "channel": "JohnHammond010",
+      "title": "CrocoRat Delivery Trick",
+      "link": "https://www.youtube.com/watch?v=TNzjxU_yfbY",
+      "published_at": "2026-12-11T16:33:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TNzjxU_yfbY/hqdefault.jpg"
+    },
     {
       "video_id": "hgXSw0M6uXE",
       "channel": "ElPinguinoDeMario",
@@ -334,14 +342,6 @@
       "published_at": "2026-12-09T20:59:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4txGX8tcG-0/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "Tr6yWDB0f0c",
-      "channel": "JohnHammond010",
-      "title": "Patching NemesIIS Isn't Enough",
-      "link": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
-      "published_at": "2026-12-09T20:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Tr6yWDB0f0c/hqdefault.jpg"
     }
   ]
 }
