@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T21:30:31Z",
+  "updated": "2026-12-11T21:40:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 311
+      "viewers": 360
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 318,
+  "viewers_total": 367,
   "videos": [
     {
       "video_id": "w9C2k4mWpds",
