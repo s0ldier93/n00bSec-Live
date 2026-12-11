@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:00:36Z",
+  "updated": "2026-12-11T20:10:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "IC_null",
       "title": "Blind gaming accessibility showcase",
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "w9C2k4mWpds",
