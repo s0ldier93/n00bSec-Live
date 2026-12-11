@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-11T09:50:30Z",
+  "updated": "2026-12-11T10:00:31Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking & Tooling",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 5
-    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -23,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "UunedRJ-OU8",
