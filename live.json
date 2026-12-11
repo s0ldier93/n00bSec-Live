@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:30:32Z",
+  "updated": "2026-12-11T15:40:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 48
+      "viewers": 42
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 48,
   "videos": [
+    {
+      "video_id": "sN6XerQrFYI",
+      "channel": "TheGoodHackerTV",
+      "title": "IA en tu PENDRIVE: sin internet, sin rastros y 100% gratis",
+      "link": "https://www.youtube.com/watch?v=sN6XerQrFYI",
+      "published_at": "2026-12-11T15:30:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sN6XerQrFYI/hqdefault.jpg"
+    },
     {
       "video_id": "WUjgwNTjDFg",
       "channel": "B7H30",
@@ -33,6 +41,14 @@
       "published_at": "2026-12-11T15:23:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WUjgwNTjDFg/hqdefault.jpg",
       "upcoming": true
+    },
+    {
+      "video_id": "LF-QfEbga_k",
+      "channel": "TheLaluka",
+      "title": "Edge Was Closed. What Called Back? #shorts",
+      "link": "https://www.youtube.com/watch?v=LF-QfEbga_k",
+      "published_at": "2026-12-11T15:20:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LF-QfEbga_k/hqdefault.jpg"
     },
     {
       "video_id": "jRmx7zaC4Ng",
@@ -332,22 +348,6 @@
       "link": "https://www.youtube.com/watch?v=FjB5IqnJRwA",
       "published_at": "2026-12-09T18:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FjB5IqnJRwA/hqdefault.jpg"
-    },
-    {
-      "video_id": "UrQfPnqbwWw",
-      "channel": "hack_smarter",
-      "title": "[Day 9] - Hack Smarter Christmas! (Queued)",
-      "link": "https://www.youtube.com/watch?v=UrQfPnqbwWw",
-      "published_at": "2026-12-09T17:47:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UrQfPnqbwWw/hqdefault.jpg"
-    },
-    {
-      "video_id": "bBqgOHaO1jI",
-      "channel": "Cyber_Insecurity",
-      "title": "Frontier scale is a $210K hardware bill.",
-      "link": "https://www.youtube.com/watch?v=bBqgOHaO1jI",
-      "published_at": "2026-12-09T17:01:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bBqgOHaO1jI/hqdefault.jpg"
     }
   ]
 }
