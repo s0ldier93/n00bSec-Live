@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:30:31Z",
+  "updated": "2026-12-11T18:40:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
   ],
   "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "flV3-o_aCkA",
+      "channel": "LowLevelTV",
+      "title": "this bug might be my fault",
+      "link": "https://www.youtube.com/watch?v=flV3-o_aCkA",
+      "published_at": "2026-12-11T18:26:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/flV3-o_aCkA/hqdefault.jpg"
+    },
     {
       "video_id": "xqKADlq55ls",
       "channel": "TheShyHat",
@@ -340,14 +348,6 @@
       "link": "https://www.youtube.com/watch?v=NdU16TVf1Dg",
       "published_at": "2026-12-09T22:20:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NdU16TVf1Dg/hqdefault.jpg"
-    },
-    {
-      "video_id": "PfJtKZ8dhmg",
-      "channel": "SecurityWeekly",
-      "title": "AI Can't Replace These Human Skills",
-      "link": "https://www.youtube.com/watch?v=PfJtKZ8dhmg",
-      "published_at": "2026-12-09T22:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PfJtKZ8dhmg/hqdefault.jpg"
     }
   ]
 }
