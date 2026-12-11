@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:50:31Z",
+  "updated": "2026-12-11T19:00:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,11 +20,20 @@
       "name": "IC_null",
       "title": "Blind gaming accessibility showcase",
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "viewers": 2
+      "viewers": 4
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "EiE9cyw-liI",
+      "channel": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
+      "link": "https://www.youtube.com/watch?v=EiE9cyw-liI",
+      "published_at": "2026-12-11T18:41:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EiE9cyw-liI/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "flV3-o_aCkA",
       "channel": "LowLevelTV",
@@ -340,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=4346SiROsOE",
       "published_at": "2026-12-09T23:00:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4346SiROsOE/hqdefault.jpg"
-    },
-    {
-      "video_id": "NdU16TVf1Dg",
-      "channel": "mbcrump",
-      "title": "PlayStation Homebrew News (PS5 14.40/PS4 14.04 Jailbreaks, Backups & nexHEN)",
-      "link": "https://www.youtube.com/watch?v=NdU16TVf1Dg",
-      "published_at": "2026-12-09T22:20:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NdU16TVf1Dg/hqdefault.jpg"
     }
   ]
 }
