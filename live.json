@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T16:10:33Z",
+  "updated": "2026-12-11T16:20:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT",
       "link": "https://twitch.tv/topklean",
-      "viewers": 40
+      "viewers": 42
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 50,
   "videos": [
     {
       "video_id": "hgXSw0M6uXE",
@@ -32,6 +32,15 @@
       "link": "https://www.youtube.com/watch?v=hgXSw0M6uXE",
       "published_at": "2026-12-11T15:58:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hgXSw0M6uXE/hqdefault.jpg"
+    },
+    {
+      "video_id": "bjT93NoS_ZA",
+      "channel": "JohnHammond010",
+      "title": "OSINT Capture the Flag!",
+      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+      "published_at": "2026-12-11T15:57:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
+      "upcoming": true
     },
     {
       "video_id": "sN6XerQrFYI",
@@ -340,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=Tr6yWDB0f0c",
       "published_at": "2026-12-09T20:00:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Tr6yWDB0f0c/hqdefault.jpg"
-    },
-    {
-      "video_id": "18_wUU6IhMA",
-      "channel": "ElPinguinoDeMario",
-      "title": "C\u00f3mo ORQUESTAR AGENTES de IA para HACKING \u00c9TICO",
-      "link": "https://www.youtube.com/watch?v=18_wUU6IhMA",
-      "published_at": "2026-12-09T18:25:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/18_wUU6IhMA/hqdefault.jpg"
     }
   ]
 }
