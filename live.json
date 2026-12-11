@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T23:10:31Z",
+  "updated": "2026-12-11T23:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 377
+      "viewers": 357
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 382,
+  "viewers_total": 360,
   "videos": [
+    {
+      "video_id": "LjcRWxAhl6o",
+      "channel": "SecurityWeekly",
+      "title": "The CMMC Pause Faces a Lawsuit",
+      "link": "https://www.youtube.com/watch?v=LjcRWxAhl6o",
+      "published_at": "2026-12-11T23:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LjcRWxAhl6o/hqdefault.jpg"
+    },
     {
       "video_id": "JmWgSfAXxgM",
       "channel": "pebl3",
@@ -342,14 +350,6 @@
       "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
       "published_at": "2026-12-10T07:27:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/SlOTn-oZrys/hqdefault.jpg"
-    },
-    {
-      "video_id": "1wUOX4u3tzg",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=1wUOX4u3tzg",
-      "published_at": "2026-12-10T05:52:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1wUOX4u3tzg/hqdefault.jpg"
     }
   ]
 }
