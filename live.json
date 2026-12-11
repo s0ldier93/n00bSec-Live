@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11T22:50:31Z",
+  "updated": "2026-12-11T23:00:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "study with me live - deep work pomodoro | fire crackling",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 365
+      "viewers": 381
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 370,
+  "viewers_total": 387,
   "videos": [
     {
       "video_id": "JmWgSfAXxgM",
