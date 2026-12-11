@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-11T20:40:08Z",
+  "updated": "2026-12-11T20:40:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -16,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "w9C2k4mWpds",
