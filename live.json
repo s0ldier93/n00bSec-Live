@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T20:18:53Z",
+  "updated": "2026-12-12T20:28:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 430
+      "viewers": 439
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 7
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 27
+      "viewers": 26
     }
   ],
-  "viewers_total": 467,
+  "viewers_total": 479,
   "videos": [
     {
       "video_id": "Eo1vNjMSbHM",
