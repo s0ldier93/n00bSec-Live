@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:50:32Z",
+  "updated": "2026-12-12T16:00:08Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -34,10 +34,17 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 40
+      "viewers": 46
+    },
+    {
+      "platform": "youtube",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
+      "viewers": 1
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 60,
   "videos": [
     {
       "video_id": "KQo-0hABbOo",
@@ -45,8 +52,7 @@
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
       "published_at": "2026-12-12T15:47:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KQo-0hABbOo/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/KQo-0hABbOo/hqdefault.jpg"
     },
     {
       "video_id": "NtaEcI6lfF4",
