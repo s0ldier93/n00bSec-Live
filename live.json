@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:40:29Z",
+  "updated": "2026-12-12T04:50:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 6
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -48,10 +48,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
-      "viewers": 11
+      "viewers": 10
     }
   ],
-  "viewers_total": 43,
+  "viewers_total": 44,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
