@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:18:54Z",
+  "updated": "2026-12-12T21:28:22Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 417
+      "viewers": 423
     },
     {
       "platform": "twitch",
@@ -24,14 +24,36 @@
     },
     {
       "platform": "twitch",
+      "name": "msec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
+      "link": "https://twitch.tv/msec",
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
       "viewers": 31
+    },
+    {
+      "platform": "youtube",
+      "name": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
+      "link": "https://www.youtube.com/watch?v=M-o-IXWAxLc",
+      "viewers": 1
     }
   ],
-  "viewers_total": 465,
+  "viewers_total": 474,
   "videos": [
+    {
+      "video_id": "M-o-IXWAxLc",
+      "channel": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
+      "link": "https://www.youtube.com/watch?v=M-o-IXWAxLc",
+      "published_at": "2026-12-12T21:23:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M-o-IXWAxLc/hqdefault.jpg"
+    },
     {
       "video_id": "Eo1vNjMSbHM",
       "channel": "gerald_auger_simplycyber",
@@ -348,14 +370,6 @@
       "link": "https://www.youtube.com/watch?v=PftLy_UVxd8",
       "published_at": "2026-12-10T22:01:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PftLy_UVxd8/hqdefault.jpg"
-    },
-    {
-      "video_id": "w0eL7pSOc3Q",
-      "channel": "SecurityWeekly",
-      "title": "Are we still doing IIS? - PSW #956",
-      "link": "https://www.youtube.com/watch?v=w0eL7pSOc3Q",
-      "published_at": "2026-12-10T22:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w0eL7pSOc3Q/hqdefault.jpg"
     }
   ]
 }
