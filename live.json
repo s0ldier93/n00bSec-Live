@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T01:10:31Z",
+  "updated": "2026-12-12T01:19:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -24,13 +24,6 @@
     },
     {
       "platform": "twitch",
-      "name": "CyberWarriorStudios",
-      "title": "\ud83c\udf7b Security Happy Hour ft. V Carr | Quantum Threats, AI Breaches & Deepfakes | !discord",
-      "link": "https://twitch.tv/CyberWarriorStudios",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
@@ -42,16 +35,9 @@
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
       "viewers": 1
-    },
-    {
-      "platform": "youtube",
-      "name": "CyberWarriorStudios",
-      "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
-      "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
-      "viewers": 7
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "N2oM3q_8bNA",
