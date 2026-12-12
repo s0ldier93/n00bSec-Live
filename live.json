@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-12T23:28:53Z",
+  "updated": "2026-12-12T23:38:52Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "c04tl",
+      "title": "Rankeds en VALORANT",
+      "link": "https://twitch.tv/c04tl",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -16,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "NpegX8U8FWo",
