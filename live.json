@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T04:50:29Z",
+  "updated": "2026-12-12T05:00:28Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hacker plays Cyberpunk 2077 | First Run!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 12
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 8
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
-      "viewers": 10
+      "viewers": 9
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 40,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
