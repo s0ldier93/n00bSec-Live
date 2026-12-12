@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:38:53Z",
+  "updated": "2026-12-12T18:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,25 +13,33 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 482
+      "viewers": 475
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 35
     },
     {
       "platform": "youtube",
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 25
+      "viewers": 21
     }
   ],
-  "viewers_total": 541,
+  "viewers_total": 533,
   "videos": [
+    {
+      "video_id": "nec-JhwcAyk",
+      "channel": "mbcrump",
+      "title": "Use your PS4 as a Local LLM with Cline for FREE!",
+      "link": "https://www.youtube.com/watch?v=nec-JhwcAyk",
+      "published_at": "2026-12-12T18:39:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nec-JhwcAyk/hqdefault.jpg"
+    },
     {
       "video_id": "rAvBHdt5DQU",
       "channel": "GingerHacker",
@@ -348,14 +356,6 @@
       "link": "https://www.youtube.com/watch?v=_fiQfXfkjbk",
       "published_at": "2026-12-10T19:14:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_fiQfXfkjbk/hqdefault.jpg"
-    },
-    {
-      "video_id": "STiPon8VqtI",
-      "channel": "HackerMentor",
-      "title": "La NSA perdi\u00f3 un arma digital y un chico de 22 a\u00f1os salv\u00f3 al mundo \ud83d\udc80",
-      "link": "https://www.youtube.com/watch?v=STiPon8VqtI",
-      "published_at": "2026-12-10T19:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/STiPon8VqtI/hqdefault.jpg"
     }
   ]
 }
