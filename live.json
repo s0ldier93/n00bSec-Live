@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-12T06:20:30Z",
+  "updated": "2026-12-12T06:30:31Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "BlaiseBits",
-      "title": "Hacker plays Cyberpunk 2077 | First Run!",
-      "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 5
-    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -44,7 +37,7 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 32,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
