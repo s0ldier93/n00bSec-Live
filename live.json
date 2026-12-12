@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:58:53Z",
+  "updated": "2026-12-12T19:08:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,25 +13,41 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 506
+      "viewers": 494
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
+      "viewers": 30
     },
     {
       "platform": "youtube",
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 24
+      "viewers": 23
     }
   ],
-  "viewers_total": 567,
+  "viewers_total": 549,
   "videos": [
+    {
+      "video_id": "Eo1vNjMSbHM",
+      "channel": "gerald_auger_simplycyber",
+      "title": "Iterate, Get Feedback, and WIN in Cyber with THIS Strategy",
+      "link": "https://www.youtube.com/watch?v=Eo1vNjMSbHM",
+      "published_at": "2026-12-12T19:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Eo1vNjMSbHM/hqdefault.jpg"
+    },
+    {
+      "video_id": "UM-RloW2kHA",
+      "channel": "mbcrump",
+      "title": "PS5 14.40 Game Dumping, FPKG and Kstuff Update",
+      "link": "https://www.youtube.com/watch?v=UM-RloW2kHA",
+      "published_at": "2026-12-12T19:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UM-RloW2kHA/hqdefault.jpg"
+    },
     {
       "video_id": "nec-JhwcAyk",
       "channel": "mbcrump",
@@ -340,22 +356,6 @@
       "link": "https://www.youtube.com/watch?v=w0eL7pSOc3Q",
       "published_at": "2026-12-10T22:00:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/w0eL7pSOc3Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "m_DW6iMb2Sk",
-      "channel": "blacksincybersecurity",
-      "title": "Could tech fluency shape your reality? \ud83e\udde0\ud83d\udcbb #Tech #Learning",
-      "link": "https://www.youtube.com/watch?v=m_DW6iMb2Sk",
-      "published_at": "2026-12-10T19:57:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m_DW6iMb2Sk/hqdefault.jpg"
-    },
-    {
-      "video_id": "_fiQfXfkjbk",
-      "channel": "LowLevelTV",
-      "title": "this bug is a HUGE deal #hacking #cyber #windows #sysadmin #linux",
-      "link": "https://www.youtube.com/watch?v=_fiQfXfkjbk",
-      "published_at": "2026-12-10T19:14:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_fiQfXfkjbk/hqdefault.jpg"
     }
   ]
 }
