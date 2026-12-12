@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T17:08:54Z",
+  "updated": "2026-12-12T17:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "het_tanis",
       "title": "Prepping for Network + talk down in ProLUG Discord.",
       "link": "https://twitch.tv/het_tanis",
-      "viewers": 12
+      "viewers": 14
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -48,7 +48,7 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 35
+      "viewers": 33
     },
     {
       "platform": "youtube",
@@ -58,7 +58,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 95,
+  "viewers_total": 98,
   "videos": [
     {
       "video_id": "2QprWzb5WdE",
