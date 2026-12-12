@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-12T16:28:53Z",
+  "updated": "2026-12-12T16:38:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 10
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -41,7 +41,7 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 31
+      "viewers": 27
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 58,
+  "viewers_total": 64,
   "videos": [
     {
       "video_id": "KQo-0hABbOo",
