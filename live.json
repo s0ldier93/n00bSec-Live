@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:58:53Z",
+  "updated": "2026-12-12T18:08:43Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 423
+      "viewers": 453
     },
     {
       "platform": "twitch",
@@ -27,14 +27,7 @@
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
-    },
-    {
-      "platform": "twitch",
-      "name": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 9
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -48,17 +41,10 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 38
-    },
-    {
-      "platform": "youtube",
-      "name": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
-      "viewers": 1
+      "viewers": 37
     }
   ],
-  "viewers_total": 504,
+  "viewers_total": 526,
   "videos": [
     {
       "video_id": "rAvBHdt5DQU",
