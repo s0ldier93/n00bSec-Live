@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T05:10:29Z",
+  "updated": "2026-12-12T05:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hacker plays Cyberpunk 2077 | First Run!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 8
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "freshforensics",
       "title": "\ud83d\udd10Live Password Cracking with Kali Linux and HashCat\ud83d\udc09",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -44,7 +44,7 @@
       "viewers": 10
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 38,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
