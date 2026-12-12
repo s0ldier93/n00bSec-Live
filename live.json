@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T01:00:30Z",
+  "updated": "2026-12-12T01:10:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Farmeando Aura en age o mythology retold \ud83e\udd75",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 6
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "youtube",
@@ -48,10 +48,10 @@
       "name": "CyberWarriorStudios",
       "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
       "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
-      "viewers": 4
+      "viewers": 7
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 32,
   "videos": [
     {
       "video_id": "N2oM3q_8bNA",
