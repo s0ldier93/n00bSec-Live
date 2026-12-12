@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-12T03:40:30Z",
+  "updated": "2026-12-12T03:50:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hacker plays Cyberpunk 2077 | First Run!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 19
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -34,14 +34,14 @@
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "youtube",
@@ -58,8 +58,16 @@
       "viewers": 9
     }
   ],
-  "viewers_total": 53,
+  "viewers_total": 49,
   "videos": [
+    {
+      "video_id": "WYa3AqEfcJA",
+      "channel": "mbcrump",
+      "title": "PS5 14.40 Demo: Iron Lung and Minecraft",
+      "link": "https://www.youtube.com/watch?v=WYa3AqEfcJA",
+      "published_at": "2026-12-12T03:35:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WYa3AqEfcJA/hqdefault.jpg"
+    },
     {
       "video_id": "N2oM3q_8bNA",
       "channel": "HackerMentor",
@@ -376,14 +384,6 @@
       "link": "https://www.youtube.com/watch?v=Wlp2fNfnPlQ",
       "published_at": "2026-12-10T12:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Wlp2fNfnPlQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "hLVZKCFgVxw",
-      "channel": "Critical_Thinking",
-      "title": "Feeding Claude 1500 Reports (Ep.203)",
-      "link": "https://www.youtube.com/watch?v=hLVZKCFgVxw",
-      "published_at": "2026-12-10T11:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hLVZKCFgVxw/hqdefault.jpg"
     }
   ]
 }
