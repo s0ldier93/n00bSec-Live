@@ -1,36 +1,29 @@
 {
-  "updated": "2026-12-12T19:48:53Z",
+  "updated": "2026-12-12T19:58:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 386
+      "viewers": 418
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
-    },
-    {
-      "platform": "youtube",
-      "name": "GingerHacker",
-      "title": "GHI CON 2026",
-      "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 25
+      "viewers": 34
     }
   ],
-  "viewers_total": 449,
+  "viewers_total": 454,
   "videos": [
     {
       "video_id": "Eo1vNjMSbHM",
