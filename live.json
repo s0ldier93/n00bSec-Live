@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:58:52Z",
+  "updated": "2026-12-12T23:08:19Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,22 @@
   ],
   "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "NpegX8U8FWo",
+      "channel": "gerald_auger_simplycyber",
+      "title": "Fix Business Continuity, Not Just Email!",
+      "link": "https://www.youtube.com/watch?v=NpegX8U8FWo",
+      "published_at": "2026-12-12T23:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NpegX8U8FWo/hqdefault.jpg"
+    },
+    {
+      "video_id": "65_WdeYIyEw",
+      "channel": "mbcrump",
+      "title": "PS4 14.04 Jailbreak Demo: What the Video Shows",
+      "link": "https://www.youtube.com/watch?v=65_WdeYIyEw",
+      "published_at": "2026-12-12T23:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/65_WdeYIyEw/hqdefault.jpg"
+    },
     {
       "video_id": "cqVe5KcZfEk",
       "channel": "pebl3",
@@ -333,22 +349,6 @@
       "link": "https://www.youtube.com/watch?v=DLVLvFlLk8M",
       "published_at": "2026-12-11T05:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DLVLvFlLk8M/hqdefault.jpg"
-    },
-    {
-      "video_id": "HwcMlEs4WFY",
-      "channel": "HackerMentor",
-      "title": "La IA te dijo que no... y Metasploit se levant\u00f3 \u26b0\ufe0f #shorts",
-      "link": "https://www.youtube.com/watch?v=HwcMlEs4WFY",
-      "published_at": "2026-12-10T23:32:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HwcMlEs4WFY/hqdefault.jpg"
-    },
-    {
-      "video_id": "13CieZ4gBaM",
-      "channel": "SecurityWeekly",
-      "title": "Using AI Without Learning Has a Cost",
-      "link": "https://www.youtube.com/watch?v=13CieZ4gBaM",
-      "published_at": "2026-12-10T23:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/13CieZ4gBaM/hqdefault.jpg"
     }
   ]
 }
