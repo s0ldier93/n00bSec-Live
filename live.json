@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T05:00:28Z",
+  "updated": "2026-12-12T05:10:29Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,17 +17,10 @@
     },
     {
       "platform": "twitch",
-      "name": "chiefgyk3d",
-      "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
-      "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 6
-    },
-    {
-      "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Live Password Cracking with Kali Linux and HashCat\ud83d\udc09",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -48,10 +41,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
-      "viewers": 9
+      "viewers": 10
     }
   ],
-  "viewers_total": 40,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
