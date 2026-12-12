@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-12T22:08:53Z",
+  "updated": "2026-12-12T22:18:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "bashbunni",
-      "title": "emacsconf watch party",
-      "link": "https://twitch.tv/bashbunni",
-      "viewers": 372
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -30,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 377,
+  "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "cqVe5KcZfEk",
+      "channel": "pebl3",
+      "title": "A boarding pass photo gave a stranger a former prime minister's passport number.",
+      "link": "https://www.youtube.com/watch?v=cqVe5KcZfEk",
+      "published_at": "2026-12-12T22:01:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cqVe5KcZfEk/hqdefault.jpg"
+    },
     {
       "video_id": "M-o-IXWAxLc",
       "channel": "MSec",
@@ -348,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=13CieZ4gBaM",
       "published_at": "2026-12-10T23:00:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/13CieZ4gBaM/hqdefault.jpg"
-    },
-    {
-      "video_id": "PftLy_UVxd8",
-      "channel": "pebl3",
-      "title": "Two men with a laptop switched off a car on the highway from 10 miles away.",
-      "link": "https://www.youtube.com/watch?v=PftLy_UVxd8",
-      "published_at": "2026-12-10T22:01:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PftLy_UVxd8/hqdefault.jpg"
     }
   ]
 }
