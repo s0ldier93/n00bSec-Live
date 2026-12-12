@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T15:20:31Z",
+  "updated": "2026-12-12T15:30:11Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -17,14 +17,30 @@
     },
     {
       "platform": "youtube",
-      "name": "keylogin",
-      "title": "Horde of Distraction LIVE | Pure Chaos & Hanging Out With Chat",
-      "link": "https://www.youtube.com/watch?v=6kti5ETY1fM",
-      "viewers": 1
+      "name": "GingerHacker",
+      "title": "GHI CON 2026",
+      "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
+      "viewers": 31
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 37,
   "videos": [
+    {
+      "video_id": "NtaEcI6lfF4",
+      "channel": "TheLaluka",
+      "title": "The EDR Ignored Stolen Cookie Back to C2 #shorts",
+      "link": "https://www.youtube.com/watch?v=NtaEcI6lfF4",
+      "published_at": "2026-12-12T15:22:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NtaEcI6lfF4/hqdefault.jpg"
+    },
+    {
+      "video_id": "6kti5ETY1fM",
+      "channel": "keylogin",
+      "title": "Horde of Distraction LIVE | Pure Chaos & Hanging Out With Chat",
+      "link": "https://www.youtube.com/watch?v=6kti5ETY1fM",
+      "published_at": "2026-12-12T15:13:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6kti5ETY1fM/hqdefault.jpg"
+    },
     {
       "video_id": "5SMxQaghDhU",
       "channel": "ippsec",
@@ -333,22 +349,6 @@
       "link": "https://www.youtube.com/watch?v=P9rMEncQeOw",
       "published_at": "2026-12-10T18:07:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/P9rMEncQeOw/hqdefault.jpg"
-    },
-    {
-      "video_id": "mEr0KoEuaM4",
-      "channel": "CyberWarriorStudios",
-      "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
-      "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
-      "published_at": "2026-12-10T17:58:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mEr0KoEuaM4/hqdefault.jpg"
-    },
-    {
-      "video_id": "EZlp8cMjAKU",
-      "channel": "Cyber_Insecurity",
-      "title": "An AI agent solved 3 of 4 hard CTF challenges. Untuned.",
-      "link": "https://www.youtube.com/watch?v=EZlp8cMjAKU",
-      "published_at": "2026-12-10T17:00:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EZlp8cMjAKU/hqdefault.jpg"
     }
   ]
 }
