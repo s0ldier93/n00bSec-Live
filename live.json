@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T16:00:08Z",
+  "updated": "2026-12-12T16:00:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -44,7 +44,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 60,
+  "viewers_total": 62,
   "videos": [
     {
       "video_id": "KQo-0hABbOo",
