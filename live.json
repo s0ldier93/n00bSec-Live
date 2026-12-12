@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-12T07:50:31Z",
+  "updated": "2026-12-12T08:00:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
+    },
+    {
+      "platform": "twitch",
+      "name": "Khaos_Farbauti",
+      "title": "[TEST] [DEBUG] Jeu de la Vie - Tapez !aide pour les commandes",
+      "link": "https://twitch.tv/Khaos_Farbauti",
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 15
+      "viewers": 12
     },
     {
       "platform": "youtube",
@@ -30,7 +37,7 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
