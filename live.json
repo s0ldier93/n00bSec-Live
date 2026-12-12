@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-12T17:48:53Z",
+  "updated": "2026-12-12T17:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 332
+      "viewers": 423
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
-      "name": "het_tanis",
-      "title": "Prepping for Network + talk down in ProLUG Discord.",
-      "link": "https://twitch.tv/het_tanis",
-      "viewers": 13
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 28
     },
     {
       "platform": "twitch",
@@ -55,7 +48,7 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 34
+      "viewers": 38
     },
     {
       "platform": "youtube",
@@ -65,8 +58,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 429,
+  "viewers_total": 504,
   "videos": [
+    {
+      "video_id": "rAvBHdt5DQU",
+      "channel": "GingerHacker",
+      "title": "Turn Your Blog Into a Job-Getting Portfolio #shorts",
+      "link": "https://www.youtube.com/watch?v=rAvBHdt5DQU",
+      "published_at": "2026-12-12T17:01:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rAvBHdt5DQU/hqdefault.jpg"
+    },
     {
       "video_id": "2QprWzb5WdE",
       "channel": "Cyber_Insecurity",
@@ -383,14 +384,6 @@
       "link": "https://www.youtube.com/watch?v=STiPon8VqtI",
       "published_at": "2026-12-10T19:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/STiPon8VqtI/hqdefault.jpg"
-    },
-    {
-      "video_id": "D5CL0z2Gwog",
-      "channel": "hack_smarter",
-      "title": "[Day 10] - Hack Smarter Christmas! (Walnut)",
-      "link": "https://www.youtube.com/watch?v=D5CL0z2Gwog",
-      "published_at": "2026-12-10T18:50:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/D5CL0z2Gwog/hqdefault.jpg"
     }
   ]
 }
