@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-12T05:20:30Z",
+  "updated": "2026-12-12T05:30:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hacker plays Cyberpunk 2077 | First Run!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Live Password Cracking with Kali Linux and HashCat\ud83d\udc09",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 10
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 41,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
