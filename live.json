@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:50:30Z",
+  "updated": "2026-12-12T01:00:30Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,10 +17,17 @@
     },
     {
       "platform": "twitch",
+      "name": "chiefgyk3d",
+      "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
+      "link": "https://twitch.tv/chiefgyk3d",
+      "viewers": 6
+    },
+    {
+      "platform": "twitch",
       "name": "CyberWarriorStudios",
       "title": "\ud83c\udf7b Security Happy Hour ft. V Carr | Quantum Threats, AI Breaches & Deepfakes | !discord",
       "link": "https://twitch.tv/CyberWarriorStudios",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -41,11 +48,19 @@
       "name": "CyberWarriorStudios",
       "title": "Quantum Threats, AI Breaches & Deepfakes ft. V Carr | Security Happy Hour",
       "link": "https://www.youtube.com/watch?v=mEr0KoEuaM4",
-      "viewers": 6
+      "viewers": 4
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 21,
   "videos": [
+    {
+      "video_id": "N2oM3q_8bNA",
+      "channel": "HackerMentor",
+      "title": "IIS2Bleed, HashiCorp y 2.300 CVE en Linux: 3 alertas de ciberseguridad #shorts",
+      "link": "https://www.youtube.com/watch?v=N2oM3q_8bNA",
+      "published_at": "2026-12-12T00:47:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/N2oM3q_8bNA/hqdefault.jpg"
+    },
     {
       "video_id": "LjcRWxAhl6o",
       "channel": "SecurityWeekly",
@@ -362,14 +377,6 @@
       "link": "https://www.youtube.com/watch?v=hLVZKCFgVxw",
       "published_at": "2026-12-10T11:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hLVZKCFgVxw/hqdefault.jpg"
-    },
-    {
-      "video_id": "SlOTn-oZrys",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 3 : Gone Phishing | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
-      "published_at": "2026-12-10T07:27:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SlOTn-oZrys/hqdefault.jpg"
     }
   ]
 }
