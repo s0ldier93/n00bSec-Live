@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T12:00:32Z",
+  "updated": "2026-12-12T12:10:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "M7i6XE6sXl8",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 8 - Directory Busting - Behind Every Door",
+      "link": "https://www.youtube.com/watch?v=M7i6XE6sXl8",
+      "published_at": "2026-12-12T12:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M7i6XE6sXl8/hqdefault.jpg"
+    },
     {
       "video_id": "WYa3AqEfcJA",
       "channel": "mbcrump",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=HPplypWqkcA",
       "published_at": "2026-12-10T13:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HPplypWqkcA/hqdefault.jpg"
-    },
-    {
-      "video_id": "Wlp2fNfnPlQ",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 6 - LLM Basics - hLLM Alone",
-      "link": "https://www.youtube.com/watch?v=Wlp2fNfnPlQ",
-      "published_at": "2026-12-10T12:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wlp2fNfnPlQ/hqdefault.jpg"
     }
   ]
 }
