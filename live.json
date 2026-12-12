@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T15:40:32Z",
+  "updated": "2026-12-12T15:50:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -14,6 +14,13 @@
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
       "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://twitch.tv/ProfitzTV",
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -30,8 +37,17 @@
       "viewers": 40
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "KQo-0hABbOo",
+      "channel": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
+      "published_at": "2026-12-12T15:47:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KQo-0hABbOo/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "NtaEcI6lfF4",
       "channel": "TheLaluka",
@@ -348,14 +364,6 @@
       "link": "https://www.youtube.com/watch?v=JzhSfsRNr98",
       "published_at": "2026-12-10T18:41:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JzhSfsRNr98/hqdefault.jpg"
-    },
-    {
-      "video_id": "P9rMEncQeOw",
-      "channel": "CyberWarriorStudios",
-      "title": "Quantum, AI Breaches & Deepfakes \ud83d\udd10 LIVE Fri 7 PM ET #securityhappyhour",
-      "link": "https://www.youtube.com/watch?v=P9rMEncQeOw",
-      "published_at": "2026-12-10T18:07:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/P9rMEncQeOw/hqdefault.jpg"
     }
   ]
 }
