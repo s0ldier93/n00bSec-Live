@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T15:00:32Z",
+  "updated": "2026-12-12T15:10:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "fUmkr-GuCEw",
+      "channel": "SecurityWeekly",
+      "title": "Quantum Computers Aren't Plug and Play",
+      "link": "https://www.youtube.com/watch?v=fUmkr-GuCEw",
+      "published_at": "2026-12-12T15:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fUmkr-GuCEw/hqdefault.jpg"
+    },
     {
       "video_id": "HQl-3wpujqA",
       "channel": "TheGoodHackerTV",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=L3HsdJaWm-k",
       "published_at": "2026-12-10T16:00:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/L3HsdJaWm-k/hqdefault.jpg"
-    },
-    {
-      "video_id": "bURTv10R-l8",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - All I want for Christmas is reverse shells",
-      "link": "https://www.youtube.com/watch?v=bURTv10R-l8",
-      "published_at": "2026-12-10T15:54:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bURTv10R-l8/hqdefault.jpg"
     }
   ]
 }
