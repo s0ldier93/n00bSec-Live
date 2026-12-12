@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T21:28:22Z",
+  "updated": "2026-12-12T21:28:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
+      "viewers": 32
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 474,
+  "viewers_total": 475,
   "videos": [
     {
       "video_id": "M-o-IXWAxLc",
