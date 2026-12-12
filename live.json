@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:08:43Z",
+  "updated": "2026-12-12T18:18:35Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,38 +13,24 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 453
-    },
-    {
-      "platform": "twitch",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
-      "link": "https://twitch.tv/censoredHacker",
-      "viewers": 2
+      "viewers": 473
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=SlOTn-oZrys",
-      "viewers": 1
+      "viewers": 35
     },
     {
       "platform": "youtube",
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 37
+      "viewers": 30
     }
   ],
-  "viewers_total": 526,
+  "viewers_total": 540,
   "videos": [
     {
       "video_id": "rAvBHdt5DQU",
