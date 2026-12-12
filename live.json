@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-12T06:10:30Z",
+  "updated": "2026-12-12T06:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hacker plays Cyberpunk 2077 | First Run!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 10
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "WYa3AqEfcJA",
