@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-12T02:10:31Z",
+  "updated": "2026-12-12T02:20:30Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 13
+      "viewers": 15
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Live Password Cracking with Kali Linux and HashCat\ud83d\udc09",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 19,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "N2oM3q_8bNA",
