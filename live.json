@@ -1,40 +1,33 @@
 {
-  "updated": "2026-12-12T00:20:30Z",
+  "updated": "2026-12-12T00:30:30Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "bashbunni",
-      "title": "study with me live - deep work pomodoro | fire crackling !sponsor",
-      "link": "https://twitch.tv/bashbunni",
-      "viewers": 345
-    },
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Farmeando Aura en age o mythology retold \ud83e\udd75",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "CyberWarriorStudios",
       "title": "\ud83c\udf7b Security Happy Hour ft. V Carr | Quantum Threats, AI Breaches & Deepfakes | !discord",
       "link": "https://twitch.tv/CyberWarriorStudios",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -51,7 +44,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 361,
+  "viewers_total": 15,
   "videos": [
     {
       "video_id": "LjcRWxAhl6o",
