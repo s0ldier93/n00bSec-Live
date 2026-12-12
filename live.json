@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:38:53Z",
+  "updated": "2026-12-12T19:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "bashbunni",
       "title": "emacsconf watch party",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 417
+      "viewers": 386
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 15
+      "viewers": 25
     }
   ],
-  "viewers_total": 470,
+  "viewers_total": 449,
   "videos": [
     {
       "video_id": "Eo1vNjMSbHM",
