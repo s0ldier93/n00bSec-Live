@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-12T17:18:53Z",
+  "updated": "2026-12-12T17:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "azgingerhacker",
       "title": "GHI CON 2026",
       "link": "https://twitch.tv/azgingerhacker",
-      "viewers": 5
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "het_tanis",
       "title": "Prepping for Network + talk down in ProLUG Discord.",
       "link": "https://twitch.tv/het_tanis",
-      "viewers": 14
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "From \"princess\" to Root: Finishing the New Hire CTF",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 31
+      "viewers": 32
     },
     {
       "platform": "twitch",
@@ -58,7 +58,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 98,
+  "viewers_total": 99,
   "videos": [
     {
       "video_id": "2QprWzb5WdE",
