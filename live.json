@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:10:31Z",
+  "updated": "2026-12-12T03:20:31Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,21 +13,21 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 17
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Live Password Cracking with Kali Linux and HashCat\ud83d\udc09",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -41,7 +41,7 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 3
+      "viewers": 11
     },
     {
       "platform": "youtube",
@@ -55,10 +55,10 @@
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 10 & 11 + Monomoon (Pt 2)",
       "link": "https://www.youtube.com/watch?v=y2CfG_8X3dU",
-      "viewers": 8
+      "viewers": 7
     }
   ],
-  "viewers_total": 45,
+  "viewers_total": 48,
   "videos": [
     {
       "video_id": "N2oM3q_8bNA",
