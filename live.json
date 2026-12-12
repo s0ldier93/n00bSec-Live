@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T16:38:53Z",
+  "updated": "2026-12-12T16:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -41,7 +41,7 @@
       "name": "GingerHacker",
       "title": "GHI CON 2026",
       "link": "https://www.youtube.com/watch?v=ds0Mz9aXHaI",
-      "viewers": 27
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -51,7 +51,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 64,
+  "viewers_total": 67,
   "videos": [
     {
       "video_id": "KQo-0hABbOo",
