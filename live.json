@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-12T01:20:30Z",
+  "updated": "2026-12-12T01:30:31Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "c04tl",
-      "title": "Farmeando Aura en age o mythology retold \ud83e\udd75",
-      "link": "https://twitch.tv/c04tl",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day5 : OPEN HOUSE | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Preparing to upgrade my main desktop PC|Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-11-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 16
+      "viewers": 9
     },
     {
       "platform": "twitch",
@@ -37,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "N2oM3q_8bNA",
