@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T06:38:52Z",
+  "updated": "2026-12-13T06:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "demon_0x2a",
       "title": "[PT-BR/EN-US] Bypassing some anti-cheats.... Bratlantly.",
       "link": "https://twitch.tv/demon_0x2a",
-      "viewers": 12
+      "viewers": 11
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 12,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
