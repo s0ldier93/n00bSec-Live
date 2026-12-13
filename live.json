@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-13T02:28:53Z",
+  "updated": "2026-12-13T02:38:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 37
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
-      "link": "https://www.youtube.com/watch?v=M-o-IXWAxLc",
+      "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
       "viewers": 1
     }
   ],
-  "viewers_total": 43,
+  "viewers_total": 33,
   "videos": [
     {
       "video_id": "GVwITjGVQUU",
