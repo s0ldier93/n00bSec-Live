@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-13T16:38:52Z",
+  "updated": "2026-12-13T16:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT / plus des trucs",
       "link": "https://twitch.tv/topklean",
-      "viewers": 73
+      "viewers": 71
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "What's up with CrowdStrike buying every company?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 5
+      "viewers": 8
     }
   ],
-  "viewers_total": 78,
+  "viewers_total": 79,
   "videos": [
     {
       "video_id": "_7fcZ1qVQxQ",
