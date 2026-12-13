@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T16:58:53Z",
+  "updated": "2026-12-13T17:08:30Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "ahp_nils",
+      "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
+      "link": "https://twitch.tv/ahp_nils",
+      "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "pebl3",
+      "title": "Hacking Shiz | !discord !youtube",
+      "link": "https://twitch.tv/pebl3",
+      "viewers": 7
+    },
     {
       "platform": "twitch",
       "name": "topklean",
@@ -13,11 +27,51 @@
       "name": "yourcyberdoctor",
       "title": "What's up with CrowdStrike buying every company?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 7
+      "viewers": 9
+    },
+    {
+      "platform": "youtube",
+      "name": "pebl3",
+      "title": "Hacking Shiz",
+      "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
+      "viewers": 12
     }
   ],
-  "viewers_total": 75,
+  "viewers_total": 101,
   "videos": [
+    {
+      "video_id": "k4dR099qI3M",
+      "channel": "Cyber_Insecurity",
+      "title": "Hallucinations are a skill issue",
+      "link": "https://www.youtube.com/watch?v=k4dR099qI3M",
+      "published_at": "2026-12-13T17:02:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/k4dR099qI3M/hqdefault.jpg"
+    },
+    {
+      "video_id": "TlsmlW7BNGk",
+      "channel": "gerald_auger_simplycyber",
+      "title": "State of Simply Cyber Q4 2026",
+      "link": "https://www.youtube.com/watch?v=TlsmlW7BNGk",
+      "published_at": "2026-12-13T17:01:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TlsmlW7BNGk/hqdefault.jpg",
+      "upcoming": true
+    },
+    {
+      "video_id": "XFgsIaYuCnM",
+      "channel": "GingerHacker",
+      "title": "Stop Troubleshooting the Same Problem for Hours #shorts",
+      "link": "https://www.youtube.com/watch?v=XFgsIaYuCnM",
+      "published_at": "2026-12-13T17:01:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XFgsIaYuCnM/hqdefault.jpg"
+    },
+    {
+      "video_id": "sEHU5QQA-cc",
+      "channel": "pebl3",
+      "title": "Hacking Shiz",
+      "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
+      "published_at": "2026-12-13T17:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sEHU5QQA-cc/hqdefault.jpg"
+    },
     {
       "video_id": "_7fcZ1qVQxQ",
       "channel": "TheLaluka",
@@ -308,39 +362,6 @@
       "link": "https://www.youtube.com/watch?v=Yl406nPdsa8",
       "published_at": "2026-12-11T17:02:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Yl406nPdsa8/hqdefault.jpg"
-    },
-    {
-      "video_id": "TNzjxU_yfbY",
-      "channel": "JohnHammond010",
-      "title": "CrocoRat Delivery Trick",
-      "link": "https://www.youtube.com/watch?v=TNzjxU_yfbY",
-      "published_at": "2026-12-11T16:33:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TNzjxU_yfbY/hqdefault.jpg"
-    },
-    {
-      "video_id": "hgXSw0M6uXE",
-      "channel": "ElPinguinoDeMario",
-      "title": "El Truco de los Dominios Cir\u00edlicos que usan los Ciberdelincuentes",
-      "link": "https://www.youtube.com/watch?v=hgXSw0M6uXE",
-      "published_at": "2026-12-11T15:58:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hgXSw0M6uXE/hqdefault.jpg"
-    },
-    {
-      "video_id": "bjT93NoS_ZA",
-      "channel": "JohnHammond010",
-      "title": "OSINT Capture the Flag!",
-      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
-      "published_at": "2026-12-11T15:57:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bjT93NoS_ZA/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "sN6XerQrFYI",
-      "channel": "TheGoodHackerTV",
-      "title": "IA en tu PENDRIVE: sin internet, sin rastros y 100% gratis",
-      "link": "https://www.youtube.com/watch?v=sN6XerQrFYI",
-      "published_at": "2026-12-11T15:30:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sN6XerQrFYI/hqdefault.jpg"
     }
   ]
 }
