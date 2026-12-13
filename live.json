@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-13T21:48:20Z",
+  "updated": "2026-12-13T21:48:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hanging Out With a Hacker While 3D Modeling",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 41
-    },
-    {
-      "platform": "twitch",
-      "name": "pebl3",
-      "title": "Hacking Shiz | !discord !youtube",
-      "link": "https://twitch.tv/pebl3",
-      "viewers": 24
+      "viewers": 38
     }
   ],
-  "viewers_total": 65,
+  "viewers_total": 38,
   "videos": [
     {
       "video_id": "xpzup7kX4Rw",
