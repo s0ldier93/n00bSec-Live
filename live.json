@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:58:16Z",
+  "updated": "2026-12-13T02:58:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,6 +7,13 @@
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
       "viewers": 33
+    },
+    {
+      "platform": "twitch",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://twitch.tv/BlaiseBits",
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
