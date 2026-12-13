@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T00:58:54Z",
+  "updated": "2026-12-13T01:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 16
+      "viewers": 19
     },
     {
       "platform": "twitch",
@@ -20,24 +20,24 @@
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
       "link": "https://www.youtube.com/watch?v=M-o-IXWAxLc",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 35,
   "videos": [
     {
       "video_id": "GVwITjGVQUU",
