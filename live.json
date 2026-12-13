@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T08:48:53Z",
+  "updated": "2026-12-13T08:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09Mastering Hashcat | Live Password Cracking with Kali Linux\ud83d\udd10",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 5
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
