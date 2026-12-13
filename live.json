@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-13T00:28:53Z",
+  "updated": "2026-12-13T00:38:54Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "anyascii",
-      "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbb",
-      "link": "https://twitch.tv/anyascii",
-      "viewers": 2
-    },
     {
       "platform": "twitch",
       "name": "c04tl",
@@ -30,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "GVwITjGVQUU",
