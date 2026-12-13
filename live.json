@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:38:53Z",
+  "updated": "2026-12-13T18:48:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 32
+      "viewers": 39
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "What's up with CrowdStrike buying every company?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 7
+      "viewers": 9
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 27
+      "viewers": 29
     }
   ],
-  "viewers_total": 121,
+  "viewers_total": 132,
   "videos": [
     {
       "video_id": "Cmv7n_e84Pc",
