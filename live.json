@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-13T20:08:53Z",
+  "updated": "2026-12-13T20:18:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Hanging Out With a Hacker While 3D Modeling",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 35
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 34
+      "viewers": 42
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 36
+      "viewers": 33
     }
   ],
-  "viewers_total": 102,
+  "viewers_total": 110,
   "videos": [
+    {
+      "video_id": "xpzup7kX4Rw",
+      "channel": "HackerMentor",
+      "title": "Llevas 3 horas junto a Claude y esperando que salga \"session opened\" \ud83d\ude05",
+      "link": "https://www.youtube.com/watch?v=xpzup7kX4Rw",
+      "published_at": "2026-12-13T20:16:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xpzup7kX4Rw/hqdefault.jpg"
+    },
     {
       "video_id": "jEPeId1hfSA",
       "channel": "mbcrump",
@@ -339,14 +347,6 @@
       "published_at": "2026-12-11T18:41:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EiE9cyw-liI/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "flV3-o_aCkA",
-      "channel": "LowLevelTV",
-      "title": "this bug might be my fault",
-      "link": "https://www.youtube.com/watch?v=flV3-o_aCkA",
-      "published_at": "2026-12-11T18:26:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/flV3-o_aCkA/hqdefault.jpg"
     }
   ]
 }
