@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:38:53Z",
+  "updated": "2026-12-13T21:48:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -14,16 +14,9 @@
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
       "viewers": 24
-    },
-    {
-      "platform": "youtube",
-      "name": "pebl3",
-      "title": "Hacking Shiz",
-      "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 19
     }
   ],
-  "viewers_total": 84,
+  "viewers_total": 65,
   "videos": [
     {
       "video_id": "xpzup7kX4Rw",
