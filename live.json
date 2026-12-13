@@ -1,22 +1,29 @@
 {
-  "updated": "2026-12-13T19:18:53Z",
+  "updated": "2026-12-13T19:28:53Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "Hanging Out With a Hacker While 3D Modeling",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 16
+    },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 34
+      "viewers": 28
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 37
+      "viewers": 28
     }
   ],
-  "viewers_total": 71,
+  "viewers_total": 72,
   "videos": [
     {
       "video_id": "jEPeId1hfSA",
