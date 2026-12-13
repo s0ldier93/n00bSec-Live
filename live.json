@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-13T05:58:53Z",
+  "updated": "2026-12-13T06:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 30
+      "viewers": 32
     },
     {
       "platform": "twitch",
       "name": "demon_0x2a",
       "title": "[PT-BR/EN-US] Bypassing some anti-cheats.... Bratlantly.",
       "link": "https://twitch.tv/demon_0x2a",
-      "viewers": 0
+      "viewers": 8
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09Mastering Hashcat | Live Password Cracking with Kali Linux\ud83d\udd10",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -34,17 +34,17 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
       "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 43,
+  "viewers_total": 52,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
