@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-13T11:57:58Z",
+  "updated": "2026-12-13T12:07:59Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "n4DCmSgcQZc",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 9 - IDOR - Next Door Neighbor",
+      "link": "https://www.youtube.com/watch?v=n4DCmSgcQZc",
+      "published_at": "2026-12-13T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/n4DCmSgcQZc/hqdefault.jpg"
+    },
     {
       "video_id": "dsjH5rBetXg",
       "channel": "womaninredpresents",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=jRmx7zaC4Ng",
       "published_at": "2026-12-11T15:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jRmx7zaC4Ng/hqdefault.jpg"
-    },
-    {
-      "video_id": "zlZOw_PjeH0",
-      "channel": "Across the Pondcast",
-      "title": "Episode 51: ARTEX with Kiwi!",
-      "link": "https://www.youtube.com/watch?v=zlZOw_PjeH0",
-      "published_at": "2026-12-11T15:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zlZOw_PjeH0/hqdefault.jpg"
     }
   ]
 }
