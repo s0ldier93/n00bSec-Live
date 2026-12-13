@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T03:58:53Z",
+  "updated": "2026-12-13T04:08:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 23
+      "viewers": 29
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 46,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
