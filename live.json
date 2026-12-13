@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-13T17:08:52Z",
+  "updated": "2026-12-13T17:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 5
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 7
+      "viewers": 19
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT / plus des trucs",
       "link": "https://twitch.tv/topklean",
-      "viewers": 63
+      "viewers": 68
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "What's up with CrowdStrike buying every company?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 9
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 12
+      "viewers": 16
     }
   ],
-  "viewers_total": 96,
+  "viewers_total": 141,
   "videos": [
     {
       "video_id": "k4dR099qI3M",
