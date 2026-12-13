@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T02:38:54Z",
+  "updated": "2026-12-13T02:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 29
+      "viewers": 33
     },
     {
       "platform": "twitch",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 37,
   "videos": [
+    {
+      "video_id": "LcuinvHIzPY",
+      "channel": "MSec",
+      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
+      "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
+      "published_at": "2026-12-13T02:29:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LcuinvHIzPY/hqdefault.jpg"
+    },
     {
       "video_id": "GVwITjGVQUU",
       "channel": "HackerMentor",
@@ -341,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
       "published_at": "2026-12-11T12:49:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bWI9VoeXQJ8/hqdefault.jpg"
-    },
-    {
-      "video_id": "o3voOW7XVCk",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 7 - Web Basics - Home (Page) Alone",
-      "link": "https://www.youtube.com/watch?v=o3voOW7XVCk",
-      "published_at": "2026-12-11T12:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/o3voOW7XVCk/hqdefault.jpg"
     }
   ]
 }
