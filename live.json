@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-13T02:58:53Z",
+  "updated": "2026-12-13T03:08:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 33
+      "viewers": 38
     },
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 49,
+  "viewers_total": 59,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
