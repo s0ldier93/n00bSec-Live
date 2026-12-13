@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-13T14:58:53Z",
+  "updated": "2026-12-13T15:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT / plus des trucs",
       "link": "https://twitch.tv/topklean",
-      "viewers": 61
+      "viewers": 60
     }
   ],
-  "viewers_total": 61,
+  "viewers_total": 60,
   "videos": [
+    {
+      "video_id": "HMxAe_citbg",
+      "channel": "gerald_auger_simplycyber",
+      "title": "How to Move from Retail to GRC in 2 Steps",
+      "link": "https://www.youtube.com/watch?v=HMxAe_citbg",
+      "published_at": "2026-12-13T15:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HMxAe_citbg/hqdefault.jpg"
+    },
     {
       "video_id": "n4DCmSgcQZc",
       "channel": "TheShyHat",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=LF-QfEbga_k",
       "published_at": "2026-12-11T15:20:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LF-QfEbga_k/hqdefault.jpg"
-    },
-    {
-      "video_id": "jRmx7zaC4Ng",
-      "channel": "SecurityWeekly",
-      "title": "Script Kiddies Now Have Nukes",
-      "link": "https://www.youtube.com/watch?v=jRmx7zaC4Ng",
-      "published_at": "2026-12-11T15:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jRmx7zaC4Ng/hqdefault.jpg"
     }
   ]
 }
