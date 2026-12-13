@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-13T03:28:53Z",
+  "updated": "2026-12-13T03:38:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 15
+      "viewers": 24
+    },
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udc09Mastering Hashcat | Live Password Cracking with Kali Linux\ud83d\udd10",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,7 +27,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 7
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 36,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
