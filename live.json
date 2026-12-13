@@ -1,16 +1,32 @@
 {
-  "updated": "2026-12-13T15:18:54Z",
+  "updated": "2026-12-13T15:28:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT / plus des trucs",
       "link": "https://twitch.tv/topklean",
-      "viewers": 52
+      "viewers": 60
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 60,
   "videos": [
+    {
+      "video_id": "_7fcZ1qVQxQ",
+      "channel": "TheLaluka",
+      "title": "Why Does Chromium Reuse the Old Malicious Worker? #shorts",
+      "link": "https://www.youtube.com/watch?v=_7fcZ1qVQxQ",
+      "published_at": "2026-12-13T15:22:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_7fcZ1qVQxQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "p5RXtJTsadU",
+      "channel": "TheGoodHackerTV",
+      "title": "S\u00edgueme para aprender #ciberseguridad #hacking",
+      "link": "https://www.youtube.com/watch?v=p5RXtJTsadU",
+      "published_at": "2026-12-13T15:15:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/p5RXtJTsadU/hqdefault.jpg"
+    },
     {
       "video_id": "HMxAe_citbg",
       "channel": "gerald_auger_simplycyber",
@@ -318,23 +334,6 @@
       "link": "https://www.youtube.com/watch?v=sN6XerQrFYI",
       "published_at": "2026-12-11T15:30:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sN6XerQrFYI/hqdefault.jpg"
-    },
-    {
-      "video_id": "WUjgwNTjDFg",
-      "channel": "B7H30",
-      "title": "Avatar Legends campaign starts now | not the blue people",
-      "link": "https://www.youtube.com/watch?v=WUjgwNTjDFg",
-      "published_at": "2026-12-11T15:23:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WUjgwNTjDFg/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "LF-QfEbga_k",
-      "channel": "TheLaluka",
-      "title": "Edge Was Closed. What Called Back? #shorts",
-      "link": "https://www.youtube.com/watch?v=LF-QfEbga_k",
-      "published_at": "2026-12-11T15:20:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LF-QfEbga_k/hqdefault.jpg"
     }
   ]
 }
