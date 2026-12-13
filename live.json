@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-13T13:28:53Z",
+  "updated": "2026-12-13T13:38:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "corsair xeneon edge linux dev dashboard et outils avec GPT / plus des trucs",
       "link": "https://twitch.tv/topklean",
-      "viewers": 21
+      "viewers": 30
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 30,
   "videos": [
     {
       "video_id": "n4DCmSgcQZc",
