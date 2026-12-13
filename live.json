@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:48:53Z",
+  "updated": "2026-12-13T02:58:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,6 +13,13 @@
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
+      "viewers": 4
+    },
+    {
+      "platform": "youtube",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
       "viewers": 3
     },
     {
@@ -23,8 +30,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 41,
   "videos": [
+    {
+      "video_id": "g6Zi8eQoSU0",
+      "channel": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
+      "published_at": "2026-12-13T02:41:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g6Zi8eQoSU0/hqdefault.jpg"
+    },
     {
       "video_id": "LcuinvHIzPY",
       "channel": "MSec",
@@ -341,14 +356,6 @@
       "link": "https://www.youtube.com/watch?v=uOl963VB3oA",
       "published_at": "2026-12-11T14:00:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/uOl963VB3oA/hqdefault.jpg"
-    },
-    {
-      "video_id": "bWI9VoeXQJ8",
-      "channel": "IC_null",
-      "title": "Blind gaming accessibility showcase",
-      "link": "https://www.youtube.com/watch?v=bWI9VoeXQJ8",
-      "published_at": "2026-12-11T12:49:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bWI9VoeXQJ8/hqdefault.jpg"
     }
   ]
 }
