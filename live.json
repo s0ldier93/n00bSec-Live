@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-13T18:48:54Z",
+  "updated": "2026-12-13T18:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ahp_nils",
       "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
       "link": "https://twitch.tv/ahp_nils",
-      "viewers": 55
+      "viewers": 48
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 39
+      "viewers": 37
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 29
+      "viewers": 28
     }
   ],
-  "viewers_total": 132,
+  "viewers_total": 122,
   "videos": [
     {
       "video_id": "Cmv7n_e84Pc",
