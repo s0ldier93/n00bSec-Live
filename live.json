@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T01:08:53Z",
+  "updated": "2026-12-13T01:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 19
+      "viewers": 22
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "GVwITjGVQUU",
