@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-13T22:08:53Z",
+  "updated": "2026-12-13T22:28:53Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "moar gaming",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Mod Applications With A Hacker",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 39
+      "viewers": 43
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 44,
   "videos": [
     {
       "video_id": "xpzup7kX4Rw",
