@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-13T22:38:53Z",
+  "updated": "2026-12-13T22:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "Mod Applications With A Hacker",
+      "title": "singing all of alexander hamilton the musical by myself",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 44
+      "viewers": 40
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 45,
   "videos": [
     {
       "video_id": "xpzup7kX4Rw",
