@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:08:52Z",
+  "updated": "2026-12-13T04:18:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,31 +13,31 @@
       "name": "freshforensics",
       "title": "\ud83d\udc09Mastering Hashcat | Live Password Cracking with Kali Linux\ud83d\udd10",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough. Preparing for a Prime 4 Playthrough on Switch 2!",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
       "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 41,
   "videos": [
     {
       "video_id": "g6Zi8eQoSU0",
