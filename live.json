@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:48:51Z",
+  "updated": "2026-12-13T05:58:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,10 +10,17 @@
     },
     {
       "platform": "twitch",
+      "name": "demon_0x2a",
+      "title": "[PT-BR/EN-US] Bypassing some anti-cheats.... Bratlantly.",
+      "link": "https://twitch.tv/demon_0x2a",
+      "viewers": 0
+    },
+    {
+      "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc09Mastering Hashcat | Live Password Cracking with Kali Linux\ud83d\udd10",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -27,7 +34,7 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
