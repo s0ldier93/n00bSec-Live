@@ -1,30 +1,31 @@
 {
-  "updated": "2026-12-13T22:58:52Z",
+  "updated": "2026-12-13T23:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds en VALORANT",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
-    },
-    {
-      "platform": "twitch",
-      "name": "panekopanko",
-      "title": "singing all of alexander hamilton the musical by myself",
-      "link": "https://twitch.tv/panekopanko",
-      "viewers": 41
+      "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 3,
   "videos": [
+    {
+      "video_id": "XDtI20FVLyQ",
+      "channel": "mbcrump",
+      "title": "How to Create PS5 Game Folders With nexHEN",
+      "link": "https://www.youtube.com/watch?v=XDtI20FVLyQ",
+      "published_at": "2026-12-13T23:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XDtI20FVLyQ/hqdefault.jpg"
+    },
     {
       "video_id": "xpzup7kX4Rw",
       "channel": "HackerMentor",
@@ -337,15 +338,6 @@
       "link": "https://www.youtube.com/watch?v=_WtFqM3Nr5s",
       "published_at": "2026-12-11T19:01:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_WtFqM3Nr5s/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "EiE9cyw-liI",
-      "channel": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
-      "link": "https://www.youtube.com/watch?v=EiE9cyw-liI",
-      "published_at": "2026-12-11T18:41:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EiE9cyw-liI/hqdefault.jpg",
       "upcoming": true
     }
   ]
