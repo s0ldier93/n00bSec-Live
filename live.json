@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-13T00:48:53Z",
+  "updated": "2026-12-13T00:58:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "anyascii",
       "title": "Skilling up on Django | Git | New RasPi  | Chillin'\ud83c\udfa7\ud83d\udcbbPart Deux",
       "link": "https://twitch.tv/anyascii",
-      "viewers": 9
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -23,6 +23,13 @@
       "viewers": 3
     },
     {
+      "platform": "twitch",
+      "name": "overgrowncarrot1",
+      "title": "Hack Smarter Not Harder",
+      "link": "https://twitch.tv/overgrowncarrot1",
+      "viewers": 7
+    },
+    {
       "platform": "youtube",
       "name": "MSec",
       "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "GVwITjGVQUU",
