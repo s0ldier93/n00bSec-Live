@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-13T09:38:53Z",
+  "updated": "2026-12-13T11:57:58Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "dsjH5rBetXg",
+      "channel": "womaninredpresents",
+      "title": "Gynvael Coldwind on CTFs, and programming @ Ethical Hacking, Guests and Wholesomeness Podcast",
+      "link": "https://www.youtube.com/watch?v=dsjH5rBetXg",
+      "published_at": "2026-12-13T11:37:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dsjH5rBetXg/hqdefault.jpg"
+    },
     {
       "video_id": "g6Zi8eQoSU0",
       "channel": "BlaiseBits",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=zlZOw_PjeH0",
       "published_at": "2026-12-11T15:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/zlZOw_PjeH0/hqdefault.jpg"
-    },
-    {
-      "video_id": "uOl963VB3oA",
-      "channel": "JohnHammond010",
-      "title": "This Malware Hides Inside a Google DNS Lookup",
-      "link": "https://www.youtube.com/watch?v=uOl963VB3oA",
-      "published_at": "2026-12-11T14:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uOl963VB3oA/hqdefault.jpg"
     }
   ]
 }
