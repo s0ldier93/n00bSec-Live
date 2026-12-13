@@ -1,36 +1,22 @@
 {
-  "updated": "2026-12-13T19:08:54Z",
+  "updated": "2026-12-13T19:18:53Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "ahp_nils",
-      "title": "[FR][Linux][Devops] \"Portage\" d'un projet Vagrant vers OpenTofu !",
-      "link": "https://twitch.tv/ahp_nils",
-      "viewers": 50
-    },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hacking Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 35
-    },
-    {
-      "platform": "twitch",
-      "name": "yourcyberdoctor",
-      "title": "What's up with CrowdStrike buying every company?",
-      "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 8
+      "viewers": 34
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hacking Shiz",
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
-      "viewers": 32
+      "viewers": 37
     }
   ],
-  "viewers_total": 125,
+  "viewers_total": 71,
   "videos": [
     {
       "video_id": "jEPeId1hfSA",
