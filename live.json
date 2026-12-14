@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:58:52Z",
+  "updated": "2026-12-14T03:08:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "chiefgyk3d",
       "title": "Claude has been messing up |Final night of Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-13-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 13
+      "viewers": 10
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=wQygFoL53kI",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "wQygFoL53kI",
