@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T00:38:53Z",
+  "updated": "2026-12-14T00:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
-      "title": "Rankeds en VALORANT",
+      "title": "Hacking real y en vivo",
       "link": "https://twitch.tv/c04tl",
       "viewers": 1
     },
@@ -13,14 +13,14 @@
       "name": "chiefgyk3d",
       "title": "Claude has been messing up |Final night of Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-13-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 10
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 3
+      "viewers": 6
     }
   ],
   "viewers_total": 14,
