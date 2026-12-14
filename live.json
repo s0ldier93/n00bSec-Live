@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T13:08:29Z",
+  "updated": "2026-12-14T13:18:51Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 174
+      "viewers": 315
     }
   ],
-  "viewers_total": 174,
+  "viewers_total": 315,
   "videos": [
+    {
+      "video_id": "d2xMkU65vG4",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Careers: Does Experience Beat a Degree? #shorts",
+      "link": "https://www.youtube.com/watch?v=d2xMkU65vG4",
+      "published_at": "2026-12-14T12:57:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d2xMkU65vG4/hqdefault.jpg"
+    },
     {
       "video_id": "-TIOLc6zyRA",
       "channel": "TheShyHat",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=HQl-3wpujqA",
       "published_at": "2026-12-12T12:53:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HQl-3wpujqA/hqdefault.jpg"
-    },
-    {
-      "video_id": "M7i6XE6sXl8",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 8 - Directory Busting - Behind Every Door",
-      "link": "https://www.youtube.com/watch?v=M7i6XE6sXl8",
-      "published_at": "2026-12-12T12:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M7i6XE6sXl8/hqdefault.jpg"
     }
   ]
 }
