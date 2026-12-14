@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T13:38:53Z",
+  "updated": "2026-12-14T13:48:54Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 388
+      "viewers": 394
     }
   ],
-  "viewers_total": 388,
+  "viewers_total": 394,
   "videos": [
+    {
+      "video_id": "d3pS1FV9fBg",
+      "channel": "CyberWarriorStudios",
+      "title": "When Deepfakes Make It Impossible to Tell What's Real \ud83c\udfad #securityhappyhour",
+      "link": "https://www.youtube.com/watch?v=d3pS1FV9fBg",
+      "published_at": "2026-12-14T13:27:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d3pS1FV9fBg/hqdefault.jpg"
+    },
     {
       "video_id": "t4hWIzaDFRg",
       "channel": "overgrowncarrot1",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=5SMxQaghDhU",
       "published_at": "2026-12-12T15:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5SMxQaghDhU/hqdefault.jpg"
-    },
-    {
-      "video_id": "fUmkr-GuCEw",
-      "channel": "SecurityWeekly",
-      "title": "Quantum Computers Aren't Plug and Play",
-      "link": "https://www.youtube.com/watch?v=fUmkr-GuCEw",
-      "published_at": "2026-12-12T15:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fUmkr-GuCEw/hqdefault.jpg"
     }
   ]
 }
