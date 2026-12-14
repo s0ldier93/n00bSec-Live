@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T18:58:52Z",
+  "updated": "2026-12-14T19:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 40
+      "viewers": 51
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 63
     }
   ],
-  "viewers_total": 103,
+  "viewers_total": 114,
   "videos": [
+    {
+      "video_id": "AFCkfNi4eHQ",
+      "channel": "JohnHammond010",
+      "title": "Malware Packaging Explained",
+      "link": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
+      "published_at": "2026-12-14T18:55:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg"
+    },
     {
       "video_id": "3cdx3IavwoU",
       "channel": "antisyphon",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=GVwITjGVQUU",
       "published_at": "2026-12-13T00:19:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/GVwITjGVQUU/hqdefault.jpg"
-    },
-    {
-      "video_id": "NpegX8U8FWo",
-      "channel": "gerald_auger_simplycyber",
-      "title": "Fix Business Continuity, Not Just Email!",
-      "link": "https://www.youtube.com/watch?v=NpegX8U8FWo",
-      "published_at": "2026-12-12T23:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NpegX8U8FWo/hqdefault.jpg"
     }
   ]
 }
