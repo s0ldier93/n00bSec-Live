@@ -1,29 +1,15 @@
 {
-  "updated": "2026-12-14T20:28:53Z",
+  "updated": "2026-12-14T20:38:29Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 9
-    },
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 47
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
-      "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 53
+      "viewers": 8
     }
   ],
-  "viewers_total": 109,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "OE1mgIi8ieY",
