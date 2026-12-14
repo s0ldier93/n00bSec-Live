@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-14T14:08:53Z",
+  "updated": "2026-12-14T14:18:28Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "cyber_insecurity",
+      "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
+      "link": "https://twitch.tv/cyber_insecurity",
+      "viewers": 7
+    },
+    {
+      "platform": "youtube",
+      "name": "Cyber_Insecurity",
+      "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
+      "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
+      "viewers": 1
+    },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 355
+      "viewers": 333
     }
   ],
-  "viewers_total": 355,
+  "viewers_total": 341,
   "videos": [
+    {
+      "video_id": "HxTdfj8IDU0",
+      "channel": "Cyber_Insecurity",
+      "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
+      "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
+      "published_at": "2026-12-14T14:14:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HxTdfj8IDU0/hqdefault.jpg"
+    },
     {
       "video_id": "SdQw__yalaw",
       "channel": "NahamSec",
@@ -323,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=NtaEcI6lfF4",
       "published_at": "2026-12-12T15:22:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NtaEcI6lfF4/hqdefault.jpg"
-    },
-    {
-      "video_id": "6kti5ETY1fM",
-      "channel": "keylogin",
-      "title": "Horde of Distraction LIVE | Pure Chaos & Hanging Out With Chat",
-      "link": "https://www.youtube.com/watch?v=6kti5ETY1fM",
-      "published_at": "2026-12-12T15:13:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6kti5ETY1fM/hqdefault.jpg"
     }
   ]
 }
