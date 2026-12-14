@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:38:29Z",
+  "updated": "2026-12-14T20:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "FUuucMfCXPI",
+      "channel": "hack_smarter",
+      "title": "[Day 12] - Hack Smarter Christmas! (Millennium)",
+      "link": "https://www.youtube.com/watch?v=FUuucMfCXPI",
+      "published_at": "2026-12-14T20:38:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FUuucMfCXPI/hqdefault.jpg"
+    },
     {
       "video_id": "OE1mgIi8ieY",
       "channel": "SecurityWeekly",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=n4DCmSgcQZc",
       "published_at": "2026-12-13T12:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/n4DCmSgcQZc/hqdefault.jpg"
-    },
-    {
-      "video_id": "dsjH5rBetXg",
-      "channel": "womaninredpresents",
-      "title": "Gynvael Coldwind on CTFs, and programming @ Ethical Hacking, Guests and Wholesomeness Podcast",
-      "link": "https://www.youtube.com/watch?v=dsjH5rBetXg",
-      "published_at": "2026-12-13T11:37:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dsjH5rBetXg/hqdefault.jpg"
     }
   ]
 }
