@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-14T11:18:02Z",
+  "updated": "2026-12-14T12:18:08Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-TIOLc6zyRA",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 10 - SQL Database Injection - Let Myself In",
+      "link": "https://www.youtube.com/watch?v=-TIOLc6zyRA",
+      "published_at": "2026-12-14T12:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-TIOLc6zyRA/hqdefault.jpg"
+    },
     {
       "video_id": "GO1qqX5qPwM",
       "channel": "womaninredpresents",
@@ -315,14 +323,6 @@
       "link": "https://www.youtube.com/watch?v=M7i6XE6sXl8",
       "published_at": "2026-12-12T12:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/M7i6XE6sXl8/hqdefault.jpg"
-    },
-    {
-      "video_id": "WYa3AqEfcJA",
-      "channel": "mbcrump",
-      "title": "PS5 14.40 Demo: Iron Lung and Minecraft",
-      "link": "https://www.youtube.com/watch?v=WYa3AqEfcJA",
-      "published_at": "2026-12-12T03:35:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WYa3AqEfcJA/hqdefault.jpg"
     }
   ]
 }
