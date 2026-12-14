@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T23:08:52Z",
+  "updated": "2026-12-14T23:18:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 12
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "ke7Y3vjUw8s",
+      "channel": "mbcrump",
+      "title": "27 Billion Parameters on PS4? Garlic LLM Runs Offline",
+      "link": "https://www.youtube.com/watch?v=ke7Y3vjUw8s",
+      "published_at": "2026-12-14T23:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ke7Y3vjUw8s/hqdefault.jpg"
+    },
     {
       "video_id": "8Vlbg88WcR8",
       "channel": "pebl3",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=_7fcZ1qVQxQ",
       "published_at": "2026-12-13T15:22:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/_7fcZ1qVQxQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "p5RXtJTsadU",
-      "channel": "TheGoodHackerTV",
-      "title": "S\u00edgueme para aprender #ciberseguridad #hacking",
-      "link": "https://www.youtube.com/watch?v=p5RXtJTsadU",
-      "published_at": "2026-12-13T15:15:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p5RXtJTsadU/hqdefault.jpg"
     }
   ]
 }
