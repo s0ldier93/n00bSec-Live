@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T13:18:51Z",
+  "updated": "2026-12-14T13:28:52Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 315
+      "viewers": 370
     }
   ],
-  "viewers_total": 315,
+  "viewers_total": 370,
   "videos": [
+    {
+      "video_id": "t4hWIzaDFRg",
+      "channel": "overgrowncarrot1",
+      "title": "HackSmarter: Anamoly",
+      "link": "https://www.youtube.com/watch?v=t4hWIzaDFRg",
+      "published_at": "2026-12-14T13:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t4hWIzaDFRg/hqdefault.jpg"
+    },
     {
       "video_id": "d2xMkU65vG4",
       "channel": "GingerHacker",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=fUmkr-GuCEw",
       "published_at": "2026-12-12T15:00:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fUmkr-GuCEw/hqdefault.jpg"
-    },
-    {
-      "video_id": "HQl-3wpujqA",
-      "channel": "TheGoodHackerTV",
-      "title": "UNA IA EN TU USB! #ia #llm #ciberseguridad",
-      "link": "https://www.youtube.com/watch?v=HQl-3wpujqA",
-      "published_at": "2026-12-12T12:53:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HQl-3wpujqA/hqdefault.jpg"
     }
   ]
 }
