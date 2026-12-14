@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-14T10:07:58Z",
+  "updated": "2026-12-14T11:18:02Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "GO1qqX5qPwM",
+      "channel": "womaninredpresents",
+      "title": "Travis Weathers on Physical Penetration Testing @ Ethical Hacking, Guests and Wholesomeness Podcast",
+      "link": "https://www.youtube.com/watch?v=GO1qqX5qPwM",
+      "published_at": "2026-12-14T11:08:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GO1qqX5qPwM/hqdefault.jpg"
+    },
+    {
+      "video_id": "pHWWq0DLKBc",
+      "channel": "DCCyberSec",
+      "title": "The Cybersecurity Job Market Is Changing: Here Is What You Need To Know",
+      "link": "https://www.youtube.com/watch?v=pHWWq0DLKBc",
+      "published_at": "2026-12-14T11:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pHWWq0DLKBc/hqdefault.jpg"
+    },
     {
       "video_id": "wEst4YHd7Cc",
       "channel": "jarnobaselier",
@@ -307,22 +323,6 @@
       "link": "https://www.youtube.com/watch?v=WYa3AqEfcJA",
       "published_at": "2026-12-12T03:35:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WYa3AqEfcJA/hqdefault.jpg"
-    },
-    {
-      "video_id": "N2oM3q_8bNA",
-      "channel": "HackerMentor",
-      "title": "IIS2Bleed, HashiCorp y 2.300 CVE en Linux: 3 alertas de ciberseguridad #shorts",
-      "link": "https://www.youtube.com/watch?v=N2oM3q_8bNA",
-      "published_at": "2026-12-12T00:47:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/N2oM3q_8bNA/hqdefault.jpg"
-    },
-    {
-      "video_id": "LjcRWxAhl6o",
-      "channel": "SecurityWeekly",
-      "title": "The CMMC Pause Faces a Lawsuit",
-      "link": "https://www.youtube.com/watch?v=LjcRWxAhl6o",
-      "published_at": "2026-12-11T23:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LjcRWxAhl6o/hqdefault.jpg"
     }
   ]
 }
