@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-14T14:48:53Z",
+  "updated": "2026-12-14T14:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 39
+      "viewers": 41
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
-      "viewers": 10
+      "viewers": 16
     }
   ],
-  "viewers_total": 49,
+  "viewers_total": 57,
   "videos": [
     {
       "video_id": "HxTdfj8IDU0",
