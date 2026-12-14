@@ -1,22 +1,29 @@
 {
-  "updated": "2026-12-14T20:08:53Z",
+  "updated": "2026-12-14T20:18:53Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "moar gaming",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 5
+    },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 39
+      "viewers": 40
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 60
+      "viewers": 52
     }
   ],
-  "viewers_total": 99,
+  "viewers_total": 97,
   "videos": [
     {
       "video_id": "OE1mgIi8ieY",
@@ -25,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=OE1mgIi8ieY",
       "published_at": "2026-12-14T20:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OE1mgIi8ieY/hqdefault.jpg"
+    },
+    {
+      "video_id": "hXyY194uziE",
+      "channel": "mbcrump",
+      "title": "nexHEN 1.10: PS5 Folders and Crash Fixes",
+      "link": "https://www.youtube.com/watch?v=hXyY194uziE",
+      "published_at": "2026-12-14T20:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hXyY194uziE/hqdefault.jpg"
     },
     {
       "video_id": "NebhoS6PArc",
@@ -331,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=dsjH5rBetXg",
       "published_at": "2026-12-13T11:37:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dsjH5rBetXg/hqdefault.jpg"
-    },
-    {
-      "video_id": "g6Zi8eQoSU0",
-      "channel": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
-      "published_at": "2026-12-13T02:41:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g6Zi8eQoSU0/hqdefault.jpg"
     }
   ]
 }
