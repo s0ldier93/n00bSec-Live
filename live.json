@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T20:48:53Z",
+  "updated": "2026-12-14T21:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 10
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "ecG96_X8Bx4",
+      "channel": "mbcrump",
+      "title": "OnionHEN beta7: File Management on PS5",
+      "link": "https://www.youtube.com/watch?v=ecG96_X8Bx4",
+      "published_at": "2026-12-14T21:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ecG96_X8Bx4/hqdefault.jpg"
+    },
     {
       "video_id": "FUuucMfCXPI",
       "channel": "hack_smarter",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=HMxAe_citbg",
       "published_at": "2026-12-13T15:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HMxAe_citbg/hqdefault.jpg"
-    },
-    {
-      "video_id": "n4DCmSgcQZc",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 9 - IDOR - Next Door Neighbor",
-      "link": "https://www.youtube.com/watch?v=n4DCmSgcQZc",
-      "published_at": "2026-12-13T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/n4DCmSgcQZc/hqdefault.jpg"
     }
   ]
 }
