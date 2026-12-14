@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-14T15:48:27Z",
+  "updated": "2026-12-14T16:28:06Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "XMZ640fXlA4",
+      "channel": "TheGoodHackerTV",
+      "title": "USB Rubber ducky #ciberseguridad #hacking",
+      "link": "https://www.youtube.com/watch?v=XMZ640fXlA4",
+      "published_at": "2026-12-14T16:15:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XMZ640fXlA4/hqdefault.jpg"
+    },
     {
       "video_id": "CDmnH2IOkho",
       "channel": "TheLaluka",
@@ -315,14 +323,6 @@
       "link": "https://www.youtube.com/watch?v=nec-JhwcAyk",
       "published_at": "2026-12-12T18:39:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nec-JhwcAyk/hqdefault.jpg"
-    },
-    {
-      "video_id": "rAvBHdt5DQU",
-      "channel": "GingerHacker",
-      "title": "Turn Your Blog Into a Job-Getting Portfolio #shorts",
-      "link": "https://www.youtube.com/watch?v=rAvBHdt5DQU",
-      "published_at": "2026-12-12T17:01:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rAvBHdt5DQU/hqdefault.jpg"
     }
   ]
 }
