@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-14T21:58:52Z",
+  "updated": "2026-12-14T22:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "BHIS - Talkin' Bout [infosec] News 2026-12-14",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 8
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "8Vlbg88WcR8",
+      "channel": "pebl3",
+      "title": "He made two cash machines pour out money on stage, without a card.",
+      "link": "https://www.youtube.com/watch?v=8Vlbg88WcR8",
+      "published_at": "2026-12-14T22:03:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8Vlbg88WcR8/hqdefault.jpg"
+    },
     {
       "video_id": "ecG96_X8Bx4",
       "channel": "mbcrump",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=p5RXtJTsadU",
       "published_at": "2026-12-13T15:15:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/p5RXtJTsadU/hqdefault.jpg"
-    },
-    {
-      "video_id": "HMxAe_citbg",
-      "channel": "gerald_auger_simplycyber",
-      "title": "How to Move from Retail to GRC in 2 Steps",
-      "link": "https://www.youtube.com/watch?v=HMxAe_citbg",
-      "published_at": "2026-12-13T15:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HMxAe_citbg/hqdefault.jpg"
     }
   ]
 }
