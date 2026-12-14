@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:18:53Z",
+  "updated": "2026-12-14T22:28:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 9
+      "viewers": 11
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 13,
   "videos": [
     {
       "video_id": "8Vlbg88WcR8",
