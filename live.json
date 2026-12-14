@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:58:53Z",
+  "updated": "2026-12-14T04:08:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,9 +11,9 @@
     {
       "platform": "twitch",
       "name": "goproflowyo",
-      "title": "HiAF \u2116 31 | Dec 12 + 13 | next: @rodanmusic",
+      "title": "HiAF \u2116 31 | Dec 12 + 13 | next: @rodanmusic | ty: @themacinjosh @compil3r",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 4
+      "viewers": 55
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 85,
   "videos": [
     {
       "video_id": "wQygFoL53kI",
