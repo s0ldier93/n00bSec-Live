@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-14T19:58:52Z",
+  "updated": "2026-12-14T20:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 38
+      "viewers": 39
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 67
+      "viewers": 60
     }
   ],
-  "viewers_total": 105,
+  "viewers_total": 99,
   "videos": [
+    {
+      "video_id": "OE1mgIi8ieY",
+      "channel": "SecurityWeekly",
+      "title": "Meet the AI Vulnerability Engineer",
+      "link": "https://www.youtube.com/watch?v=OE1mgIi8ieY",
+      "published_at": "2026-12-14T20:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OE1mgIi8ieY/hqdefault.jpg"
+    },
     {
       "video_id": "NebhoS6PArc",
       "channel": "mbcrump",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=g6Zi8eQoSU0",
       "published_at": "2026-12-13T02:41:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/g6Zi8eQoSU0/hqdefault.jpg"
-    },
-    {
-      "video_id": "LcuinvHIzPY",
-      "channel": "MSec",
-      "title": "Metroid Prime 3: Corruption (2007) First Playthrough.",
-      "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
-      "published_at": "2026-12-13T02:29:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/LcuinvHIzPY/hqdefault.jpg"
     }
   ]
 }
