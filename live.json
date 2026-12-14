@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:08:53Z",
+  "updated": "2026-12-14T02:18:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -14,10 +14,25 @@
       "title": "Claude has been messing up |Final night of Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-13-26",
       "link": "https://twitch.tv/chiefgyk3d",
       "viewers": 16
+    },
+    {
+      "platform": "youtube",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=wQygFoL53kI",
+      "viewers": 1
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 18,
   "videos": [
+    {
+      "video_id": "wQygFoL53kI",
+      "channel": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=wQygFoL53kI",
+      "published_at": "2026-12-14T02:11:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wQygFoL53kI/hqdefault.jpg"
+    },
     {
       "video_id": "OOrBvniJQNE",
       "channel": "mbcrump",
@@ -330,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=Y-r8i_aKTRw",
       "published_at": "2026-12-11T22:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Y-r8i_aKTRw/hqdefault.jpg"
-    },
-    {
-      "video_id": "w9C2k4mWpds",
-      "channel": "CyberWarriorStudios",
-      "title": "How Are You Spending Your Friday? \ud83c\udf7b Security Happy Hour LIVE Tonight 7 PM ET",
-      "link": "https://www.youtube.com/watch?v=w9C2k4mWpds",
-      "published_at": "2026-12-11T19:01:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w9C2k4mWpds/hqdefault.jpg"
     }
   ]
 }
