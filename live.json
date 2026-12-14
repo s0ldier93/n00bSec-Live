@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T01:08:53Z",
+  "updated": "2026-12-14T01:18:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "chiefgyk3d",
       "title": "Claude has been messing up |Final night of Wolfenstein|Cybersecurity,Rants,&Gaming on Linux|12-13-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 21
+      "viewers": 22
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "moar gaming",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 30,
   "videos": [
     {
       "video_id": "OOrBvniJQNE",
