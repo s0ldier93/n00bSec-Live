@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-14T19:08:53Z",
+  "updated": "2026-12-14T19:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 51
+      "viewers": 41
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 63
+      "viewers": 54
     }
   ],
-  "viewers_total": 114,
+  "viewers_total": 95,
   "videos": [
+    {
+      "video_id": "NebhoS6PArc",
+      "channel": "mbcrump",
+      "title": "Do nexHEN PS5 Folders Survive Rest Mode and Reboot?",
+      "link": "https://www.youtube.com/watch?v=NebhoS6PArc",
+      "published_at": "2026-12-14T19:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NebhoS6PArc/hqdefault.jpg"
+    },
     {
       "video_id": "AFCkfNi4eHQ",
       "channel": "JohnHammond010",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=LcuinvHIzPY",
       "published_at": "2026-12-13T02:29:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LcuinvHIzPY/hqdefault.jpg"
-    },
-    {
-      "video_id": "GVwITjGVQUU",
-      "channel": "HackerMentor",
-      "title": "\u00bfQui\u00e9n est\u00e1 conectado a tu red wifi? Desc\u00fabrelo con Nmap #shorts",
-      "link": "https://www.youtube.com/watch?v=GVwITjGVQUU",
-      "published_at": "2026-12-13T00:19:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GVwITjGVQUU/hqdefault.jpg"
     }
   ]
 }
