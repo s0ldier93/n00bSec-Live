@@ -1,23 +1,39 @@
 {
-  "updated": "2026-12-14T15:18:53Z",
+  "updated": "2026-12-14T15:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 55
+      "viewers": 47
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
-      "viewers": 17
+      "viewers": 15
     }
   ],
-  "viewers_total": 72,
+  "viewers_total": 62,
   "videos": [
+    {
+      "video_id": "CDmnH2IOkho",
+      "channel": "TheLaluka",
+      "title": "Kill the Extension Keep the Worker Running #shorts",
+      "link": "https://www.youtube.com/watch?v=CDmnH2IOkho",
+      "published_at": "2026-12-14T15:22:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CDmnH2IOkho/hqdefault.jpg"
+    },
+    {
+      "video_id": "9MCWDeDv70U",
+      "channel": "womaninredpresents",
+      "title": "Alexandre Blanc on Cybersecurity @ Ethical Hacking, Guests, and Wholesomeness",
+      "link": "https://www.youtube.com/watch?v=9MCWDeDv70U",
+      "published_at": "2026-12-14T15:11:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9MCWDeDv70U/hqdefault.jpg"
+    },
     {
       "video_id": "vPlVKfcP37c",
       "channel": "SecurityWeekly",
@@ -322,22 +338,6 @@
       "link": "https://www.youtube.com/watch?v=rAvBHdt5DQU",
       "published_at": "2026-12-12T17:01:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rAvBHdt5DQU/hqdefault.jpg"
-    },
-    {
-      "video_id": "2QprWzb5WdE",
-      "channel": "Cyber_Insecurity",
-      "title": "Downloaded weights do not phone home.",
-      "link": "https://www.youtube.com/watch?v=2QprWzb5WdE",
-      "published_at": "2026-12-12T17:00:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2QprWzb5WdE/hqdefault.jpg"
-    },
-    {
-      "video_id": "KQo-0hABbOo",
-      "channel": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
-      "published_at": "2026-12-12T15:47:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KQo-0hABbOo/hqdefault.jpg"
     }
   ]
 }
