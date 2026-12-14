@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-14T13:48:54Z",
+  "updated": "2026-12-14T13:58:53Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 394
+      "viewers": 398
     }
   ],
-  "viewers_total": 394,
+  "viewers_total": 398,
   "videos": [
+    {
+      "video_id": "SdQw__yalaw",
+      "channel": "NahamSec",
+      "title": "I Hacked an AI Code Sandbox (Claude vs DeepSeek)",
+      "link": "https://www.youtube.com/watch?v=SdQw__yalaw",
+      "published_at": "2026-12-14T13:45:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SdQw__yalaw/hqdefault.jpg"
+    },
     {
       "video_id": "d3pS1FV9fBg",
       "channel": "CyberWarriorStudios",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=6kti5ETY1fM",
       "published_at": "2026-12-12T15:13:45+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6kti5ETY1fM/hqdefault.jpg"
-    },
-    {
-      "video_id": "5SMxQaghDhU",
-      "channel": "ippsec",
-      "title": "HackTheBox - Connected",
-      "link": "https://www.youtube.com/watch?v=5SMxQaghDhU",
-      "published_at": "2026-12-12T15:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5SMxQaghDhU/hqdefault.jpg"
     }
   ]
 }
