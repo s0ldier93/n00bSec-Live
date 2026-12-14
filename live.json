@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-14T17:48:52Z",
+  "updated": "2026-12-14T17:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 49
+      "viewers": 50
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 53
+      "viewers": 62
     }
   ],
-  "viewers_total": 102,
+  "viewers_total": 112,
   "videos": [
     {
       "video_id": "3cdx3IavwoU",
