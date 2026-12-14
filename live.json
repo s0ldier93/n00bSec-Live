@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:48:52Z",
+  "updated": "2026-12-14T18:58:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
       "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "viewers": 59
+      "viewers": 63
     }
   ],
-  "viewers_total": 99,
+  "viewers_total": 103,
   "videos": [
     {
       "video_id": "3cdx3IavwoU",
