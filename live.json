@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-14T04:08:53Z",
+  "updated": "2026-12-14T04:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 25
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "HiAF \u2116 31 | Dec 12 + 13 | next: @rodanmusic | ty: @themacinjosh @compil3r",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 55
+      "viewers": 47
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 85,
+  "viewers_total": 81,
   "videos": [
     {
       "video_id": "wQygFoL53kI",
