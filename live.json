@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-14T14:58:53Z",
+  "updated": "2026-12-14T15:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 41
+      "viewers": 44
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
-      "viewers": 16
+      "viewers": 14
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 58,
   "videos": [
+    {
+      "video_id": "vPlVKfcP37c",
+      "channel": "SecurityWeekly",
+      "title": "AI Agents Shouldn't Keep Their Permissions",
+      "link": "https://www.youtube.com/watch?v=vPlVKfcP37c",
+      "published_at": "2026-12-14T15:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vPlVKfcP37c/hqdefault.jpg"
+    },
     {
       "video_id": "HxTdfj8IDU0",
       "channel": "Cyber_Insecurity",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=KQo-0hABbOo",
       "published_at": "2026-12-12T15:47:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KQo-0hABbOo/hqdefault.jpg"
-    },
-    {
-      "video_id": "NtaEcI6lfF4",
-      "channel": "TheLaluka",
-      "title": "The EDR Ignored Stolen Cookie Back to C2 #shorts",
-      "link": "https://www.youtube.com/watch?v=NtaEcI6lfF4",
-      "published_at": "2026-12-12T15:22:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NtaEcI6lfF4/hqdefault.jpg"
     }
   ]
 }
