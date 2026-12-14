@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-14T05:38:50Z",
+  "updated": "2026-12-14T10:07:58Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "wEst4YHd7Cc",
+      "channel": "jarnobaselier",
+      "title": "I Used AI to Reverse Engineer Malware... This Tool Is INSANE! (AIDebug)",
+      "link": "https://www.youtube.com/watch?v=wEst4YHd7Cc",
+      "published_at": "2026-12-14T10:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wEst4YHd7Cc/hqdefault.jpg"
+    },
+    {
+      "video_id": "CUMk552xEVQ",
+      "channel": "SecurityWeekly",
+      "title": "Why agentic security must target the harness, security team size, and the news - ESW #489",
+      "link": "https://www.youtube.com/watch?v=CUMk552xEVQ",
+      "published_at": "2026-12-14T10:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CUMk552xEVQ/hqdefault.jpg"
+    },
     {
       "video_id": "wQygFoL53kI",
       "channel": "BlaiseBits",
@@ -307,22 +323,6 @@
       "link": "https://www.youtube.com/watch?v=LjcRWxAhl6o",
       "published_at": "2026-12-11T23:00:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LjcRWxAhl6o/hqdefault.jpg"
-    },
-    {
-      "video_id": "JmWgSfAXxgM",
-      "channel": "pebl3",
-      "title": "One photo told the internet exactly where a man in hiding was standing.",
-      "link": "https://www.youtube.com/watch?v=JmWgSfAXxgM",
-      "published_at": "2026-12-11T22:02:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/JmWgSfAXxgM/hqdefault.jpg"
-    },
-    {
-      "video_id": "Y-r8i_aKTRw",
-      "channel": "SecurityWeekly",
-      "title": "Wardogs, PDP-10, IIS, FBI, GitHub, Ivanti, Dr. GPT, Josh Marpet, and More - SWN #641",
-      "link": "https://www.youtube.com/watch?v=Y-r8i_aKTRw",
-      "published_at": "2026-12-11T22:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Y-r8i_aKTRw/hqdefault.jpg"
     }
   ]
 }
