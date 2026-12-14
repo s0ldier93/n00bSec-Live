@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-14T14:18:28Z",
+  "updated": "2026-12-14T14:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cyber_insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://twitch.tv/cyber_insecurity",
-      "viewers": 7
+      "viewers": 27
     },
     {
       "platform": "youtube",
       "name": "Cyber_Insecurity",
       "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
       "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 14's Top Cyber News NOW! - Ep 1307",
       "link": "https://www.youtube.com/watch?v=nsJKEMRSGao",
-      "viewers": 333
+      "viewers": 308
     }
   ],
-  "viewers_total": 341,
+  "viewers_total": 339,
   "videos": [
     {
       "video_id": "HxTdfj8IDU0",
