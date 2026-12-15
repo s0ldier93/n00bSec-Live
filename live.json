@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-15T11:58:54Z",
+  "updated": "2026-12-15T12:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 8
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "apes1yn-p_Y",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
+      "link": "https://www.youtube.com/watch?v=apes1yn-p_Y",
+      "published_at": "2026-12-15T12:02:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/apes1yn-p_Y/hqdefault.jpg"
+    },
     {
       "video_id": "d1DemcriByM",
       "channel": "SecurityWeekly",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=Cmv7n_e84Pc",
       "published_at": "2026-12-13T17:58:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Cmv7n_e84Pc/hqdefault.jpg"
-    },
-    {
-      "video_id": "k4dR099qI3M",
-      "channel": "Cyber_Insecurity",
-      "title": "Hallucinations are a skill issue",
-      "link": "https://www.youtube.com/watch?v=k4dR099qI3M",
-      "published_at": "2026-12-13T17:02:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/k4dR099qI3M/hqdefault.jpg"
     }
   ]
 }
