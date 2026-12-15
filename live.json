@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-15T07:58:53Z",
+  "updated": "2026-12-15T08:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 8
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 6: hLLM Alone| TryHackMe",
       "link": "https://www.youtube.com/watch?v=HEBDC5X1rKg",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "HEBDC5X1rKg",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 6: hLLM Alone| TryHackMe",
+      "link": "https://www.youtube.com/watch?v=HEBDC5X1rKg",
+      "published_at": "2026-12-15T07:32:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HEBDC5X1rKg/hqdefault.jpg"
+    },
     {
       "video_id": "x0_pSXaIJSk",
       "channel": "mbcrump",
@@ -331,14 +339,6 @@
       "published_at": "2026-12-13T17:01:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TlsmlW7BNGk/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "XFgsIaYuCnM",
-      "channel": "GingerHacker",
-      "title": "Stop Troubleshooting the Same Problem for Hours #shorts",
-      "link": "https://www.youtube.com/watch?v=XFgsIaYuCnM",
-      "published_at": "2026-12-13T17:01:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XFgsIaYuCnM/hqdefault.jpg"
     }
   ]
 }
