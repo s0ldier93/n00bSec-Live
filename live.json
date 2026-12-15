@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-15T15:18:54Z",
+  "updated": "2026-12-15T15:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 7
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 7,
   "videos": [
+    {
+      "video_id": "rPnCfNkWUgw",
+      "channel": "TheLaluka",
+      "title": "No New Privileges. Still a Problem? #shorts",
+      "link": "https://www.youtube.com/watch?v=rPnCfNkWUgw",
+      "published_at": "2026-12-15T15:22:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rPnCfNkWUgw/hqdefault.jpg"
+    },
     {
       "video_id": "O5HtrJAIhqI",
       "channel": "SecurityWeekly",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=wQygFoL53kI",
       "published_at": "2026-12-14T02:11:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/wQygFoL53kI/hqdefault.jpg"
-    },
-    {
-      "video_id": "OOrBvniJQNE",
-      "channel": "mbcrump",
-      "title": "PlayStation Homebrew News (Windows 11 on PS5, nexHEN 1.10 & Private GoldHEN 14.04 Build)",
-      "link": "https://www.youtube.com/watch?v=OOrBvniJQNE",
-      "published_at": "2026-12-14T00:20:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OOrBvniJQNE/hqdefault.jpg"
     }
   ]
 }
