@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15T21:48:53Z",
+  "updated": "2026-12-15T21:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 6
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "1zBb7SGR5NE",
@@ -91,6 +91,14 @@
       "link": "https://www.youtube.com/watch?v=1Crx8nIHX40",
       "published_at": "2026-12-15T17:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1Crx8nIHX40/hqdefault.jpg"
+    },
+    {
+      "video_id": "I7Wo9Yc4Fzk",
+      "channel": "Infosec WIzard",
+      "title": "Pen Testing vs Red Teaming",
+      "link": "https://www.youtube.com/watch?v=I7Wo9Yc4Fzk",
+      "published_at": "2026-12-15T16:58:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I7Wo9Yc4Fzk/hqdefault.jpg"
     },
     {
       "video_id": "H2PmQhC1WiM",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=piWtHg9KbQM",
       "published_at": "2026-12-14T16:45:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/piWtHg9KbQM/hqdefault.jpg"
-    },
-    {
-      "video_id": "bnCTnhoN_2U",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers - (Live Hacking)",
-      "link": "https://www.youtube.com/watch?v=bnCTnhoN_2U",
-      "published_at": "2026-12-14T16:44:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bnCTnhoN_2U/hqdefault.jpg"
     }
   ]
 }
