@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:58:53Z",
+  "updated": "2026-12-15T23:08:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,17 +7,34 @@
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
       "viewers": 5
-    },
-    {
-      "platform": "twitch",
-      "name": "oalabslive",
-      "title": "OALABS Christmas Special 2026",
-      "link": "https://twitch.tv/oalabslive",
-      "viewers": 9
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "5ztxxwHV2Kw",
+      "channel": "Infosec WIzard",
+      "title": "OSCP in 30 Days? Plan for 90",
+      "link": "https://www.youtube.com/watch?v=5ztxxwHV2Kw",
+      "published_at": "2026-12-15T23:02:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5ztxxwHV2Kw/hqdefault.jpg"
+    },
+    {
+      "video_id": "J7LbXmJe64c",
+      "channel": "mbcrump",
+      "title": "Private GoldHEN on PS4 14.04: No Public Release Yet",
+      "link": "https://www.youtube.com/watch?v=J7LbXmJe64c",
+      "published_at": "2026-12-15T23:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/J7LbXmJe64c/hqdefault.jpg"
+    },
+    {
+      "video_id": "8Fw16xjpOvw",
+      "channel": "SecurityWeekly",
+      "title": "When Should Cryptographic Secrets Be Revealed?",
+      "link": "https://www.youtube.com/watch?v=8Fw16xjpOvw",
+      "published_at": "2026-12-15T23:00:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8Fw16xjpOvw/hqdefault.jpg"
+    },
     {
       "video_id": "tNxbgcM0Euc",
       "channel": "SecurityWeekly",
@@ -315,30 +332,6 @@
       "link": "https://www.youtube.com/watch?v=PCVzO15f20g",
       "published_at": "2026-12-14T17:04:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/PCVzO15f20g/hqdefault.jpg"
-    },
-    {
-      "video_id": "SGYNrgrmxNk",
-      "channel": "Cyber_Insecurity",
-      "title": "Your MacBook has fans. You forgot.",
-      "link": "https://www.youtube.com/watch?v=SGYNrgrmxNk",
-      "published_at": "2026-12-14T17:04:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SGYNrgrmxNk/hqdefault.jpg"
-    },
-    {
-      "video_id": "gZFpvs9tsiM",
-      "channel": "GingerHacker",
-      "title": "Show Your Problem-Solving Process in Interviews #shorts",
-      "link": "https://www.youtube.com/watch?v=gZFpvs9tsiM",
-      "published_at": "2026-12-14T17:02:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gZFpvs9tsiM/hqdefault.jpg"
-    },
-    {
-      "video_id": "xhEF2D3fWNM",
-      "channel": "gerald_auger_simplycyber",
-      "title": "I've Been to This Vendor Conference Twice. It's Not What You Think.",
-      "link": "https://www.youtube.com/watch?v=xhEF2D3fWNM",
-      "published_at": "2026-12-14T17:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xhEF2D3fWNM/hqdefault.jpg"
     }
   ]
 }
