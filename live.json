@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:28:54Z",
+  "updated": "2026-12-15T14:38:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 15's Top Cyber News NOW! - Ep 1308",
       "link": "https://www.youtube.com/watch?v=huFp7THfXwk",
-      "viewers": 261
+      "viewers": 219
     }
   ],
-  "viewers_total": 269,
+  "viewers_total": 227,
   "videos": [
+    {
+      "video_id": "s8ZJpAqMDiE",
+      "channel": "RedSiegeInfoSec",
+      "title": "You should never just prove execution",
+      "link": "https://www.youtube.com/watch?v=s8ZJpAqMDiE",
+      "published_at": "2026-12-15T14:37:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/s8ZJpAqMDiE/hqdefault.jpg"
+    },
     {
       "video_id": "7W241LSw8-Y",
       "channel": "hack_smarter",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=XDtI20FVLyQ",
       "published_at": "2026-12-13T23:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/XDtI20FVLyQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "xpzup7kX4Rw",
-      "channel": "HackerMentor",
-      "title": "Llevas 3 horas junto a Claude y esperando que salga \"session opened\" \ud83d\ude05",
-      "link": "https://www.youtube.com/watch?v=xpzup7kX4Rw",
-      "published_at": "2026-12-13T20:16:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xpzup7kX4Rw/hqdefault.jpg"
     }
   ]
 }
