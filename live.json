@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-15T22:48:53Z",
+  "updated": "2026-12-15T22:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 5
+    },
+    {
+      "platform": "twitch",
+      "name": "oalabslive",
+      "title": "OALABS Christmas Special 2026",
+      "link": "https://twitch.tv/oalabslive",
+      "viewers": 9
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "tNxbgcM0Euc",
