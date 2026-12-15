@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:38:53Z",
+  "updated": "2026-12-15T23:48:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "5ztxxwHV2Kw",
