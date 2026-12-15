@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T19:58:53Z",
+  "updated": "2026-12-15T20:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "1 hour to turn Stardew Valley to Canada with GitHub Copilot Fusion #sponsored",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 369
+      "viewers": 517
     },
     {
       "platform": "twitch",
@@ -20,11 +20,28 @@
       "name": "ChrisTitusTech",
       "title": "\ud83d\udd34 Win1Shot, Google Neon, and Windows is dying",
       "link": "https://twitch.tv/ChrisTitusTech",
-      "viewers": 216
+      "viewers": 233
     }
   ],
-  "viewers_total": 588,
+  "viewers_total": 753,
   "videos": [
+    {
+      "video_id": "0jAOqHztZs4",
+      "channel": "HaxrByte",
+      "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
+      "link": "https://www.youtube.com/watch?v=0jAOqHztZs4",
+      "published_at": "2026-12-15T20:01:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0jAOqHztZs4/hqdefault.jpg",
+      "upcoming": true
+    },
+    {
+      "video_id": "ki7YI4K5jgo",
+      "channel": "mbcrump",
+      "title": "PatchDL: Manage Official PS5 and PS4 Game Updates",
+      "link": "https://www.youtube.com/watch?v=ki7YI4K5jgo",
+      "published_at": "2026-12-15T20:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ki7YI4K5jgo/hqdefault.jpg"
+    },
     {
       "video_id": "L-qPkHqOjDw",
       "channel": "HackerMentor",
@@ -329,22 +346,6 @@
       "link": "https://www.youtube.com/watch?v=CDmnH2IOkho",
       "published_at": "2026-12-14T15:22:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CDmnH2IOkho/hqdefault.jpg"
-    },
-    {
-      "video_id": "9MCWDeDv70U",
-      "channel": "womaninredpresents",
-      "title": "Alexandre Blanc on Cybersecurity @ Ethical Hacking, Guests, and Wholesomeness",
-      "link": "https://www.youtube.com/watch?v=9MCWDeDv70U",
-      "published_at": "2026-12-14T15:11:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9MCWDeDv70U/hqdefault.jpg"
-    },
-    {
-      "video_id": "vPlVKfcP37c",
-      "channel": "SecurityWeekly",
-      "title": "AI Agents Shouldn't Keep Their Permissions",
-      "link": "https://www.youtube.com/watch?v=vPlVKfcP37c",
-      "published_at": "2026-12-14T15:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vPlVKfcP37c/hqdefault.jpg"
     }
   ]
 }
