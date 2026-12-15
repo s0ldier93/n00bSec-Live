@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T09:58:53Z",
+  "updated": "2026-12-15T10:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "d1DemcriByM",
+      "channel": "SecurityWeekly",
+      "title": "AppSec Gets Some Teeth - Erez Yalon - ASW #413",
+      "link": "https://www.youtube.com/watch?v=d1DemcriByM",
+      "published_at": "2026-12-15T10:00:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d1DemcriByM/hqdefault.jpg"
+    },
     {
       "video_id": "HEBDC5X1rKg",
       "channel": "censoredHacker",
@@ -330,15 +338,6 @@
       "link": "https://www.youtube.com/watch?v=k4dR099qI3M",
       "published_at": "2026-12-13T17:02:44+00:00",
       "thumbnail": "https://i.ytimg.com/vi/k4dR099qI3M/hqdefault.jpg"
-    },
-    {
-      "video_id": "TlsmlW7BNGk",
-      "channel": "gerald_auger_simplycyber",
-      "title": "State of Simply Cyber Q4 2026",
-      "link": "https://www.youtube.com/watch?v=TlsmlW7BNGk",
-      "published_at": "2026-12-13T17:01:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TlsmlW7BNGk/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
