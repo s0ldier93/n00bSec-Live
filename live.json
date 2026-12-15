@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T13:08:35Z",
+  "updated": "2026-12-15T13:18:55Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 15's Top Cyber News NOW! - Ep 1308",
       "link": "https://www.youtube.com/watch?v=huFp7THfXwk",
-      "viewers": 177
+      "viewers": 294
     }
   ],
-  "viewers_total": 185,
+  "viewers_total": 303,
   "videos": [
     {
       "video_id": "9YNfKZk-Ehk",
