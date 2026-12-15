@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-15T23:18:54Z",
+  "updated": "2026-12-15T23:28:53Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BrakeSec",
+      "title": "Mediatek router vuln, banks sharing data with Media companies, 13 minutes to compromise an ISPs servers, and SOCVEL!",
+      "link": "https://twitch.tv/BrakeSec",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 5
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "5ztxxwHV2Kw",
