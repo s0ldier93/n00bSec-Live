@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-15T14:58:53Z",
+  "updated": "2026-12-15T15:18:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 8
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "O5HtrJAIhqI",
+      "channel": "SecurityWeekly",
+      "title": "The Human-in-the-Loop Lie",
+      "link": "https://www.youtube.com/watch?v=O5HtrJAIhqI",
+      "published_at": "2026-12-15T15:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O5HtrJAIhqI/hqdefault.jpg"
+    },
     {
       "video_id": "s8ZJpAqMDiE",
       "channel": "RedSiegeInfoSec",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=OOrBvniJQNE",
       "published_at": "2026-12-14T00:20:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OOrBvniJQNE/hqdefault.jpg"
-    },
-    {
-      "video_id": "XDtI20FVLyQ",
-      "channel": "mbcrump",
-      "title": "How to Create PS5 Game Folders With nexHEN",
-      "link": "https://www.youtube.com/watch?v=XDtI20FVLyQ",
-      "published_at": "2026-12-13T23:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XDtI20FVLyQ/hqdefault.jpg"
     }
   ]
 }
