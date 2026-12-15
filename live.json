@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:48:55Z",
+  "updated": "2026-12-15T12:58:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "9YNfKZk-Ehk",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Jobs: Experience vs. Degrees and Certifications #shorts",
+      "link": "https://www.youtube.com/watch?v=9YNfKZk-Ehk",
+      "published_at": "2026-12-15T12:56:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9YNfKZk-Ehk/hqdefault.jpg"
+    },
     {
       "video_id": "apes1yn-p_Y",
       "channel": "TheShyHat",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=jEPeId1hfSA",
       "published_at": "2026-12-13T19:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jEPeId1hfSA/hqdefault.jpg"
-    },
-    {
-      "video_id": "Cmv7n_e84Pc",
-      "channel": "womaninredpresents",
-      "title": "Mishaal Khan the Demo of the OSINT Expert @ Ethical Hacking, Guests and Wholesomeness Podcast",
-      "link": "https://www.youtube.com/watch?v=Cmv7n_e84Pc",
-      "published_at": "2026-12-13T17:58:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Cmv7n_e84Pc/hqdefault.jpg"
     }
   ]
 }
