@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:38:53Z",
+  "updated": "2026-12-15T17:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "panekopanko",
       "title": "Larping as inuyasha",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 27
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "6c6xxr9H7zw",
