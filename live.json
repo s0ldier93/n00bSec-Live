@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T18:58:53Z",
+  "updated": "2026-12-15T19:08:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -16,8 +16,16 @@
       "viewers": 209
     }
   ],
-  "viewers_total": 214,
+  "viewers_total": 213,
   "videos": [
+    {
+      "video_id": "MJaGOItaqYA",
+      "channel": "mbcrump",
+      "title": "Retro Emulators Inside GTA VI: Digamma 0.3.4",
+      "link": "https://www.youtube.com/watch?v=MJaGOItaqYA",
+      "published_at": "2026-12-15T19:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MJaGOItaqYA/hqdefault.jpg"
+    },
     {
       "video_id": "ModIo1c61ao",
       "channel": "ElPinguinoDeMario",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
       "published_at": "2026-12-14T14:14:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HxTdfj8IDU0/hqdefault.jpg"
-    },
-    {
-      "video_id": "SdQw__yalaw",
-      "channel": "NahamSec",
-      "title": "I Hacked an AI Code Sandbox (Claude vs DeepSeek)",
-      "link": "https://www.youtube.com/watch?v=SdQw__yalaw",
-      "published_at": "2026-12-14T13:45:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SdQw__yalaw/hqdefault.jpg"
     }
   ]
 }
