@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-15T17:28:54Z",
+  "updated": "2026-12-15T17:38:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Larping as inuyasha",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 29
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 33,
   "videos": [
     {
       "video_id": "6c6xxr9H7zw",
