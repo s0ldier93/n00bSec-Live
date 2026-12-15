@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:58:54Z",
+  "updated": "2026-12-15T16:08:55Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,13 +11,37 @@
     {
       "platform": "twitch",
       "name": "panekopanko",
-      "title": "Making Low Poly VTubers While Yapping With You",
+      "title": "Larping as your sleep paralysis demon",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 11
+      "viewers": 15
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 22,
   "videos": [
+    {
+      "video_id": "XNbnzHBg6bo",
+      "channel": "LuNiZz",
+      "title": "Abi ben, Claude Yerine Niye GPT Kullan\u0131yorum?",
+      "link": "https://www.youtube.com/watch?v=XNbnzHBg6bo",
+      "published_at": "2026-12-15T16:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XNbnzHBg6bo/hqdefault.jpg"
+    },
+    {
+      "video_id": "wyrMq6kj_sU",
+      "channel": "HaxrByte",
+      "title": "PENTESTER EXPLAINS: How to Learn Pentesting From Scratch in 2027",
+      "link": "https://www.youtube.com/watch?v=wyrMq6kj_sU",
+      "published_at": "2026-12-15T16:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/wyrMq6kj_sU/hqdefault.jpg"
+    },
+    {
+      "video_id": "P7KYfj0R864",
+      "channel": "Khaos_Farbauti",
+      "title": "Qu'est-ce qui est \"Moi' ?",
+      "link": "https://www.youtube.com/watch?v=P7KYfj0R864",
+      "published_at": "2026-12-15T15:55:55+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/P7KYfj0R864/hqdefault.jpg"
+    },
     {
       "video_id": "rPnCfNkWUgw",
       "channel": "TheLaluka",
@@ -314,30 +338,6 @@
       "link": "https://www.youtube.com/watch?v=pHWWq0DLKBc",
       "published_at": "2026-12-14T11:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pHWWq0DLKBc/hqdefault.jpg"
-    },
-    {
-      "video_id": "wEst4YHd7Cc",
-      "channel": "jarnobaselier",
-      "title": "I Used AI to Reverse Engineer Malware... This Tool Is INSANE! (AIDebug)",
-      "link": "https://www.youtube.com/watch?v=wEst4YHd7Cc",
-      "published_at": "2026-12-14T10:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wEst4YHd7Cc/hqdefault.jpg"
-    },
-    {
-      "video_id": "CUMk552xEVQ",
-      "channel": "SecurityWeekly",
-      "title": "Why agentic security must target the harness, security team size, and the news - ESW #489",
-      "link": "https://www.youtube.com/watch?v=CUMk552xEVQ",
-      "published_at": "2026-12-14T10:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CUMk552xEVQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "wQygFoL53kI",
-      "channel": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://www.youtube.com/watch?v=wQygFoL53kI",
-      "published_at": "2026-12-14T02:11:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wQygFoL53kI/hqdefault.jpg"
     }
   ]
 }
