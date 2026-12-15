@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T19:28:54Z",
+  "updated": "2026-12-15T19:38:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "1 hour to turn Stardew Valley to Canada with GitHub Copilot Fusion #sponsored",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 139
+      "viewers": 280
     },
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "ChrisTitusTech",
       "title": "\ud83d\udd34 Win1Shot, Google Neon, and Windows is dying",
       "link": "https://twitch.tv/ChrisTitusTech",
-      "viewers": 205
+      "viewers": 229
     }
   ],
-  "viewers_total": 349,
+  "viewers_total": 514,
   "videos": [
+    {
+      "video_id": "L-qPkHqOjDw",
+      "channel": "HackerMentor",
+      "title": "POV: eres hacker en 2026 y la IA encuentra los fallos antes que t\u00fa \ud83e\udd16 #shorts",
+      "link": "https://www.youtube.com/watch?v=L-qPkHqOjDw",
+      "published_at": "2026-12-15T19:16:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/L-qPkHqOjDw/hqdefault.jpg"
+    },
     {
       "video_id": "MJaGOItaqYA",
       "channel": "mbcrump",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=vPlVKfcP37c",
       "published_at": "2026-12-14T15:00:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vPlVKfcP37c/hqdefault.jpg"
-    },
-    {
-      "video_id": "HxTdfj8IDU0",
-      "channel": "Cyber_Insecurity",
-      "title": "DeepSeek, Open Weights, Cyber & Paranoia - Welcome to Monday",
-      "link": "https://www.youtube.com/watch?v=HxTdfj8IDU0",
-      "published_at": "2026-12-14T14:14:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HxTdfj8IDU0/hqdefault.jpg"
     }
   ]
 }
