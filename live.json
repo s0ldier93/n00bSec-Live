@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-15T15:38:53Z",
+  "updated": "2026-12-15T15:48:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 8
+    },
+    {
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "Making Low Poly VTubers While Yapping With You",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 0
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "rPnCfNkWUgw",
