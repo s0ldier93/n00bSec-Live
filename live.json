@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-15T21:58:53Z",
+  "updated": "2026-12-15T22:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 7,
   "videos": [
+    {
+      "video_id": "tNxbgcM0Euc",
+      "channel": "SecurityWeekly",
+      "title": "AI, Ernie Ford, UN, Hashicorp, CGI, Mailbird, Skydive, NemesIIS, and Aaran Leyland - SWN #642",
+      "link": "https://www.youtube.com/watch?v=tNxbgcM0Euc",
+      "published_at": "2026-12-15T22:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tNxbgcM0Euc/hqdefault.jpg"
+    },
     {
       "video_id": "1zBb7SGR5NE",
       "channel": "mbcrump",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=xhEF2D3fWNM",
       "published_at": "2026-12-14T17:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xhEF2D3fWNM/hqdefault.jpg"
-    },
-    {
-      "video_id": "piWtHg9KbQM",
-      "channel": "Critical_Thinking",
-      "title": "Forbidden? The API disagrees...",
-      "link": "https://www.youtube.com/watch?v=piWtHg9KbQM",
-      "published_at": "2026-12-14T16:45:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/piWtHg9KbQM/hqdefault.jpg"
     }
   ]
 }
