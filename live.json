@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-15T06:38:54Z",
+  "updated": "2026-12-15T06:48:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 22
+      "viewers": 23
     },
     {
       "platform": "youtube",
@@ -16,7 +16,7 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 30,
   "videos": [
     {
       "video_id": "x0_pSXaIJSk",
