@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-15T16:38:53Z",
+  "updated": "2026-12-15T16:48:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "Larping as austin powers",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 19
+      "viewers": 22
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 27,
   "videos": [
+    {
+      "video_id": "H2PmQhC1WiM",
+      "channel": "Critical_Thinking",
+      "title": "Do not overlook CSS bugs",
+      "link": "https://www.youtube.com/watch?v=H2PmQhC1WiM",
+      "published_at": "2026-12-15T16:30:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2PmQhC1WiM/hqdefault.jpg"
+    },
     {
       "video_id": "SektfpO4zms",
       "channel": "TheGoodHackerTV",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=-TIOLc6zyRA",
       "published_at": "2026-12-14T12:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-TIOLc6zyRA/hqdefault.jpg"
-    },
-    {
-      "video_id": "GO1qqX5qPwM",
-      "channel": "womaninredpresents",
-      "title": "Travis Weathers on Physical Penetration Testing @ Ethical Hacking, Guests and Wholesomeness Podcast",
-      "link": "https://www.youtube.com/watch?v=GO1qqX5qPwM",
-      "published_at": "2026-12-14T11:08:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/GO1qqX5qPwM/hqdefault.jpg"
     }
   ]
 }
