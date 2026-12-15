@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T19:18:53Z",
+  "updated": "2026-12-15T19:28:54Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "bashbunni",
+      "title": "1 hour to turn Stardew Valley to Canada with GitHub Copilot Fusion #sponsored",
+      "link": "https://twitch.tv/bashbunni",
+      "viewers": 139
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -13,10 +20,10 @@
       "name": "ChrisTitusTech",
       "title": "\ud83d\udd34 Win1Shot, Google Neon, and Windows is dying",
       "link": "https://twitch.tv/ChrisTitusTech",
-      "viewers": 225
+      "viewers": 205
     }
   ],
-  "viewers_total": 230,
+  "viewers_total": 349,
   "videos": [
     {
       "video_id": "MJaGOItaqYA",
