@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:58:53Z",
+  "updated": "2026-12-15T09:08:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 6: hLLM Alone| TryHackMe",
       "link": "https://www.youtube.com/watch?v=HEBDC5X1rKg",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "HEBDC5X1rKg",
