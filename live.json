@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T00:28:53Z",
+  "updated": "2026-12-15T00:38:52Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "chiefgyk3d",
+      "title": "PC Migration Prep | Dumb AI Bills SAFE AI & TRACE Acts|Cybersecurity,Rants,&Gaming on Linux|12-14-26",
+      "link": "https://twitch.tv/chiefgyk3d",
+      "viewers": 12
+    },
     {
       "platform": "twitch",
       "name": "goproslowyo",
@@ -9,8 +16,16 @@
       "viewers": 17
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 29,
   "videos": [
+    {
+      "video_id": "EgkwWpKDEZE",
+      "channel": "HackerMentor",
+      "title": "\u00bfTu WiFi est\u00e1 en un mapa p\u00fablico? As\u00ed lo revisas en WiGLE #shorts #ciberseguridad",
+      "link": "https://www.youtube.com/watch?v=EgkwWpKDEZE",
+      "published_at": "2026-12-15T00:27:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EgkwWpKDEZE/hqdefault.jpg"
+    },
     {
       "video_id": "ke7Y3vjUw8s",
       "channel": "mbcrump",
@@ -324,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=sEHU5QQA-cc",
       "published_at": "2026-12-13T17:00:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sEHU5QQA-cc/hqdefault.jpg"
-    },
-    {
-      "video_id": "_7fcZ1qVQxQ",
-      "channel": "TheLaluka",
-      "title": "Why Does Chromium Reuse the Old Malicious Worker? #shorts",
-      "link": "https://www.youtube.com/watch?v=_7fcZ1qVQxQ",
-      "published_at": "2026-12-13T15:22:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_7fcZ1qVQxQ/hqdefault.jpg"
     }
   ]
 }
