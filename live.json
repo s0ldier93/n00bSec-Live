@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-15T03:08:53Z",
+  "updated": "2026-12-15T03:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "PC Migration Prep | Dumb AI Bills SAFE AI & TRACE Acts|Cybersecurity,Rants,&Gaming on Linux|12-14-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 22
+      "viewers": 25
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
       "link": "https://www.youtube.com/watch?v=xqKADlq55ls",
-      "viewers": 7
+      "viewers": 6
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 36,
   "videos": [
     {
       "video_id": "x0_pSXaIJSk",
