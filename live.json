@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:18:53Z",
+  "updated": "2026-12-16T17:28:55Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,31 +20,31 @@
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 19
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://twitch.tv/thecybermentor",
-      "viewers": 10
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 36
+      "viewers": 39
     },
     {
       "platform": "youtube",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
-      "viewers": 61
+      "viewers": 56
     }
   ],
-  "viewers_total": 137,
+  "viewers_total": 135,
   "videos": [
     {
       "video_id": "t3sfSbvRuQE",
@@ -53,6 +53,14 @@
       "link": "https://www.youtube.com/watch?v=t3sfSbvRuQE",
       "published_at": "2026-12-16T17:05:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/t3sfSbvRuQE/hqdefault.jpg"
+    },
+    {
+      "video_id": "3qHNhxZPB_Y",
+      "channel": "thecybermentor",
+      "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
+      "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
+      "published_at": "2026-12-16T17:01:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3qHNhxZPB_Y/hqdefault.jpg"
     },
     {
       "video_id": "5hbFnFjMyNI",
@@ -359,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=rPnCfNkWUgw",
       "published_at": "2026-12-15T15:22:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rPnCfNkWUgw/hqdefault.jpg"
-    },
-    {
-      "video_id": "O5HtrJAIhqI",
-      "channel": "SecurityWeekly",
-      "title": "The Human-in-the-Loop Lie",
-      "link": "https://www.youtube.com/watch?v=O5HtrJAIhqI",
-      "published_at": "2026-12-15T15:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O5HtrJAIhqI/hqdefault.jpg"
     }
   ]
 }
