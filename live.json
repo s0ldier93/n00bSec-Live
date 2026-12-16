@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:38:32Z",
+  "updated": "2026-12-16T16:48:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,18 +20,34 @@
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 15
+      "viewers": 16
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 14
+      "viewers": 23
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 47,
   "videos": [
+    {
+      "video_id": "Rxspk432hWI",
+      "channel": "TheGoodHackerTV",
+      "title": "Claude ILIMITADO (10.000 MILLONES de Tokens GRATIS)",
+      "link": "https://www.youtube.com/watch?v=Rxspk432hWI",
+      "published_at": "2026-12-16T16:45:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Rxspk432hWI/hqdefault.jpg"
+    },
+    {
+      "video_id": "15MdCc-m720",
+      "channel": "Critical_Thinking",
+      "title": "From BLIND to full disclosure",
+      "link": "https://www.youtube.com/watch?v=15MdCc-m720",
+      "published_at": "2026-12-16T16:30:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/15MdCc-m720/hqdefault.jpg"
+    },
     {
       "video_id": "tfUlbwMyqh4",
       "channel": "TheLaluka",
@@ -337,22 +353,6 @@
       "link": "https://www.youtube.com/watch?v=9YNfKZk-Ehk",
       "published_at": "2026-12-15T12:56:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9YNfKZk-Ehk/hqdefault.jpg"
-    },
-    {
-      "video_id": "apes1yn-p_Y",
-      "channel": "TheShyHat",
-      "title": "HOLIDAY HACKING & CODING LIVE! TryHackMe + Android Development",
-      "link": "https://www.youtube.com/watch?v=apes1yn-p_Y",
-      "published_at": "2026-12-15T12:02:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/apes1yn-p_Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "d1DemcriByM",
-      "channel": "SecurityWeekly",
-      "title": "AppSec Gets Some Teeth - Erez Yalon - ASW #413",
-      "link": "https://www.youtube.com/watch?v=d1DemcriByM",
-      "published_at": "2026-12-15T10:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/d1DemcriByM/hqdefault.jpg"
     }
   ]
 }
