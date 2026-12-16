@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-16T21:58:52Z",
+  "updated": "2026-12-16T22:08:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 4
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "WLxwnjtayuQ",
+      "channel": "mbcrump",
+      "title": "PlayStation Homebrew News (PS4 14.04 Jailbreak, Updated GoldHEN & PS4/5 Firmware Updates)",
+      "link": "https://www.youtube.com/watch?v=WLxwnjtayuQ",
+      "published_at": "2026-12-16T22:00:56+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WLxwnjtayuQ/hqdefault.jpg"
+    },
     {
       "video_id": "MUaiY9ht7KU",
       "channel": "ProfitzTV",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=I7Wo9Yc4Fzk",
       "published_at": "2026-12-15T16:58:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/I7Wo9Yc4Fzk/hqdefault.jpg"
-    },
-    {
-      "video_id": "H2PmQhC1WiM",
-      "channel": "Critical_Thinking",
-      "title": "Do not overlook CSS bugs",
-      "link": "https://www.youtube.com/watch?v=H2PmQhC1WiM",
-      "published_at": "2026-12-15T16:30:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/H2PmQhC1WiM/hqdefault.jpg"
     }
   ]
 }
