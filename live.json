@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T13:08:32Z",
+  "updated": "2026-12-16T13:18:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 16's Top Cyber News NOW! - Ep 1309",
       "link": "https://www.youtube.com/watch?v=OW6Wk4dua2Y",
-      "viewers": 184
+      "viewers": 287
     }
   ],
-  "viewers_total": 190,
+  "viewers_total": 294,
   "videos": [
     {
       "video_id": "bQNbYDKyYC0",
