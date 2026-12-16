@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T23:08:52Z",
+  "updated": "2026-12-16T23:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Jazz world tour",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "WLxwnjtayuQ",
