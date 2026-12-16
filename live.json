@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T17:38:53Z",
+  "updated": "2026-12-16T17:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 16
+      "viewers": 18
     },
     {
       "platform": "twitch",
@@ -34,17 +34,17 @@
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 43
+      "viewers": 42
     },
     {
       "platform": "youtube",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
-      "viewers": 58
+      "viewers": 56
     }
   ],
-  "viewers_total": 145,
+  "viewers_total": 144,
   "videos": [
     {
       "video_id": "pmAtlrU0xJo",
