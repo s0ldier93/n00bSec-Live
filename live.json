@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:58:52Z",
+  "updated": "2026-12-16T10:18:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "IOyveigRhRk",
+      "channel": "SecurityWeekly",
+      "title": "Zero Trust AI Control as Quantum and Automated AI Response Takes All the Headlines - R... - BSW #478",
+      "link": "https://www.youtube.com/watch?v=IOyveigRhRk",
+      "published_at": "2026-12-16T10:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IOyveigRhRk/hqdefault.jpg"
+    },
     {
       "video_id": "9WXD_M7wMqo",
       "channel": "censoredHacker",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=FUuucMfCXPI",
       "published_at": "2026-12-14T20:38:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FUuucMfCXPI/hqdefault.jpg"
-    },
-    {
-      "video_id": "OE1mgIi8ieY",
-      "channel": "SecurityWeekly",
-      "title": "Meet the AI Vulnerability Engineer",
-      "link": "https://www.youtube.com/watch?v=OE1mgIi8ieY",
-      "published_at": "2026-12-14T20:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OE1mgIi8ieY/hqdefault.jpg"
     }
   ]
 }
