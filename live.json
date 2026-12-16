@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:58:53Z",
+  "updated": "2026-12-16T08:08:23Z",
   "streams": [
     {
       "platform": "twitch",
@@ -14,17 +14,18 @@
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 6
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=9WXD_M7wMqo",
-      "viewers": 1
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 15,
   "videos": [
+    {
+      "video_id": "9WXD_M7wMqo",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
+      "link": "https://www.youtube.com/watch?v=9WXD_M7wMqo",
+      "published_at": "2026-12-16T06:42:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9WXD_M7wMqo/hqdefault.jpg"
+    },
     {
       "video_id": "CMsoz4eRG24",
       "channel": "hack_smarter",
@@ -337,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=OE1mgIi8ieY",
       "published_at": "2026-12-14T20:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OE1mgIi8ieY/hqdefault.jpg"
-    },
-    {
-      "video_id": "hXyY194uziE",
-      "channel": "mbcrump",
-      "title": "nexHEN 1.10: PS5 Folders and Crash Fixes",
-      "link": "https://www.youtube.com/watch?v=hXyY194uziE",
-      "published_at": "2026-12-14T20:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hXyY194uziE/hqdefault.jpg"
     }
   ]
 }
