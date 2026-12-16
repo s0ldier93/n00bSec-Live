@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T04:08:53Z",
+  "updated": "2026-12-16T04:18:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 21
+      "viewers": 24
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "CMsoz4eRG24",
