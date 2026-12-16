@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:28:55Z",
+  "updated": "2026-12-16T17:38:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,32 +20,40 @@
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 17
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://twitch.tv/thecybermentor",
-      "viewers": 12
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 39
+      "viewers": 43
     },
     {
       "platform": "youtube",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
-      "viewers": 56
+      "viewers": 58
     }
   ],
-  "viewers_total": 135,
+  "viewers_total": 145,
   "videos": [
+    {
+      "video_id": "pmAtlrU0xJo",
+      "channel": "HaxrByte",
+      "title": "Two Hackers. One Big Difference.",
+      "link": "https://www.youtube.com/watch?v=pmAtlrU0xJo",
+      "published_at": "2026-12-16T17:30:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pmAtlrU0xJo/hqdefault.jpg"
+    },
     {
       "video_id": "t3sfSbvRuQE",
       "channel": "Cyber_Insecurity",
@@ -359,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=P7KYfj0R864",
       "published_at": "2026-12-15T15:55:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/P7KYfj0R864/hqdefault.jpg"
-    },
-    {
-      "video_id": "rPnCfNkWUgw",
-      "channel": "TheLaluka",
-      "title": "No New Privileges. Still a Problem? #shorts",
-      "link": "https://www.youtube.com/watch?v=rPnCfNkWUgw",
-      "published_at": "2026-12-15T15:22:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rPnCfNkWUgw/hqdefault.jpg"
     }
   ]
 }
