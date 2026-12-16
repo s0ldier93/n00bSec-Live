@@ -1,16 +1,33 @@
 {
-  "updated": "2026-12-16T15:18:54Z",
+  "updated": "2026-12-16T15:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 9
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "tfUlbwMyqh4",
+      "channel": "TheLaluka",
+      "title": "Can an Extension Read Your AI Chats? #shorts",
+      "link": "https://www.youtube.com/watch?v=tfUlbwMyqh4",
+      "published_at": "2026-12-16T15:22:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tfUlbwMyqh4/hqdefault.jpg"
+    },
+    {
+      "video_id": "pvUb7BT7whs",
+      "channel": "Infosec WIzard",
+      "title": "1.  LangGraph + LangChain | Building an AI Job Board (Live)",
+      "link": "https://www.youtube.com/watch?v=pvUb7BT7whs",
+      "published_at": "2026-12-16T15:18:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pvUb7BT7whs/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "gqMb4cDBjSo",
       "channel": "SecurityWeekly",
@@ -315,22 +332,6 @@
       "link": "https://www.youtube.com/watch?v=d1DemcriByM",
       "published_at": "2026-12-15T10:00:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/d1DemcriByM/hqdefault.jpg"
-    },
-    {
-      "video_id": "HEBDC5X1rKg",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 6: hLLM Alone| TryHackMe",
-      "link": "https://www.youtube.com/watch?v=HEBDC5X1rKg",
-      "published_at": "2026-12-15T07:32:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HEBDC5X1rKg/hqdefault.jpg"
-    },
-    {
-      "video_id": "x0_pSXaIJSk",
-      "channel": "mbcrump",
-      "title": "Windows 11 on PS5: PSWloader and Its Requirements",
-      "link": "https://www.youtube.com/watch?v=x0_pSXaIJSk",
-      "published_at": "2026-12-15T02:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/x0_pSXaIJSk/hqdefault.jpg"
     }
   ]
 }
