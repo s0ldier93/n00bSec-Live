@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-16T02:08:17Z",
+  "updated": "2026-12-16T02:18:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 21
+      "viewers": 15
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 4
+      "viewers": 11
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
       "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
-      "viewers": 25
+      "viewers": 30
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 56,
   "videos": [
     {
       "video_id": "2l3INrep1sM",
@@ -32,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
       "published_at": "2026-12-16T02:01:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2l3INrep1sM/hqdefault.jpg"
+    },
+    {
+      "video_id": "eh6COTLL6F0",
+      "channel": "mbcrump",
+      "title": "PS4 6.xx Exploit Progress: Why noBD Owners Care",
+      "link": "https://www.youtube.com/watch?v=eh6COTLL6F0",
+      "published_at": "2026-12-16T02:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eh6COTLL6F0/hqdefault.jpg"
     },
     {
       "video_id": "hUTWb6eD1vM",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=NebhoS6PArc",
       "published_at": "2026-12-14T19:00:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NebhoS6PArc/hqdefault.jpg"
-    },
-    {
-      "video_id": "AFCkfNi4eHQ",
-      "channel": "JohnHammond010",
-      "title": "Malware Packaging Explained",
-      "link": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
-      "published_at": "2026-12-14T18:55:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg"
     }
   ]
 }
