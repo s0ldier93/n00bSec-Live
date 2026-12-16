@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-16T13:38:53Z",
+  "updated": "2026-12-16T13:48:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 16's Top Cyber News NOW! - Ep 1309",
       "link": "https://www.youtube.com/watch?v=OW6Wk4dua2Y",
-      "viewers": 385
+      "viewers": 388
     }
   ],
-  "viewers_total": 392,
+  "viewers_total": 394,
   "videos": [
+    {
+      "video_id": "1Wr-ofTIT8s",
+      "channel": "JohnHammond010",
+      "title": "NemesIIS added to CISA KEV live on stream",
+      "link": "https://www.youtube.com/watch?v=1Wr-ofTIT8s",
+      "published_at": "2026-12-16T13:42:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1Wr-ofTIT8s/hqdefault.jpg"
+    },
     {
       "video_id": "bQNbYDKyYC0",
       "channel": "GingerHacker",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=ke7Y3vjUw8s",
       "published_at": "2026-12-14T23:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ke7Y3vjUw8s/hqdefault.jpg"
-    },
-    {
-      "video_id": "8Vlbg88WcR8",
-      "channel": "pebl3",
-      "title": "He made two cash machines pour out money on stage, without a card.",
-      "link": "https://www.youtube.com/watch?v=8Vlbg88WcR8",
-      "published_at": "2026-12-14T22:03:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8Vlbg88WcR8/hqdefault.jpg"
     }
   ]
 }
