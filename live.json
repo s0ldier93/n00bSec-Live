@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T00:48:53Z",
+  "updated": "2026-12-16T00:58:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "Mediatek router vuln, banks sharing data with Media companies, 13 minutes to compromise an ISPs servers, and SOCVEL!",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
+      "viewers": 15
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "hUTWb6eD1vM",
