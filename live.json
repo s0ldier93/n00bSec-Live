@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:08:31Z",
+  "updated": "2026-12-16T17:18:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,39 +13,55 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 16
+      "viewers": 19
     },
     {
       "platform": "twitch",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://twitch.tv/thecybermentor",
-      "viewers": 7
+      "viewers": 10
     },
     {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 31
+      "viewers": 36
     },
     {
       "platform": "youtube",
       "name": "thecybermentor",
       "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
       "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
-      "viewers": 39
+      "viewers": 61
     }
   ],
-  "viewers_total": 103,
+  "viewers_total": 137,
   "videos": [
+    {
+      "video_id": "t3sfSbvRuQE",
+      "channel": "Cyber_Insecurity",
+      "title": "Why do we expect AI to make zero mistakes?",
+      "link": "https://www.youtube.com/watch?v=t3sfSbvRuQE",
+      "published_at": "2026-12-16T17:05:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/t3sfSbvRuQE/hqdefault.jpg"
+    },
+    {
+      "video_id": "5hbFnFjMyNI",
+      "channel": "mbcrump",
+      "title": "PS5 and PS4 Game Roundup: Incantation, GODBREAKERS and More",
+      "link": "https://www.youtube.com/watch?v=5hbFnFjMyNI",
+      "published_at": "2026-12-16T17:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5hbFnFjMyNI/hqdefault.jpg"
+    },
     {
       "video_id": "O7zWMJ9A6LE",
       "channel": "Infosec WIzard",
@@ -351,22 +367,6 @@
       "link": "https://www.youtube.com/watch?v=O5HtrJAIhqI",
       "published_at": "2026-12-15T15:00:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/O5HtrJAIhqI/hqdefault.jpg"
-    },
-    {
-      "video_id": "s8ZJpAqMDiE",
-      "channel": "RedSiegeInfoSec",
-      "title": "You should never just prove execution",
-      "link": "https://www.youtube.com/watch?v=s8ZJpAqMDiE",
-      "published_at": "2026-12-15T14:37:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/s8ZJpAqMDiE/hqdefault.jpg"
-    },
-    {
-      "video_id": "7W241LSw8-Y",
-      "channel": "hack_smarter",
-      "title": "Embedded // Web App Hacking",
-      "link": "https://www.youtube.com/watch?v=7W241LSw8-Y",
-      "published_at": "2026-12-15T13:18:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7W241LSw8-Y/hqdefault.jpg"
     }
   ]
 }
