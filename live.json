@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T21:38:52Z",
+  "updated": "2026-12-16T21:48:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 7
+      "viewers": 5
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "MUaiY9ht7KU",
