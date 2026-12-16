@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:48:55Z",
+  "updated": "2026-12-16T13:08:32Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,10 +7,25 @@
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
       "viewers": 6
+    },
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 16's Top Cyber News NOW! - Ep 1309",
+      "link": "https://www.youtube.com/watch?v=OW6Wk4dua2Y",
+      "viewers": 184
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 190,
   "videos": [
+    {
+      "video_id": "bQNbYDKyYC0",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Networking: Turn Meetups Into Career Opportunities #shorts",
+      "link": "https://www.youtube.com/watch?v=bQNbYDKyYC0",
+      "published_at": "2026-12-16T13:04:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bQNbYDKyYC0/hqdefault.jpg"
+    },
     {
       "video_id": "MQV1oOWaRbE",
       "channel": "TheShyHat",
@@ -323,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=8Vlbg88WcR8",
       "published_at": "2026-12-14T22:03:52+00:00",
       "thumbnail": "https://i.ytimg.com/vi/8Vlbg88WcR8/hqdefault.jpg"
-    },
-    {
-      "video_id": "ecG96_X8Bx4",
-      "channel": "mbcrump",
-      "title": "OnionHEN beta7: File Management on PS5",
-      "link": "https://www.youtube.com/watch?v=ecG96_X8Bx4",
-      "published_at": "2026-12-14T21:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ecG96_X8Bx4/hqdefault.jpg"
     }
   ]
 }
