@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:38:53Z",
+  "updated": "2026-12-16T06:48:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,9 +7,16 @@
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 9
+    },
+    {
+      "platform": "youtube",
+      "name": "censoredHacker",
+      "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
+      "link": "https://www.youtube.com/watch?v=9WXD_M7wMqo",
+      "viewers": 1
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "CMsoz4eRG24",
