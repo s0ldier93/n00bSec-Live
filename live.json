@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16T16:58:53Z",
+  "updated": "2026-12-16T17:08:31Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -23,15 +23,37 @@
       "viewers": 16
     },
     {
+      "platform": "twitch",
+      "name": "thecybermentor",
+      "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
+      "link": "https://twitch.tv/thecybermentor",
+      "viewers": 7
+    },
+    {
       "platform": "youtube",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 30
+      "viewers": 31
+    },
+    {
+      "platform": "youtube",
+      "name": "thecybermentor",
+      "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
+      "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
+      "viewers": 39
     }
   ],
-  "viewers_total": 53,
+  "viewers_total": 103,
   "videos": [
+    {
+      "video_id": "O7zWMJ9A6LE",
+      "channel": "Infosec WIzard",
+      "title": "Catching a PHP Reverse Shell",
+      "link": "https://www.youtube.com/watch?v=O7zWMJ9A6LE",
+      "published_at": "2026-12-16T16:57:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O7zWMJ9A6LE/hqdefault.jpg"
+    },
     {
       "video_id": "Rxspk432hWI",
       "channel": "TheGoodHackerTV",
@@ -345,14 +367,6 @@
       "link": "https://www.youtube.com/watch?v=7W241LSw8-Y",
       "published_at": "2026-12-15T13:18:41+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7W241LSw8-Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "9YNfKZk-Ehk",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Jobs: Experience vs. Degrees and Certifications #shorts",
-      "link": "https://www.youtube.com/watch?v=9YNfKZk-Ehk",
-      "published_at": "2026-12-15T12:56:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9YNfKZk-Ehk/hqdefault.jpg"
     }
   ]
 }
