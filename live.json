@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-16T16:18:54Z",
+  "updated": "2026-12-16T16:28:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 8
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 12
+      "viewers": 10
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "tfUlbwMyqh4",
