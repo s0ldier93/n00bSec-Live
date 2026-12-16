@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:58:53Z",
+  "updated": "2026-12-16T12:08:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "MQV1oOWaRbE",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 12 - Race Conditions - Last Cookie Standing",
+      "link": "https://www.youtube.com/watch?v=MQV1oOWaRbE",
+      "published_at": "2026-12-16T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MQV1oOWaRbE/hqdefault.jpg"
+    },
     {
       "video_id": "IOyveigRhRk",
       "channel": "SecurityWeekly",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=ecG96_X8Bx4",
       "published_at": "2026-12-14T21:00:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ecG96_X8Bx4/hqdefault.jpg"
-    },
-    {
-      "video_id": "FUuucMfCXPI",
-      "channel": "hack_smarter",
-      "title": "[Day 12] - Hack Smarter Christmas! (Millennium)",
-      "link": "https://www.youtube.com/watch?v=FUuucMfCXPI",
-      "published_at": "2026-12-14T20:38:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FUuucMfCXPI/hqdefault.jpg"
     }
   ]
 }
