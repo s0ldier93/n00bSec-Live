@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-16T18:08:52Z",
+  "updated": "2026-12-16T18:18:28Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "antisyphon",
-      "title": "Develop an Investigative Mindset w/ Patterson Cake",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 8
-    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
@@ -20,18 +13,19 @@
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 21
-    },
-    {
-      "platform": "youtube",
-      "name": "antisyphon",
-      "title": "Develop an Investigative Mindset w/ Patterson Cake",
-      "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 36
+      "viewers": 20
     }
   ],
-  "viewers_total": 72,
+  "viewers_total": 27,
   "videos": [
+    {
+      "video_id": "0d5HxEVFH8w",
+      "channel": "SecurityWeekly",
+      "title": "The Patch Wasn't Fast Enough",
+      "link": "https://www.youtube.com/watch?v=0d5HxEVFH8w",
+      "published_at": "2026-12-16T18:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0d5HxEVFH8w/hqdefault.jpg"
+    },
     {
       "video_id": "pmAtlrU0xJo",
       "channel": "HaxrByte",
@@ -345,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=wyrMq6kj_sU",
       "published_at": "2026-12-15T16:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/wyrMq6kj_sU/hqdefault.jpg"
-    },
-    {
-      "video_id": "P7KYfj0R864",
-      "channel": "Khaos_Farbauti",
-      "title": "Qu'est-ce qui est \"Moi' ?",
-      "link": "https://www.youtube.com/watch?v=P7KYfj0R864",
-      "published_at": "2026-12-15T15:55:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/P7KYfj0R864/hqdefault.jpg"
     }
   ]
 }
