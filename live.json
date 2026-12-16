@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-16T03:58:18Z",
+  "updated": "2026-12-16T04:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 26
+      "viewers": 21
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 23,
   "videos": [
+    {
+      "video_id": "CMsoz4eRG24",
+      "channel": "hack_smarter",
+      "title": "Staged // Windows Hacking",
+      "link": "https://www.youtube.com/watch?v=CMsoz4eRG24",
+      "published_at": "2026-12-16T03:58:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CMsoz4eRG24/hqdefault.jpg"
+    },
     {
       "video_id": "2l3INrep1sM",
       "channel": "hack_smarter",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=hXyY194uziE",
       "published_at": "2026-12-14T20:00:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hXyY194uziE/hqdefault.jpg"
-    },
-    {
-      "video_id": "NebhoS6PArc",
-      "channel": "mbcrump",
-      "title": "Do nexHEN PS5 Folders Survive Rest Mode and Reboot?",
-      "link": "https://www.youtube.com/watch?v=NebhoS6PArc",
-      "published_at": "2026-12-14T19:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NebhoS6PArc/hqdefault.jpg"
     }
   ]
 }
