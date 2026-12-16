@@ -1,22 +1,36 @@
 {
-  "updated": "2026-12-16T16:28:53Z",
+  "updated": "2026-12-16T16:38:32Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "antisyphon",
+      "title": "Develop an Investigative Mindset w/ Patterson Cake",
+      "link": "https://twitch.tv/antisyphon",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 9
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 10
+      "viewers": 15
+    },
+    {
+      "platform": "youtube",
+      "name": "antisyphon",
+      "title": "Develop an Investigative Mindset w/ Patterson Cake",
+      "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
+      "viewers": 14
     }
   ],
-  "viewers_total": 19,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "tfUlbwMyqh4",
