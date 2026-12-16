@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:48:53Z",
+  "updated": "2026-12-16T03:58:18Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,26 +11,12 @@
     {
       "platform": "twitch",
       "name": "goproslowyo",
-      "title": "hack the box for a few",
+      "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 16
-    },
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 19
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
-      "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
-      "viewers": 34
+      "viewers": 26
     }
   ],
-  "viewers_total": 70,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "2l3INrep1sM",
