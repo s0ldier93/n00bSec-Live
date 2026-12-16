@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:08:52Z",
+  "updated": "2026-12-16T22:18:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
       "link": "https://www.youtube.com/watch?v=WLxwnjtayuQ",
       "published_at": "2026-12-16T22:00:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WLxwnjtayuQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "fvV2jXQvaKI",
+      "channel": "SecurityWeekly",
+      "title": "Stop Blaming Organizations for Every Breach",
+      "link": "https://www.youtube.com/watch?v=fvV2jXQvaKI",
+      "published_at": "2026-12-16T22:00:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fvV2jXQvaKI/hqdefault.jpg"
     },
     {
       "video_id": "MUaiY9ht7KU",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=1Crx8nIHX40",
       "published_at": "2026-12-15T17:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1Crx8nIHX40/hqdefault.jpg"
-    },
-    {
-      "video_id": "I7Wo9Yc4Fzk",
-      "channel": "Infosec WIzard",
-      "title": "Pen Testing vs Red Teaming",
-      "link": "https://www.youtube.com/watch?v=I7Wo9Yc4Fzk",
-      "published_at": "2026-12-15T16:58:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I7Wo9Yc4Fzk/hqdefault.jpg"
     }
   ]
 }
