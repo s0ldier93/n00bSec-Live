@@ -1,16 +1,38 @@
 {
-  "updated": "2026-12-16T01:48:53Z",
+  "updated": "2026-12-16T02:08:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 19
+      "viewers": 21
+    },
+    {
+      "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 4
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
+      "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
+      "viewers": 25
     }
   ],
-  "viewers_total": 19,
+  "viewers_total": 50,
   "videos": [
+    {
+      "video_id": "2l3INrep1sM",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
+      "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
+      "published_at": "2026-12-16T02:01:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2l3INrep1sM/hqdefault.jpg"
+    },
     {
       "video_id": "hUTWb6eD1vM",
       "channel": "pebl3",
@@ -323,15 +345,6 @@
       "link": "https://www.youtube.com/watch?v=AFCkfNi4eHQ",
       "published_at": "2026-12-14T18:55:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AFCkfNi4eHQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "3cdx3IavwoU",
-      "channel": "antisyphon",
-      "title": "Develop an Investigative Mindset w/ Patterson Cake",
-      "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "published_at": "2026-12-14T17:25:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3cdx3IavwoU/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
