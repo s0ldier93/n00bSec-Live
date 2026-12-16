@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T03:28:53Z",
+  "updated": "2026-12-16T03:38:53Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "goproslowyo",
@@ -13,17 +20,17 @@
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 15
+      "viewers": 13
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers - (Late Night Hacking)",
       "link": "https://www.youtube.com/watch?v=2l3INrep1sM",
-      "viewers": 45
+      "viewers": 42
     }
   ],
-  "viewers_total": 78,
+  "viewers_total": 74,
   "videos": [
     {
       "video_id": "2l3INrep1sM",
