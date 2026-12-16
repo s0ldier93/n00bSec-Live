@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-16T20:28:52Z",
+  "updated": "2026-12-16T20:38:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17 | ty: @namomaitri",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 42
+      "viewers": 40
     }
   ],
   "viewers_total": 47,
   "videos": [
+    {
+      "video_id": "MUaiY9ht7KU",
+      "channel": "ProfitzTV",
+      "title": "Paying GOLD just to get a sleeping bag buff?! Seriously?!",
+      "link": "https://www.youtube.com/watch?v=MUaiY9ht7KU",
+      "published_at": "2026-12-16T20:35:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MUaiY9ht7KU/hqdefault.jpg"
+    },
     {
       "video_id": "Z7rI-vjfLvo",
       "channel": "JohnHammond010",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=H2PmQhC1WiM",
       "published_at": "2026-12-15T16:30:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/H2PmQhC1WiM/hqdefault.jpg"
-    },
-    {
-      "video_id": "SektfpO4zms",
-      "channel": "TheGoodHackerTV",
-      "title": "Suscr\u00edbete y aprende ciberseguridad! #ciberseguridad #hacking #seguridadinform\u00e1tica",
-      "link": "https://www.youtube.com/watch?v=SektfpO4zms",
-      "published_at": "2026-12-15T16:30:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SektfpO4zms/hqdefault.jpg"
     }
   ]
 }
