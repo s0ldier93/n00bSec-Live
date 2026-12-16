@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:48:52Z",
+  "updated": "2026-12-16T19:58:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "goproflowyo",
       "title": "ReRegularly ReScheduled ReShenanigans #17 | ty: @namomaitri",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 35
+      "viewers": 38
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 44,
   "videos": [
+    {
+      "video_id": "7iEhSIZdeHA",
+      "channel": "CyberWarriorStudios",
+      "title": "Words of the Day: Control & Choices \ud83c\udfaf Quit Controlling the Uncontrollable #Shorts",
+      "link": "https://www.youtube.com/watch?v=7iEhSIZdeHA",
+      "published_at": "2026-12-16T19:41:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7iEhSIZdeHA/hqdefault.jpg"
+    },
     {
       "video_id": "0d5HxEVFH8w",
       "channel": "SecurityWeekly",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=XNbnzHBg6bo",
       "published_at": "2026-12-15T16:00:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/XNbnzHBg6bo/hqdefault.jpg"
-    },
-    {
-      "video_id": "wyrMq6kj_sU",
-      "channel": "HaxrByte",
-      "title": "PENTESTER EXPLAINS: How to Learn Pentesting From Scratch in 2027",
-      "link": "https://www.youtube.com/watch?v=wyrMq6kj_sU",
-      "published_at": "2026-12-15T16:00:10+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/wyrMq6kj_sU/hqdefault.jpg"
     }
   ]
 }
