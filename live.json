@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:08:53Z",
+  "updated": "2026-12-16T14:18:53Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 16's Top Cyber News NOW! - Ep 1309",
       "link": "https://www.youtube.com/watch?v=OW6Wk4dua2Y",
-      "viewers": 343
+      "viewers": 341
     }
   ],
-  "viewers_total": 351,
+  "viewers_total": 349,
   "videos": [
+    {
+      "video_id": "UOmlck8Q148",
+      "channel": "JohnHammond010",
+      "title": "AI Copilot is Leaking Data",
+      "link": "https://www.youtube.com/watch?v=UOmlck8Q148",
+      "published_at": "2026-12-16T14:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UOmlck8Q148/hqdefault.jpg"
+    },
     {
       "video_id": "1Wr-ofTIT8s",
       "channel": "JohnHammond010",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=EgkwWpKDEZE",
       "published_at": "2026-12-15T00:27:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EgkwWpKDEZE/hqdefault.jpg"
-    },
-    {
-      "video_id": "ke7Y3vjUw8s",
-      "channel": "mbcrump",
-      "title": "27 Billion Parameters on PS4? Garlic LLM Runs Offline",
-      "link": "https://www.youtube.com/watch?v=ke7Y3vjUw8s",
-      "published_at": "2026-12-14T23:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ke7Y3vjUw8s/hqdefault.jpg"
     }
   ]
 }
