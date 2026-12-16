@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T17:58:52Z",
+  "updated": "2026-12-16T18:08:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 5
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "antisyphon",
       "title": "Develop an Investigative Mindset w/ Patterson Cake",
       "link": "https://www.youtube.com/watch?v=3cdx3IavwoU",
-      "viewers": 38
+      "viewers": 36
     }
   ],
-  "viewers_total": 71,
+  "viewers_total": 72,
   "videos": [
     {
       "video_id": "pmAtlrU0xJo",
