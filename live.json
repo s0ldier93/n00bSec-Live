@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T05:48:52Z",
+  "updated": "2026-12-16T05:58:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking Crypto Wallets, SSH Keys, PGP & SQL with Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 12
+      "viewers": 10
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "CMsoz4eRG24",
