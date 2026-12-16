@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-15T23:58:52Z",
+  "updated": "2026-12-16T00:08:53Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "Mediatek router vuln, banks sharing data with Media companies, 13 minutes to compromise an ISPs servers, and SOCVEL!",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
-      "name": "censoredHacker",
-      "title": "hLLM Alone Find out how Large Language Models generate text, and use one yourself.",
-      "link": "https://twitch.tv/censoredHacker",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 5
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -30,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "hUTWb6eD1vM",
+      "channel": "pebl3",
+      "title": "Reporters found the president's payment account in under 10 minutes.",
+      "link": "https://www.youtube.com/watch?v=hUTWb6eD1vM",
+      "published_at": "2026-12-16T00:00:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hUTWb6eD1vM/hqdefault.jpg"
+    },
     {
       "video_id": "5ztxxwHV2Kw",
       "channel": "Infosec WIzard",
@@ -345,14 +346,6 @@
       "published_at": "2026-12-14T17:25:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3cdx3IavwoU/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "PCVzO15f20g",
-      "channel": "0xTib3rius",
-      "title": "Semgrep Guardian",
-      "link": "https://www.youtube.com/watch?v=PCVzO15f20g",
-      "published_at": "2026-12-14T17:04:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/PCVzO15f20g/hqdefault.jpg"
     }
   ]
 }
