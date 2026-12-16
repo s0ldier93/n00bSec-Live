@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:18:53Z",
+  "updated": "2026-12-16T04:28:52Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 24
+      "viewers": 26
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 29,
   "videos": [
     {
       "video_id": "CMsoz4eRG24",
