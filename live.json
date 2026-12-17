@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:01:02Z",
+  "updated": "2026-12-17T19:10:55Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,38 +13,24 @@
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 90
-    },
-    {
-      "platform": "twitch",
-      "name": "johnhammond010",
-      "title": "OSINT Capture the Flag!",
-      "link": "https://twitch.tv/johnhammond010",
-      "viewers": 57
+      "viewers": 89
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 21
-    },
-    {
-      "platform": "youtube",
-      "name": "JohnHammond010",
-      "title": "OSINT Capture the Flag!",
-      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
-      "viewers": 183
+      "viewers": 19
     },
     {
       "platform": "youtube",
       "name": "mttaggart",
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
-      "viewers": 5
+      "viewers": 13
     }
   ],
-  "viewers_total": 359,
+  "viewers_total": 124,
   "videos": [
     {
       "video_id": "Fl4j0v_0_8g",
