@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T18:01:17Z",
+  "updated": "2026-12-17T18:10:57Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & Tooling",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 8
+      "viewers": 3
     },
     {
       "platform": "twitch",
@@ -20,7 +20,14 @@
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 123
+      "viewers": 112
+    },
+    {
+      "platform": "twitch",
+      "name": "johnhammond010",
+      "title": "OSINT Capture the Flag!",
+      "link": "https://twitch.tv/johnhammond010",
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -28,9 +35,16 @@
       "title": "sneaky nthsec hacking stream | HackSmarter Christmas -- Embedded",
       "link": "https://twitch.tv/nthsec",
       "viewers": 11
+    },
+    {
+      "platform": "youtube",
+      "name": "JohnHammond010",
+      "title": "OSINT Capture the Flag!",
+      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+      "viewers": 110
     }
   ],
-  "viewers_total": 143,
+  "viewers_total": 249,
   "videos": [
     {
       "video_id": "3ysWwQtJd9Q",
