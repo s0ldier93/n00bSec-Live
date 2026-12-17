@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-17T15:21:17Z",
+  "updated": "2026-12-17T15:41:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "lowleveltv",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://twitch.tv/lowleveltv",
-      "viewers": 181
+      "viewers": 158
     },
     {
       "platform": "youtube",
       "name": "LowLevelTV",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
-      "viewers": 857
+      "viewers": 817
     }
   ],
-  "viewers_total": 1038,
+  "viewers_total": 975,
   "videos": [
+    {
+      "video_id": "eWUIdclxs60",
+      "channel": "TheLaluka",
+      "title": "Who Needs Extension Developer Mode? #shorts",
+      "link": "https://www.youtube.com/watch?v=eWUIdclxs60",
+      "published_at": "2026-12-17T15:22:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eWUIdclxs60/hqdefault.jpg"
+    },
     {
       "video_id": "TxWGtfWwgyw",
       "channel": "TheLaluka",
@@ -25,6 +33,14 @@
       "link": "https://www.youtube.com/watch?v=TxWGtfWwgyw",
       "published_at": "2026-12-17T15:20:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TxWGtfWwgyw/hqdefault.jpg"
+    },
+    {
+      "video_id": "jotdE5W-mlI",
+      "channel": "ProfitzTV",
+      "title": "Imagine Dying to a TORCH in a High-End WoW Raid \ud83d\ude02 #Shorts",
+      "link": "https://www.youtube.com/watch?v=jotdE5W-mlI",
+      "published_at": "2026-12-17T15:15:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jotdE5W-mlI/hqdefault.jpg"
     },
     {
       "video_id": "sT9XOoqwp_g",
@@ -322,22 +338,6 @@
       "link": "https://www.youtube.com/watch?v=J7LbXmJe64c",
       "published_at": "2026-12-15T23:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/J7LbXmJe64c/hqdefault.jpg"
-    },
-    {
-      "video_id": "8Fw16xjpOvw",
-      "channel": "SecurityWeekly",
-      "title": "When Should Cryptographic Secrets Be Revealed?",
-      "link": "https://www.youtube.com/watch?v=8Fw16xjpOvw",
-      "published_at": "2026-12-15T23:00:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8Fw16xjpOvw/hqdefault.jpg"
-    },
-    {
-      "video_id": "tNxbgcM0Euc",
-      "channel": "SecurityWeekly",
-      "title": "AI, Ernie Ford, UN, Hashicorp, CGI, Mailbird, Skydive, NemesIIS, and Aaran Leyland - SWN #642",
-      "link": "https://www.youtube.com/watch?v=tNxbgcM0Euc",
-      "published_at": "2026-12-15T22:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tNxbgcM0Euc/hqdefault.jpg"
     }
   ]
 }
