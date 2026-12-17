@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-17T14:31:16Z",
+  "updated": "2026-12-17T14:40:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "lowleveltv",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://twitch.tv/lowleveltv",
-      "viewers": 103
-    },
-    {
-      "platform": "youtube",
-      "name": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 17's Top Cyber News NOW! - Ep 1310",
-      "link": "https://www.youtube.com/watch?v=PIt2SQ36M0M",
-      "viewers": 241
+      "viewers": 140
     },
     {
       "platform": "youtube",
       "name": "LowLevelTV",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
-      "viewers": 638
+      "viewers": 903
     }
   ],
-  "viewers_total": 982,
+  "viewers_total": 1043,
   "videos": [
     {
       "video_id": "sT9XOoqwp_g",
