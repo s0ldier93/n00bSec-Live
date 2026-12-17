@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:41:16Z",
+  "updated": "2026-12-17T16:51:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,22 @@
   ],
   "viewers_total": 18,
   "videos": [
+    {
+      "video_id": "pT1ySR5yyv4",
+      "channel": "TheGoodHackerTV",
+      "title": "As\u00ed HACKEAN tu red WIFI",
+      "link": "https://www.youtube.com/watch?v=pT1ySR5yyv4",
+      "published_at": "2026-12-17T16:45:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pT1ySR5yyv4/hqdefault.jpg"
+    },
+    {
+      "video_id": "qIvl8BtdRZI",
+      "channel": "Critical_Thinking",
+      "title": "AI agents can have attention deficit too",
+      "link": "https://www.youtube.com/watch?v=qIvl8BtdRZI",
+      "published_at": "2026-12-17T16:30:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qIvl8BtdRZI/hqdefault.jpg"
+    },
     {
       "video_id": "eWUIdclxs60",
       "channel": "TheLaluka",
@@ -322,22 +338,6 @@
       "link": "https://www.youtube.com/watch?v=hUTWb6eD1vM",
       "published_at": "2026-12-16T00:00:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hUTWb6eD1vM/hqdefault.jpg"
-    },
-    {
-      "video_id": "5ztxxwHV2Kw",
-      "channel": "Infosec WIzard",
-      "title": "OSCP in 30 Days? Plan for 90",
-      "link": "https://www.youtube.com/watch?v=5ztxxwHV2Kw",
-      "published_at": "2026-12-15T23:02:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5ztxxwHV2Kw/hqdefault.jpg"
-    },
-    {
-      "video_id": "J7LbXmJe64c",
-      "channel": "mbcrump",
-      "title": "Private GoldHEN on PS4 14.04: No Public Release Yet",
-      "link": "https://www.youtube.com/watch?v=J7LbXmJe64c",
-      "published_at": "2026-12-15T23:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J7LbXmJe64c/hqdefault.jpg"
     }
   ]
 }
