@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-17T17:11:17Z",
+  "updated": "2026-12-17T17:21:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & Tooling",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 8
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 94
+      "viewers": 89
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "sneaky nthsec hacking stream | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 15
+      "viewers": 13
     }
   ],
-  "viewers_total": 117,
+  "viewers_total": 107,
   "videos": [
+    {
+      "video_id": "3ysWwQtJd9Q",
+      "channel": "TheGoodHackerTV",
+      "title": "Esta IA HACKEA TU Web GRATIS (SIN RESTRICCI\u00d3N)",
+      "link": "https://www.youtube.com/watch?v=3ysWwQtJd9Q",
+      "published_at": "2026-12-17T17:12:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3ysWwQtJd9Q/hqdefault.jpg"
+    },
     {
       "video_id": "oEVa4s6Q09U",
       "channel": "ElPinguinoDeMario",
@@ -32,6 +40,14 @@
       "link": "https://www.youtube.com/watch?v=oEVa4s6Q09U",
       "published_at": "2026-12-17T17:01:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/oEVa4s6Q09U/hqdefault.jpg"
+    },
+    {
+      "video_id": "pak5rQvwTfk",
+      "channel": "Cyber_Insecurity",
+      "title": "A cloud refusal killed the pentest.",
+      "link": "https://www.youtube.com/watch?v=pak5rQvwTfk",
+      "published_at": "2026-12-17T17:00:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/pak5rQvwTfk/hqdefault.jpg"
     },
     {
       "video_id": "EWba0w9p3eY",
@@ -329,22 +345,6 @@
       "link": "https://www.youtube.com/watch?v=IOyveigRhRk",
       "published_at": "2026-12-16T10:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IOyveigRhRk/hqdefault.jpg"
-    },
-    {
-      "video_id": "9WXD_M7wMqo",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 Day 7: Home (Page) Alone | TryHackMe",
-      "link": "https://www.youtube.com/watch?v=9WXD_M7wMqo",
-      "published_at": "2026-12-16T06:42:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9WXD_M7wMqo/hqdefault.jpg"
-    },
-    {
-      "video_id": "CMsoz4eRG24",
-      "channel": "hack_smarter",
-      "title": "Staged // Windows Hacking",
-      "link": "https://www.youtube.com/watch?v=CMsoz4eRG24",
-      "published_at": "2026-12-16T03:58:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CMsoz4eRG24/hqdefault.jpg"
     }
   ]
 }
