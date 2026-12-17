@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-17T18:31:17Z",
+  "updated": "2026-12-17T18:41:08Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking: From ARTEX  to Prison.",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 5
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Pen Test Shopping Season: What to Ask, What to Avoid, What You Need in 2027",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 106
+      "viewers": 98
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "OSINT Capture the Flag!",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 39
+      "viewers": 42
     },
     {
-      "platform": "youtube",
-      "name": "JohnHammond010",
-      "title": "OSINT Capture the Flag!",
-      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
-      "viewers": 197
+      "platform": "twitch",
+      "name": "panekopanko",
+      "title": "parasocial hacker steals 2 hours of your time",
+      "link": "https://twitch.tv/panekopanko",
+      "viewers": 14
     }
   ],
-  "viewers_total": 349,
+  "viewers_total": 160,
   "videos": [
     {
       "video_id": "Fl4j0v_0_8g",
