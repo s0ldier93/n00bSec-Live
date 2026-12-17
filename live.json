@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T19:51:17Z",
+  "updated": "2026-12-17T20:00:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @rayderull | ty: @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 74
+      "viewers": 79
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 23
+      "viewers": 28
     },
     {
       "platform": "youtube",
@@ -21,10 +21,25 @@
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
       "viewers": 15
+    },
+    {
+      "platform": "youtube",
+      "name": "NahamSec",
+      "title": "Hacky Holidays Giveaway Stream",
+      "link": "https://www.youtube.com/watch?v=r1t-ZLr0bKg",
+      "viewers": 40
     }
   ],
-  "viewers_total": 112,
+  "viewers_total": 162,
   "videos": [
+    {
+      "video_id": "r1t-ZLr0bKg",
+      "channel": "NahamSec",
+      "title": "Hacky Holidays Giveaway Stream",
+      "link": "https://www.youtube.com/watch?v=r1t-ZLr0bKg",
+      "published_at": "2026-12-17T19:45:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r1t-ZLr0bKg/hqdefault.jpg"
+    },
     {
       "video_id": "Fl4j0v_0_8g",
       "channel": "mttaggart",
@@ -337,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=bQNbYDKyYC0",
       "published_at": "2026-12-16T13:04:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/bQNbYDKyYC0/hqdefault.jpg"
-    },
-    {
-      "video_id": "MQV1oOWaRbE",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 12 - Race Conditions - Last Cookie Standing",
-      "link": "https://www.youtube.com/watch?v=MQV1oOWaRbE",
-      "published_at": "2026-12-16T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MQV1oOWaRbE/hqdefault.jpg"
     }
   ]
 }
