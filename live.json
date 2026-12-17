@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-17T21:31:16Z",
+  "updated": "2026-12-17T21:41:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 30
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 41,
   "videos": [
+    {
+      "video_id": "XPYGlPvmw2A",
+      "channel": "CyberWarriorStudios",
+      "title": "AI. Hacks. Breaches. Don't Let It Steal Your Peace of Mind \ud83d\udee1\ufe0f #Shorts",
+      "link": "https://www.youtube.com/watch?v=XPYGlPvmw2A",
+      "published_at": "2026-12-17T21:36:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XPYGlPvmw2A/hqdefault.jpg"
+    },
     {
       "video_id": "r1t-ZLr0bKg",
       "channel": "NahamSec",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=1Wr-ofTIT8s",
       "published_at": "2026-12-16T13:42:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1Wr-ofTIT8s/hqdefault.jpg"
-    },
-    {
-      "video_id": "bQNbYDKyYC0",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Networking: Turn Meetups Into Career Opportunities #shorts",
-      "link": "https://www.youtube.com/watch?v=bQNbYDKyYC0",
-      "published_at": "2026-12-16T13:04:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bQNbYDKyYC0/hqdefault.jpg"
     }
   ]
 }
