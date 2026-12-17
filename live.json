@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-17T14:20:53Z",
+  "updated": "2026-12-17T14:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "lowleveltv",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://twitch.tv/lowleveltv",
-      "viewers": 17
+      "viewers": 103
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 17's Top Cyber News NOW! - Ep 1310",
       "link": "https://www.youtube.com/watch?v=PIt2SQ36M0M",
-      "viewers": 292
+      "viewers": 241
     },
     {
       "platform": "youtube",
       "name": "LowLevelTV",
       "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
       "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
-      "viewers": 160
+      "viewers": 638
     }
   ],
-  "viewers_total": 469,
+  "viewers_total": 982,
   "videos": [
+    {
+      "video_id": "sT9XOoqwp_g",
+      "channel": "LowLevelTV",
+      "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
+      "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
+      "published_at": "2026-12-17T14:17:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sT9XOoqwp_g/hqdefault.jpg"
+    },
     {
       "video_id": "O86eH0IV7VE",
       "channel": "GingerHacker",
@@ -337,15 +345,6 @@
       "link": "https://www.youtube.com/watch?v=1zBb7SGR5NE",
       "published_at": "2026-12-15T21:00:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1zBb7SGR5NE/hqdefault.jpg"
-    },
-    {
-      "video_id": "0jAOqHztZs4",
-      "channel": "HaxrByte",
-      "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
-      "link": "https://www.youtube.com/watch?v=0jAOqHztZs4",
-      "published_at": "2026-12-15T20:01:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0jAOqHztZs4/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
