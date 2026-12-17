@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-17T08:10:49Z",
+  "updated": "2026-12-17T09:40:31Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "oylIre6GSGk",
+      "channel": "TheGoodHackerTV",
+      "title": "El nuevo GPT da miedo..",
+      "link": "https://www.youtube.com/watch?v=oylIre6GSGk",
+      "published_at": "2026-12-17T09:27:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oylIre6GSGk/hqdefault.jpg"
+    },
     {
       "video_id": "dYdDmIpq_WA",
       "channel": "censoredHacker",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=MJaGOItaqYA",
       "published_at": "2026-12-15T19:00:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MJaGOItaqYA/hqdefault.jpg"
-    },
-    {
-      "video_id": "ModIo1c61ao",
-      "channel": "ElPinguinoDeMario",
-      "title": "Web Application Firewall (WAF) - Qu\u00e9 es, para qu\u00e9 sirve y t\u00e9cnicas de evasi\u00f3n",
-      "link": "https://www.youtube.com/watch?v=ModIo1c61ao",
-      "published_at": "2026-12-15T18:03:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ModIo1c61ao/hqdefault.jpg"
     }
   ]
 }
