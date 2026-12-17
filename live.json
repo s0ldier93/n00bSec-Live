@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:41:16Z",
+  "updated": "2026-12-17T23:51:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 14,
   "videos": [
+    {
+      "video_id": "rDSSYFP8wOY",
+      "channel": "HackerMentor",
+      "title": "Tablets nuevas con un virus de f\u00e1brica: as\u00ed revisas la tuya #shorts",
+      "link": "https://www.youtube.com/watch?v=rDSSYFP8wOY",
+      "published_at": "2026-12-17T23:39:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rDSSYFP8wOY/hqdefault.jpg"
+    },
     {
       "video_id": "Mr15z3-czZw",
       "channel": "mbcrump",
@@ -322,15 +330,6 @@
       "link": "https://www.youtube.com/watch?v=tfUlbwMyqh4",
       "published_at": "2026-12-16T15:22:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tfUlbwMyqh4/hqdefault.jpg"
-    },
-    {
-      "video_id": "pvUb7BT7whs",
-      "channel": "Infosec WIzard",
-      "title": "1.  LangGraph + LangChain | Building an AI Job Board (Live)",
-      "link": "https://www.youtube.com/watch?v=pvUb7BT7whs",
-      "published_at": "2026-12-16T15:18:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pvUb7BT7whs/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
