@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:10:57Z",
+  "updated": "2026-12-17T18:11:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -30,13 +30,6 @@
       "viewers": 12
     },
     {
-      "platform": "twitch",
-      "name": "nthsec",
-      "title": "sneaky nthsec hacking stream | HackSmarter Christmas -- Embedded",
-      "link": "https://twitch.tv/nthsec",
-      "viewers": 11
-    },
-    {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "OSINT Capture the Flag!",
@@ -44,7 +37,7 @@
       "viewers": 110
     }
   ],
-  "viewers_total": 249,
+  "viewers_total": 238,
   "videos": [
     {
       "video_id": "3ysWwQtJd9Q",
