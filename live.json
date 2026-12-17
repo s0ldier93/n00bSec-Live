@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:00:54Z",
+  "updated": "2026-12-17T20:11:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 38
     },
     {
       "platform": "youtube",
       "name": "mttaggart",
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
-      "viewers": 15
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "NahamSec",
       "title": "Hacky Holidays Giveaway Stream",
       "link": "https://www.youtube.com/watch?v=r1t-ZLr0bKg",
-      "viewers": 40
+      "viewers": 63
     }
   ],
-  "viewers_total": 162,
+  "viewers_total": 197,
   "videos": [
     {
       "video_id": "r1t-ZLr0bKg",
