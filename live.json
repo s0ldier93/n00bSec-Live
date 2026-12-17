@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-17T00:18:53Z",
+  "updated": "2026-12-17T00:28:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Jazz world tour",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 0
+      "viewers": 7
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "OqR0n5ZNcY4",
