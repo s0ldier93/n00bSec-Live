@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T18:41:08Z",
+  "updated": "2026-12-17T18:50:58Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking: From ARTEX  to Prison.",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
@@ -20,24 +20,31 @@
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 98
+      "viewers": 93
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "OSINT Capture the Flag!",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 42
+      "viewers": 43
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 14
+      "viewers": 16
+    },
+    {
+      "platform": "youtube",
+      "name": "JohnHammond010",
+      "title": "OSINT Capture the Flag!",
+      "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+      "viewers": 216
     }
   ],
-  "viewers_total": 160,
+  "viewers_total": 372,
   "videos": [
     {
       "video_id": "Fl4j0v_0_8g",
