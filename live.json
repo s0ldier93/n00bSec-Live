@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-17T23:01:16Z",
+  "updated": "2026-12-17T23:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 16
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 26
+      "viewers": 24
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 37,
   "videos": [
+    {
+      "video_id": "r6AsRCcYnig",
+      "channel": "SecurityWeekly",
+      "title": "AI Finds the One Server You Missed",
+      "link": "https://www.youtube.com/watch?v=r6AsRCcYnig",
+      "published_at": "2026-12-17T23:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/r6AsRCcYnig/hqdefault.jpg"
+    },
     {
       "video_id": "hjb0qN2_jJ4",
       "channel": "SecurityWeekly",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=gqMb4cDBjSo",
       "published_at": "2026-12-16T15:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gqMb4cDBjSo/hqdefault.jpg"
-    },
-    {
-      "video_id": "UOmlck8Q148",
-      "channel": "JohnHammond010",
-      "title": "AI Copilot is Leaking Data",
-      "link": "https://www.youtube.com/watch?v=UOmlck8Q148",
-      "published_at": "2026-12-16T14:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UOmlck8Q148/hqdefault.jpg"
     }
   ]
 }
