@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-17T13:10:57Z",
+  "updated": "2026-12-17T13:21:16Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 17's Top Cyber News NOW! - Ep 1310",
       "link": "https://www.youtube.com/watch?v=PIt2SQ36M0M",
-      "viewers": 212
+      "viewers": 296
     }
   ],
-  "viewers_total": 212,
+  "viewers_total": 296,
   "videos": [
+    {
+      "video_id": "O86eH0IV7VE",
+      "channel": "GingerHacker",
+      "title": "ThreatLocker Cybersecurity Bootcamp: Hands-On Training That Opens Doors #shorts",
+      "link": "https://www.youtube.com/watch?v=O86eH0IV7VE",
+      "published_at": "2026-12-17T12:57:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O86eH0IV7VE/hqdefault.jpg"
+    },
     {
       "video_id": "JwOa-qJ7384",
       "channel": "pebl3",
@@ -324,14 +332,6 @@
       "published_at": "2026-12-15T20:01:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0jAOqHztZs4/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "ki7YI4K5jgo",
-      "channel": "mbcrump",
-      "title": "PatchDL: Manage Official PS5 and PS4 Game Updates",
-      "link": "https://www.youtube.com/watch?v=ki7YI4K5jgo",
-      "published_at": "2026-12-15T20:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ki7YI4K5jgo/hqdefault.jpg"
     }
   ]
 }
