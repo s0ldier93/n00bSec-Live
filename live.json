@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:51:18Z",
+  "updated": "2026-12-17T03:00:42Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -21,9 +21,16 @@
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
       "viewers": 0
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
+      "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
+      "viewers": 1
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 45,
   "videos": [
     {
       "video_id": "OqR0n5ZNcY4",
