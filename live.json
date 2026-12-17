@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-17T16:31:16Z",
+  "updated": "2026-12-17T16:41:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & Tooling",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "sneaky nthsec hacking stream | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 11
+      "viewers": 14
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "eWUIdclxs60",
