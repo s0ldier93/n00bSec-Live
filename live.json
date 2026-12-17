@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-17T00:58:55Z",
+  "updated": "2026-12-17T01:08:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "censoredHacker",
       "title": "Jazz world tour",
       "link": "https://twitch.tv/censoredHacker",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Good Bye Claude Code! YOU SUCKED | PC Migration Prep |Cybersecurity,Rants,&Gaming on Linux|12-16-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 32
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 15
+      "viewers": 16
     }
   ],
-  "viewers_total": 51,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "OqR0n5ZNcY4",
