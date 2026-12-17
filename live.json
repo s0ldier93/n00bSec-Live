@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-17T20:50:51Z",
+  "updated": "2026-12-17T21:01:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking: From ARTEX  to Prison.",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 1
-    },
-    {
-      "platform": "twitch",
-      "name": "goproflowyo",
-      "title": "LUNA We bid farewell to the year '26 | next: @rayderull | ty: @gunselsenol @djrydel",
-      "link": "https://twitch.tv/goproflowyo",
-      "viewers": 72
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 22
+      "viewers": 20
     }
   ],
-  "viewers_total": 95,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "r1t-ZLr0bKg",
