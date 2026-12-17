@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-17T18:50:58Z",
+  "updated": "2026-12-17T19:01:02Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking: From ARTEX  to Prison.",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "antisyphon",
@@ -20,31 +13,38 @@
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 93
+      "viewers": 90
     },
     {
       "platform": "twitch",
       "name": "johnhammond010",
       "title": "OSINT Capture the Flag!",
       "link": "https://twitch.tv/johnhammond010",
-      "viewers": 43
+      "viewers": 57
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 16
+      "viewers": 21
     },
     {
       "platform": "youtube",
       "name": "JohnHammond010",
       "title": "OSINT Capture the Flag!",
       "link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
-      "viewers": 216
+      "viewers": 183
+    },
+    {
+      "platform": "youtube",
+      "name": "mttaggart",
+      "title": "The First Annual IFIN Awards (Presented by TTI)",
+      "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
+      "viewers": 5
     }
   ],
-  "viewers_total": 372,
+  "viewers_total": 359,
   "videos": [
     {
       "video_id": "Fl4j0v_0_8g",
@@ -52,8 +52,7 @@
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
       "published_at": "2026-12-17T17:56:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Fl4j0v_0_8g/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/Fl4j0v_0_8g/hqdefault.jpg"
     },
     {
       "video_id": "3ysWwQtJd9Q",
