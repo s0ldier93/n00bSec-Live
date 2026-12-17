@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-17T23:21:16Z",
+  "updated": "2026-12-17T23:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 14
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 43
+      "viewers": 34
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 43,
   "videos": [
+    {
+      "video_id": "Mr15z3-czZw",
+      "channel": "mbcrump",
+      "title": "Kstuff-NG 1.05 Reduces PS5 Background CPU Overhead",
+      "link": "https://www.youtube.com/watch?v=Mr15z3-czZw",
+      "published_at": "2026-12-17T23:00:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Mr15z3-czZw/hqdefault.jpg"
+    },
     {
       "video_id": "r6AsRCcYnig",
       "channel": "SecurityWeekly",
@@ -330,14 +338,6 @@
       "published_at": "2026-12-16T15:18:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pvUb7BT7whs/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "gqMb4cDBjSo",
-      "channel": "SecurityWeekly",
-      "title": "AI Agents Need Less Access, Not More",
-      "link": "https://www.youtube.com/watch?v=gqMb4cDBjSo",
-      "published_at": "2026-12-16T15:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/gqMb4cDBjSo/hqdefault.jpg"
     }
   ]
 }
