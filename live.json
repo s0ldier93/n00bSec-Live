@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-17T22:11:16Z",
+  "updated": "2026-12-17T22:21:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 18
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 25
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 38,
   "videos": [
+    {
+      "video_id": "hjb0qN2_jJ4",
+      "channel": "SecurityWeekly",
+      "title": "AI Is Great, Until Its Not - PSW #957",
+      "link": "https://www.youtube.com/watch?v=hjb0qN2_jJ4",
+      "published_at": "2026-12-17T22:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hjb0qN2_jJ4/hqdefault.jpg"
+    },
     {
       "video_id": "XPYGlPvmw2A",
       "channel": "CyberWarriorStudios",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=UOmlck8Q148",
       "published_at": "2026-12-16T14:00:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UOmlck8Q148/hqdefault.jpg"
-    },
-    {
-      "video_id": "1Wr-ofTIT8s",
-      "channel": "JohnHammond010",
-      "title": "NemesIIS added to CISA KEV live on stream",
-      "link": "https://www.youtube.com/watch?v=1Wr-ofTIT8s",
-      "published_at": "2026-12-16T13:42:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1Wr-ofTIT8s/hqdefault.jpg"
     }
   ]
 }
