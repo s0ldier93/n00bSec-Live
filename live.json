@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-17T11:20:30Z",
+  "updated": "2026-12-17T12:10:37Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "S5He892hEWA",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 13 - SOC Fundamentals - Neighbourhood Watch",
+      "link": "https://www.youtube.com/watch?v=S5He892hEWA",
+      "published_at": "2026-12-17T12:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S5He892hEWA/hqdefault.jpg"
+    },
     {
       "video_id": "-2PUC8hFXhQ",
       "channel": "Critical_Thinking",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=0MWFBz1AP3c",
       "published_at": "2026-12-15T20:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0MWFBz1AP3c/hqdefault.jpg"
-    },
-    {
-      "video_id": "L-qPkHqOjDw",
-      "channel": "HackerMentor",
-      "title": "POV: eres hacker en 2026 y la IA encuentra los fallos antes que t\u00fa \ud83e\udd16 #shorts",
-      "link": "https://www.youtube.com/watch?v=L-qPkHqOjDw",
-      "published_at": "2026-12-15T19:16:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/L-qPkHqOjDw/hqdefault.jpg"
     }
   ]
 }
