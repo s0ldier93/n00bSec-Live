@@ -1,36 +1,29 @@
 {
-  "updated": "2026-12-17T19:10:55Z",
+  "updated": "2026-12-17T19:21:17Z",
   "streams": [
     {
       "platform": "twitch",
-      "name": "antisyphon",
-      "title": "Pen Test Shopping Season: What to Ask, What to Avoid, What You Need in 2027",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
       "name": "goproflowyo",
-      "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @djrydel @gunselsenol @djrydel",
+      "title": "LUNA We bid farewell to the year '26 | next: @rayderull | ty: @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 89
+      "viewers": 76
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 19
+      "viewers": 21
     },
     {
       "platform": "youtube",
       "name": "mttaggart",
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
-      "viewers": 13
+      "viewers": 18
     }
   ],
-  "viewers_total": 124,
+  "viewers_total": 115,
   "videos": [
     {
       "video_id": "Fl4j0v_0_8g",
