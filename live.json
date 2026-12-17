@@ -1,37 +1,38 @@
 {
-  "updated": "2026-12-17T03:01:18Z",
+  "updated": "2026-12-17T03:11:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Good Bye Claude Code! YOU SUCKED | PC Migration Prep |Cybersecurity,Rants,&Gaming on Linux|12-16-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 29
-    },
-    {
-      "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hack the box for a few | ty: @hack_smarter",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 15
+      "viewers": 21
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 6
+      "viewers": 12
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
-      "viewers": 1
+      "viewers": 7
     }
   ],
-  "viewers_total": 51,
+  "viewers_total": 40,
   "videos": [
+    {
+      "video_id": "vfRiWiD0gkw",
+      "channel": "TheShyHat",
+      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
+      "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
+      "published_at": "2026-12-17T02:50:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vfRiWiD0gkw/hqdefault.jpg"
+    },
     {
       "video_id": "OqR0n5ZNcY4",
       "channel": "HackerMentor",
@@ -345,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=6c6xxr9H7zw",
       "published_at": "2026-12-15T17:00:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6c6xxr9H7zw/hqdefault.jpg"
-    },
-    {
-      "video_id": "8uni5VxsZDI",
-      "channel": "mbcrump",
-      "title": "GTA VI Frame Generation: 118 Displayed FPS Explained",
-      "link": "https://www.youtube.com/watch?v=8uni5VxsZDI",
-      "published_at": "2026-12-15T17:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8uni5VxsZDI/hqdefault.jpg"
     }
   ]
 }
