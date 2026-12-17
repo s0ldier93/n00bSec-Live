@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-17T07:41:16Z",
+  "updated": "2026-12-17T08:01:16Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 8: Behind Every Door",
       "link": "https://www.youtube.com/watch?v=dYdDmIpq_WA",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 2,
   "videos": [
+    {
+      "video_id": "dYdDmIpq_WA",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 8: Behind Every Door",
+      "link": "https://www.youtube.com/watch?v=dYdDmIpq_WA",
+      "published_at": "2026-12-17T06:23:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dYdDmIpq_WA/hqdefault.jpg"
+    },
     {
       "video_id": "vfRiWiD0gkw",
       "channel": "TheShyHat",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=ModIo1c61ao",
       "published_at": "2026-12-15T18:03:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ModIo1c61ao/hqdefault.jpg"
-    },
-    {
-      "video_id": "6c6xxr9H7zw",
-      "channel": "Cyber_Insecurity",
-      "title": "One AI brain. Every model I run.",
-      "link": "https://www.youtube.com/watch?v=6c6xxr9H7zw",
-      "published_at": "2026-12-15T17:00:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6c6xxr9H7zw/hqdefault.jpg"
     }
   ]
 }
