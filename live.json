@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-17T03:51:16Z",
+  "updated": "2026-12-17T04:01:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Good Bye Claude Code! YOU SUCKED | PC Migration Prep |Cybersecurity,Rants,&Gaming on Linux|12-16-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 31
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 21
+      "viewers": 19
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 56,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "vfRiWiD0gkw",
