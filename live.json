@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-17T12:10:37Z",
+  "updated": "2026-12-17T13:00:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "JwOa-qJ7384",
+      "channel": "pebl3",
+      "title": "He says he copied a minister's fingerprint from ordinary press photos.",
+      "link": "https://www.youtube.com/watch?v=JwOa-qJ7384",
+      "published_at": "2026-12-17T12:35:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JwOa-qJ7384/hqdefault.jpg"
+    },
     {
       "video_id": "S5He892hEWA",
       "channel": "TheShyHat",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=ki7YI4K5jgo",
       "published_at": "2026-12-15T20:00:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ki7YI4K5jgo/hqdefault.jpg"
-    },
-    {
-      "video_id": "0MWFBz1AP3c",
-      "channel": "SecurityWeekly",
-      "title": "A WAF Rule Isn't a Real Fix",
-      "link": "https://www.youtube.com/watch?v=0MWFBz1AP3c",
-      "published_at": "2026-12-15T20:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0MWFBz1AP3c/hqdefault.jpg"
     }
   ]
 }
