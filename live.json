@@ -1,29 +1,15 @@
 {
-  "updated": "2026-12-17T07:11:15Z",
+  "updated": "2026-12-17T07:20:46Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
-      "link": "https://twitch.tv/TheShyHat",
-      "viewers": 25
-    },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 8: Behind Every Door",
       "link": "https://www.youtube.com/watch?v=dYdDmIpq_WA",
-      "viewers": 5
-    },
-    {
-      "platform": "youtube",
-      "name": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
-      "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
       "viewers": 4
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 4,
   "videos": [
     {
       "video_id": "vfRiWiD0gkw",
