@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-17T17:31:17Z",
+  "updated": "2026-12-17T17:41:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & Tooling",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 9
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "Pen Test Shopping Season: What to Ask, What to Avoid, What You Need in 2027",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @britstixx | ty: @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 157
+      "viewers": 131
     },
     {
       "platform": "twitch",
       "name": "nthsec",
       "title": "sneaky nthsec hacking stream | HackSmarter Christmas",
       "link": "https://twitch.tv/nthsec",
-      "viewers": 12
+      "viewers": 11
     }
   ],
-  "viewers_total": 178,
+  "viewers_total": 146,
   "videos": [
     {
       "video_id": "3ysWwQtJd9Q",
