@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17T20:30:51Z",
+  "updated": "2026-12-17T20:41:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "LUNA We bid farewell to the year '26 | next: @rayderull | ty: @gunselsenol @djrydel",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 73
+      "viewers": 68
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "mttaggart",
       "title": "The First Annual IFIN Awards (Presented by TTI)",
       "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
-      "viewers": 12
+      "viewers": 11
     }
   ],
-  "viewers_total": 109,
+  "viewers_total": 103,
   "videos": [
     {
       "video_id": "r1t-ZLr0bKg",
