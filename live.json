@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-17T05:31:17Z",
+  "updated": "2026-12-17T05:41:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 24
+      "viewers": 25
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
       "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
-      "viewers": 4
+      "viewers": 3
     }
   ],
   "viewers_total": 28,
