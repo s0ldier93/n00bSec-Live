@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T16:00:53Z",
-  "streams": [],
+  "updated": "2026-12-17T16:11:16Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "nthsec",
+      "title": "sneaky nthsec hacking stream | HackSmarter Christmas",
+      "link": "https://twitch.tv/nthsec",
+      "viewers": 0
+    }
+  ],
   "viewers_total": 0,
   "videos": [
     {
