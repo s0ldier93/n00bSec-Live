@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-17T01:41:18Z",
+  "updated": "2026-12-17T01:51:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Good Bye Claude Code! YOU SUCKED | PC Migration Prep |Cybersecurity,Rants,&Gaming on Linux|12-16-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 32
+      "viewers": 33
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack the box for a few | ty: @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 18
+      "viewers": 16
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "OqR0n5ZNcY4",
