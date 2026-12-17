@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-17T22:51:16Z",
+  "updated": "2026-12-17T23:01:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 11
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 20
+      "viewers": 26
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "hjb0qN2_jJ4",
