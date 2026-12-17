@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-17T21:21:16Z",
+  "updated": "2026-12-17T21:31:16Z",
   "streams": [
     {
       "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking: From ARTEX  to Prison.",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 6
-    },
-    {
-      "platform": "twitch",
       "name": "goproslowyo",
-      "title": "hack smarter holiday boxes",
+      "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 2
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 3 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 18
+      "viewers": 25
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 35,
   "videos": [
     {
       "video_id": "r1t-ZLr0bKg",
