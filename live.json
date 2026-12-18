@@ -1,29 +1,43 @@
 {
-  "updated": "2026-12-18T00:31:15Z",
+  "updated": "2026-12-18T00:40:43Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "b7h30",
+      "title": "Avatar Legends campaign ep2 with @dmnickm | not the blue people | !discord !botcmds",
+      "link": "https://twitch.tv/b7h30",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 15
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Metroid Prime 4",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 4
+    },
+    {
+      "platform": "youtube",
+      "name": "B7H30",
+      "title": "Avatar Legends campaign ep2 | not the blue people",
+      "link": "https://www.youtube.com/watch?v=WUjgwNTjDFg",
+      "viewers": 1
     },
     {
       "platform": "youtube",
       "name": "Infosec WIzard",
       "title": "1.  LangGraph + LangChain | Building an AI Job Board (Live)",
       "link": "https://www.youtube.com/watch?v=pvUb7BT7whs",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "rDSSYFP8wOY",
