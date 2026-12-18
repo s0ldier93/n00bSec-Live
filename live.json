@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-18T18:31:17Z",
+  "updated": "2026-12-18T18:41:16Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "antisyphon",
-      "title": "How to Turn Your Comics into Animation Using AI, w/ REKCAH Comics",
-      "link": "https://twitch.tv/antisyphon",
-      "viewers": 7
-    },
     {
       "platform": "twitch",
       "name": "oalabslive",
       "title": "OALABS Christmas Special 2026",
       "link": "https://twitch.tv/oalabslive",
-      "viewers": 99
+      "viewers": 110
     }
   ],
-  "viewers_total": 106,
+  "viewers_total": 110,
   "videos": [
     {
       "video_id": "DlWI9qUow4c",
