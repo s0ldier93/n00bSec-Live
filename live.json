@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-18T16:21:16Z",
+  "updated": "2026-12-18T16:31:17Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "antisyphon",
+      "title": "How to Turn Your Comics into Animation Using AI, w/ REKCAH Comics",
+      "link": "https://twitch.tv/antisyphon",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 48
+      "viewers": 39
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "HtLoJRie4BI",
