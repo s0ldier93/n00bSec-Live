@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-18T00:51:15Z",
+  "updated": "2026-12-18T01:01:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Avatar Legends campaign ep2 with @dmnickm | not the blue people | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 2
-    },
-    {
-      "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hack smarter holiday boxes | ty: @0day_3301",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 17
+      "viewers": 12
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Metroid Prime 4",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -37,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 16,
   "videos": [
     {
       "video_id": "rDSSYFP8wOY",
