@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:31:16Z",
+  "updated": "2026-12-18T13:41:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 18's Top Cyber News NOW! - Ep 1311",
       "link": "https://www.youtube.com/watch?v=4txGX8tcG-0",
-      "viewers": 347
+      "viewers": 365
     }
   ],
-  "viewers_total": 374,
+  "viewers_total": 392,
   "videos": [
+    {
+      "video_id": "rA0Y-qIashM",
+      "channel": "ProfitzTV",
+      "title": "That ONE Hunter Who Steals Your Mob! \ud83e\udd2c | WoW Forever #Shorts",
+      "link": "https://www.youtube.com/watch?v=rA0Y-qIashM",
+      "published_at": "2026-12-18T13:24:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rA0Y-qIashM/hqdefault.jpg"
+    },
     {
       "video_id": "1XdBDTTQ8jo",
       "channel": "GingerHacker",
@@ -329,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=7iEhSIZdeHA",
       "published_at": "2026-12-16T19:41:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7iEhSIZdeHA/hqdefault.jpg"
-    },
-    {
-      "video_id": "0d5HxEVFH8w",
-      "channel": "SecurityWeekly",
-      "title": "The Patch Wasn't Fast Enough",
-      "link": "https://www.youtube.com/watch?v=0d5HxEVFH8w",
-      "published_at": "2026-12-16T18:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0d5HxEVFH8w/hqdefault.jpg"
     }
   ]
 }
