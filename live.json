@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-18T15:41:16Z",
+  "updated": "2026-12-18T15:51:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 51
+      "viewers": 52
     }
   ],
-  "viewers_total": 51,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "HtLoJRie4BI",
+      "channel": "CyberWarriorStudios",
+      "title": "Active Duty to Cyber, Mental Health & AI's Impact on the Workforce \ud83c\udf7b #SecurityHappyHour",
+      "link": "https://www.youtube.com/watch?v=HtLoJRie4BI",
+      "published_at": "2026-12-18T15:38:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HtLoJRie4BI/hqdefault.jpg"
+    },
     {
       "video_id": "5T0u-04-CmY",
       "channel": "TheLaluka",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=OqR0n5ZNcY4",
       "published_at": "2026-12-16T23:40:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OqR0n5ZNcY4/hqdefault.jpg"
-    },
-    {
-      "video_id": "WLxwnjtayuQ",
-      "channel": "mbcrump",
-      "title": "PlayStation Homebrew News (PS4 14.04 Jailbreak, Updated GoldHEN & PS4/5 Firmware Updates)",
-      "link": "https://www.youtube.com/watch?v=WLxwnjtayuQ",
-      "published_at": "2026-12-16T22:00:56+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WLxwnjtayuQ/hqdefault.jpg"
     }
   ]
 }
