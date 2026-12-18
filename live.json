@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-18T20:51:17Z",
+  "updated": "2026-12-18T21:10:33Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "qey_dCzvfkI",
+      "channel": "TheShyHat",
+      "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
+      "link": "https://www.youtube.com/watch?v=qey_dCzvfkI",
+      "published_at": "2026-12-18T21:07:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qey_dCzvfkI/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "g9gQ-FV68Uw",
       "channel": "gerald_auger_simplycyber",
@@ -318,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=jotdE5W-mlI",
       "published_at": "2026-12-17T15:15:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jotdE5W-mlI/hqdefault.jpg"
-    },
-    {
-      "video_id": "sT9XOoqwp_g",
-      "channel": "LowLevelTV",
-      "title": "\ud83e\uddd9 NEW PHP 0DAY \ud83e\uddd9 LINUX LPE \ud83e\uddd9 CYBER NEWS \ud83e\uddd9 CLICK",
-      "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
-      "published_at": "2026-12-17T14:17:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sT9XOoqwp_g/hqdefault.jpg"
     }
   ]
 }
