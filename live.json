@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-18T19:41:17Z",
+  "updated": "2026-12-18T19:51:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "oalabslive",
       "title": "OALABS Christmas Special 2026",
       "link": "https://twitch.tv/oalabslive",
-      "viewers": 112
+      "viewers": 109
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "State of Simply Cyber Q4 2026",
       "link": "https://www.youtube.com/watch?v=TlsmlW7BNGk",
-      "viewers": 93
+      "viewers": 99
     }
   ],
-  "viewers_total": 205,
+  "viewers_total": 208,
   "videos": [
+    {
+      "video_id": "lySLSWBidLE",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
+      "link": "https://www.youtube.com/watch?v=lySLSWBidLE",
+      "published_at": "2026-12-18T19:46:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lySLSWBidLE/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "85eYUNrXE7M",
       "channel": "mbcrump",
@@ -330,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=JwOa-qJ7384",
       "published_at": "2026-12-17T12:35:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/JwOa-qJ7384/hqdefault.jpg"
-    },
-    {
-      "video_id": "S5He892hEWA",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 13 - SOC Fundamentals - Neighbourhood Watch",
-      "link": "https://www.youtube.com/watch?v=S5He892hEWA",
-      "published_at": "2026-12-17T12:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/S5He892hEWA/hqdefault.jpg"
     }
   ]
 }
