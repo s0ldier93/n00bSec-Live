@@ -1,16 +1,39 @@
 {
-  "updated": "2026-12-18T17:11:17Z",
+  "updated": "2026-12-18T17:21:16Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & News",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "antisyphon",
       "title": "How to Turn Your Comics into Animation Using AI, w/ REKCAH Comics",
       "link": "https://twitch.tv/antisyphon",
-      "viewers": 6
+      "viewers": 7
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "SPnPlYwV6iI",
+      "channel": "Cyber_Insecurity",
+      "title": "I managed AI like a Fortune 100. It broke.",
+      "link": "https://www.youtube.com/watch?v=SPnPlYwV6iI",
+      "published_at": "2026-12-18T17:04:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SPnPlYwV6iI/hqdefault.jpg"
+    },
+    {
+      "video_id": "vdo9eVbLlic",
+      "channel": "mbcrump",
+      "title": "PS5 14.42 and PS4 14.05 Firmware Updates: What Sony Says",
+      "link": "https://www.youtube.com/watch?v=vdo9eVbLlic",
+      "published_at": "2026-12-18T17:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vdo9eVbLlic/hqdefault.jpg"
+    },
     {
       "video_id": "lRlCsscD8bc",
       "channel": "Critical_Thinking",
@@ -315,22 +338,6 @@
       "link": "https://www.youtube.com/watch?v=oylIre6GSGk",
       "published_at": "2026-12-17T09:27:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/oylIre6GSGk/hqdefault.jpg"
-    },
-    {
-      "video_id": "dYdDmIpq_WA",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 8: Behind Every Door",
-      "link": "https://www.youtube.com/watch?v=dYdDmIpq_WA",
-      "published_at": "2026-12-17T06:23:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dYdDmIpq_WA/hqdefault.jpg"
-    },
-    {
-      "video_id": "vfRiWiD0gkw",
-      "channel": "TheShyHat",
-      "title": "ADVENT OF CYBER LIVE! TryHackMe Days 15 & 16 + HackSmarter",
-      "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
-      "published_at": "2026-12-17T02:50:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vfRiWiD0gkw/hqdefault.jpg"
     }
   ]
 }
