@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T10:31:16Z",
+  "updated": "2026-12-18T10:41:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 8
+      "viewers": 9
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "XVgx_4cgy-M",
