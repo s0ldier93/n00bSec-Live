@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18T01:41:15Z",
+  "updated": "2026-12-18T01:50:40Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Avatar Legends campaign ep2 with @dmnickm | not the blue people | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 13
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -34,17 +34,10 @@
       "name": "HaxrByte",
       "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
       "link": "https://www.youtube.com/watch?v=0jAOqHztZs4",
-      "viewers": 1
-    },
-    {
-      "platform": "youtube",
-      "name": "Infosec WIzard",
-      "title": "1.  LangGraph + LangChain | Building an AI Job Board (Live)",
-      "link": "https://www.youtube.com/watch?v=pvUb7BT7whs",
       "viewers": 2
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 23,
   "videos": [
     {
       "video_id": "rDSSYFP8wOY",
