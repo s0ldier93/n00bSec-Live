@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-18T11:11:15Z",
+  "updated": "2026-12-18T12:10:25Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "i-sgfCHgyBI",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 14 - Malware Awareness - The Pickpocket",
+      "link": "https://www.youtube.com/watch?v=i-sgfCHgyBI",
+      "published_at": "2026-12-18T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/i-sgfCHgyBI/hqdefault.jpg"
+    },
     {
       "video_id": "XVgx_4cgy-M",
       "channel": "Pour1nfo",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=t3sfSbvRuQE",
       "published_at": "2026-12-16T17:05:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/t3sfSbvRuQE/hqdefault.jpg"
-    },
-    {
-      "video_id": "3qHNhxZPB_Y",
-      "channel": "thecybermentor",
-      "title": "TCM Community Live | Ghost in the Agent | the Holiday Supply Chain",
-      "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
-      "published_at": "2026-12-16T17:01:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3qHNhxZPB_Y/hqdefault.jpg"
     }
   ]
 }
