@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T03:30:41Z",
+  "updated": "2026-12-18T03:31:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -17,13 +17,6 @@
     },
     {
       "platform": "twitch",
-      "name": "HaxrByte",
-      "title": "[LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
-      "link": "https://twitch.tv/HaxrByte",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Metroid Prime 4",
       "link": "https://twitch.tv/irasakai",
@@ -37,7 +30,7 @@
       "viewers": 57
     }
   ],
-  "viewers_total": 85,
+  "viewers_total": 82,
   "videos": [
     {
       "video_id": "nWJyNeHAeo0",
