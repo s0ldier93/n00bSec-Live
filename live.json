@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-18T08:31:16Z",
+  "updated": "2026-12-18T08:41:16Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking: From ARTEX  to Prison.",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "freshforensics",
@@ -9,7 +16,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "XVgx_4cgy-M",
