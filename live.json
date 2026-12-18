@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-18T12:10:25Z",
+  "updated": "2026-12-18T12:40:24Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "mhQPzPRTWw4",
+      "channel": "TheGoodHackerTV",
+      "title": "Esta IA hacke\u00f3 una web en 13 segundos (y es gratis)",
+      "link": "https://www.youtube.com/watch?v=mhQPzPRTWw4",
+      "published_at": "2026-12-18T12:30:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mhQPzPRTWw4/hqdefault.jpg"
+    },
     {
       "video_id": "i-sgfCHgyBI",
       "channel": "TheShyHat",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=pmAtlrU0xJo",
       "published_at": "2026-12-16T17:30:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pmAtlrU0xJo/hqdefault.jpg"
-    },
-    {
-      "video_id": "t3sfSbvRuQE",
-      "channel": "Cyber_Insecurity",
-      "title": "Why do we expect AI to make zero mistakes?",
-      "link": "https://www.youtube.com/watch?v=t3sfSbvRuQE",
-      "published_at": "2026-12-16T17:05:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/t3sfSbvRuQE/hqdefault.jpg"
     }
   ]
 }
