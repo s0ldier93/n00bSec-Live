@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-18T20:41:17Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "oalabslive",
-      "title": "OALABS Christmas Special 2026",
-      "link": "https://twitch.tv/oalabslive",
-      "viewers": 88
-    }
-  ],
-  "viewers_total": 88,
+  "updated": "2026-12-18T20:51:17Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "g9gQ-FV68Uw",
