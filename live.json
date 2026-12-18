@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-18T10:11:15Z",
+  "updated": "2026-12-18T10:21:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 12
-    },
-    {
-      "platform": "twitch",
-      "name": "freshforensics",
-      "title": "\ud83d\udd10Hashcat Unleashed: Cracking PGP Secrets, LUKS, PCAPs &iOS Backups with Linux",
-      "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 10
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "XVgx_4cgy-M",
