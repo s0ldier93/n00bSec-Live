@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-18T23:10:20Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-18T23:21:16Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "hack smarter holiday boxes | ty: @0day_3301",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 3
+    }
+  ],
+  "viewers_total": 3,
   "videos": [
+    {
+      "video_id": "-pmlSQATucE",
+      "channel": "SecurityWeekly",
+      "title": "When AI Bots Start Negotiating Lawsuits",
+      "link": "https://www.youtube.com/watch?v=-pmlSQATucE",
+      "published_at": "2026-12-18T23:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-pmlSQATucE/hqdefault.jpg"
+    },
     {
       "video_id": "MaAT4g8E0GY",
       "channel": "mbcrump",
@@ -320,14 +336,6 @@
       "link": "https://www.youtube.com/watch?v=4IvYfixi8QU",
       "published_at": "2026-12-17T17:00:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4IvYfixi8QU/hqdefault.jpg"
-    },
-    {
-      "video_id": "pT1ySR5yyv4",
-      "channel": "TheGoodHackerTV",
-      "title": "As\u00ed HACKEAN tu red WIFI",
-      "link": "https://www.youtube.com/watch?v=pT1ySR5yyv4",
-      "published_at": "2026-12-17T16:45:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pT1ySR5yyv4/hqdefault.jpg"
     }
   ]
 }
