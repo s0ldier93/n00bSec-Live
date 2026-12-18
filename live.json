@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:11:17Z",
+  "updated": "2026-12-18T07:21:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 9: Next Door Neighbour",
       "link": "https://www.youtube.com/watch?v=4vVdNdq0fEk",
-      "viewers": 5
+      "viewers": 3
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "4vVdNdq0fEk",
