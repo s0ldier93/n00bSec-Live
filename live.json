@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-18T14:51:15Z",
+  "updated": "2026-12-18T15:01:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 81
+      "viewers": 73
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 18's Top Cyber News NOW! - Ep 1311",
       "link": "https://www.youtube.com/watch?v=4txGX8tcG-0",
-      "viewers": 273
+      "viewers": 246
     }
   ],
-  "viewers_total": 354,
+  "viewers_total": 319,
   "videos": [
+    {
+      "video_id": "lzsD1PUVyDM",
+      "channel": "CyberWarriorStudios",
+      "title": "EVR:RDY: A Veteran's Startup Journey & the AI Workforce Shift | Security Happy Hour ft. Erin Burns",
+      "link": "https://www.youtube.com/watch?v=lzsD1PUVyDM",
+      "published_at": "2026-12-18T14:56:51+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lzsD1PUVyDM/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "rA0Y-qIashM",
       "channel": "ProfitzTV",
@@ -329,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
       "published_at": "2026-12-16T19:50:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Z7rI-vjfLvo/hqdefault.jpg"
-    },
-    {
-      "video_id": "7iEhSIZdeHA",
-      "channel": "CyberWarriorStudios",
-      "title": "Words of the Day: Control & Choices \ud83c\udfaf Quit Controlling the Uncontrollable #Shorts",
-      "link": "https://www.youtube.com/watch?v=7iEhSIZdeHA",
-      "published_at": "2026-12-16T19:41:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7iEhSIZdeHA/hqdefault.jpg"
     }
   ]
 }
