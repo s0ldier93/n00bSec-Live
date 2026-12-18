@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:51:17Z",
+  "updated": "2026-12-18T17:01:19Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 46
+      "viewers": 49
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 51,
   "videos": [
+    {
+      "video_id": "lRlCsscD8bc",
+      "channel": "Critical_Thinking",
+      "title": "How to make AI agents speak your language",
+      "link": "https://www.youtube.com/watch?v=lRlCsscD8bc",
+      "published_at": "2026-12-18T16:30:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lRlCsscD8bc/hqdefault.jpg"
+    },
     {
       "video_id": "HtLoJRie4BI",
       "channel": "CyberWarriorStudios",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=vfRiWiD0gkw",
       "published_at": "2026-12-17T02:50:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vfRiWiD0gkw/hqdefault.jpg"
-    },
-    {
-      "video_id": "OqR0n5ZNcY4",
-      "channel": "HackerMentor",
-      "title": "La canci\u00f3n de Janet Jackson que colgaba laptops con Windows XP #shorts",
-      "link": "https://www.youtube.com/watch?v=OqR0n5ZNcY4",
-      "published_at": "2026-12-16T23:40:46+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OqR0n5ZNcY4/hqdefault.jpg"
     }
   ]
 }
