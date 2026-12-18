@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T19:21:16Z",
+  "updated": "2026-12-18T19:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "oalabslive",
       "title": "OALABS Christmas Special 2026",
       "link": "https://twitch.tv/oalabslive",
-      "viewers": 109
+      "viewers": 118
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "State of Simply Cyber Q4 2026",
       "link": "https://www.youtube.com/watch?v=TlsmlW7BNGk",
-      "viewers": 86
+      "viewers": 83
     }
   ],
-  "viewers_total": 195,
+  "viewers_total": 201,
   "videos": [
     {
       "video_id": "85eYUNrXE7M",
