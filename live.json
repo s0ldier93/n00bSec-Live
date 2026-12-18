@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T15:51:17Z",
+  "updated": "2026-12-18T16:01:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 52
+      "viewers": 50
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 50,
   "videos": [
     {
       "video_id": "HtLoJRie4BI",
