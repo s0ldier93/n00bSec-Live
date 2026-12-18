@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-18T14:41:17Z",
+  "updated": "2026-12-18T14:51:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 101
+      "viewers": 81
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 18's Top Cyber News NOW! - Ep 1311",
       "link": "https://www.youtube.com/watch?v=4txGX8tcG-0",
-      "viewers": 281
+      "viewers": 273
     }
   ],
-  "viewers_total": 382,
+  "viewers_total": 354,
   "videos": [
     {
       "video_id": "rA0Y-qIashM",
