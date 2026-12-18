@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-18T03:01:16Z",
+  "updated": "2026-12-18T03:10:40Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "b7h30",
-      "title": "Avatar Legends campaign ep2 with @dmnickm | not the blue people | !discord !botcmds",
-      "link": "https://twitch.tv/b7h30",
-      "viewers": 12
-    },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers...",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 20
+      "viewers": 21
     },
     {
       "platform": "twitch",
@@ -31,17 +24,10 @@
     },
     {
       "platform": "youtube",
-      "name": "B7H30",
-      "title": "Avatar Legends campaign ep2 | not the blue people",
-      "link": "https://www.youtube.com/watch?v=WUjgwNTjDFg",
-      "viewers": 1
-    },
-    {
-      "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers...",
       "link": "https://www.youtube.com/watch?v=nWJyNeHAeo0",
-      "viewers": 43
+      "viewers": 56
     },
     {
       "platform": "youtube",
@@ -51,7 +37,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 80,
+  "viewers_total": 81,
   "videos": [
     {
       "video_id": "nWJyNeHAeo0",
