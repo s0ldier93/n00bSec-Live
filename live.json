@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T00:11:16Z",
+  "updated": "2026-12-18T00:21:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 9
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Metroid Prime 4",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 17,
   "videos": [
     {
       "video_id": "rDSSYFP8wOY",
