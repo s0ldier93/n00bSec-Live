@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T03:11:15Z",
+  "updated": "2026-12-18T03:21:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking PGP Secrets, LUKS, PCAPs &iOS Backups with Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers...",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 21
+      "viewers": 19
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "hack_smarter",
       "title": "[LIVE] - O Come, All Ye Hackers...",
       "link": "https://www.youtube.com/watch?v=nWJyNeHAeo0",
-      "viewers": 56
+      "viewers": 59
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 83,
+  "viewers_total": 85,
   "videos": [
     {
       "video_id": "nWJyNeHAeo0",
