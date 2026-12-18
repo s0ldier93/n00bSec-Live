@@ -1,16 +1,32 @@
 {
-  "updated": "2026-12-18T15:10:52Z",
+  "updated": "2026-12-18T15:21:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 56
+      "viewers": 47
     }
   ],
-  "viewers_total": 56,
+  "viewers_total": 47,
   "videos": [
+    {
+      "video_id": "NfFL0H2B5xc",
+      "channel": "TheLaluka",
+      "title": "Chromium Recompiles the Poisoned Cache for You #shorts",
+      "link": "https://www.youtube.com/watch?v=NfFL0H2B5xc",
+      "published_at": "2026-12-18T15:20:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NfFL0H2B5xc/hqdefault.jpg"
+    },
+    {
+      "video_id": "3k5_8V0oxNI",
+      "channel": "SecurityWeekly",
+      "title": "When AI Safety Blocks Cyber Defenders",
+      "link": "https://www.youtube.com/watch?v=3k5_8V0oxNI",
+      "published_at": "2026-12-18T15:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3k5_8V0oxNI/hqdefault.jpg"
+    },
     {
       "video_id": "lzsD1PUVyDM",
       "channel": "CyberWarriorStudios",
@@ -315,22 +331,6 @@
       "link": "https://www.youtube.com/watch?v=fvV2jXQvaKI",
       "published_at": "2026-12-16T22:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fvV2jXQvaKI/hqdefault.jpg"
-    },
-    {
-      "video_id": "MUaiY9ht7KU",
-      "channel": "ProfitzTV",
-      "title": "Paying GOLD just to get a sleeping bag buff?! Seriously?!",
-      "link": "https://www.youtube.com/watch?v=MUaiY9ht7KU",
-      "published_at": "2026-12-16T20:35:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MUaiY9ht7KU/hqdefault.jpg"
-    },
-    {
-      "video_id": "Z7rI-vjfLvo",
-      "channel": "JohnHammond010",
-      "title": "Stripe as C2?",
-      "link": "https://www.youtube.com/watch?v=Z7rI-vjfLvo",
-      "published_at": "2026-12-16T19:50:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z7rI-vjfLvo/hqdefault.jpg"
     }
   ]
 }
