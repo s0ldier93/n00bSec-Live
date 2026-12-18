@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:31:16Z",
+  "updated": "2026-12-18T06:21:14Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Fate of The Galaxy",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 5,
   "videos": [
     {
       "video_id": "O9Rnu7atnxk",
