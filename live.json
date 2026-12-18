@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T01:50:40Z",
+  "updated": "2026-12-18T02:01:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Avatar Legends campaign ep2 with @dmnickm | not the blue people | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 15
+      "viewers": 20
     },
     {
       "platform": "twitch",
       "name": "HaxrByte",
       "title": "[LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
       "link": "https://twitch.tv/HaxrByte",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "HaxrByte",
       "title": "\ud83d\udcf1 [LIVE] Use CTFs to Think Like a Hacker \u2014 Pentester Tradecraft (17 Dec 2026)",
       "link": "https://www.youtube.com/watch?v=0jAOqHztZs4",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "rDSSYFP8wOY",
