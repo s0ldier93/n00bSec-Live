@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:01:16Z",
+  "updated": "2026-12-18T07:11:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,11 +20,19 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 9: Next Door Neighbour",
       "link": "https://www.youtube.com/watch?v=4vVdNdq0fEk",
-      "viewers": 3
+      "viewers": 5
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 10,
   "videos": [
+    {
+      "video_id": "4vVdNdq0fEk",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 9: Next Door Neighbour",
+      "link": "https://www.youtube.com/watch?v=4vVdNdq0fEk",
+      "published_at": "2026-12-18T06:40:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4vVdNdq0fEk/hqdefault.jpg"
+    },
     {
       "video_id": "ESWo812HW1U",
       "channel": "Khaos_Farbauti",
@@ -336,14 +344,6 @@
       "link": "https://www.youtube.com/watch?v=5hbFnFjMyNI",
       "published_at": "2026-12-16T17:00:12+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5hbFnFjMyNI/hqdefault.jpg"
-    },
-    {
-      "video_id": "O7zWMJ9A6LE",
-      "channel": "Infosec WIzard",
-      "title": "Catching a PHP Reverse Shell",
-      "link": "https://www.youtube.com/watch?v=O7zWMJ9A6LE",
-      "published_at": "2026-12-16T16:57:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O7zWMJ9A6LE/hqdefault.jpg"
     }
   ]
 }
