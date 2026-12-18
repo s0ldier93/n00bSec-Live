@@ -1,16 +1,25 @@
 {
-  "updated": "2026-12-18T20:31:17Z",
+  "updated": "2026-12-18T20:41:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "oalabslive",
       "title": "OALABS Christmas Special 2026",
       "link": "https://twitch.tv/oalabslive",
-      "viewers": 92
+      "viewers": 88
     }
   ],
-  "viewers_total": 92,
+  "viewers_total": 88,
   "videos": [
+    {
+      "video_id": "g9gQ-FV68Uw",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 24's Top Cyber News NOW! - Ep 1315",
+      "link": "https://www.youtube.com/watch?v=g9gQ-FV68Uw",
+      "published_at": "2026-12-18T20:30:40+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g9gQ-FV68Uw/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "mbsbI3BRNDM",
       "channel": "gerald_auger_simplycyber",
@@ -325,14 +334,6 @@
       "link": "https://www.youtube.com/watch?v=sT9XOoqwp_g",
       "published_at": "2026-12-17T14:17:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sT9XOoqwp_g/hqdefault.jpg"
-    },
-    {
-      "video_id": "O86eH0IV7VE",
-      "channel": "GingerHacker",
-      "title": "ThreatLocker Cybersecurity Bootcamp: Hands-On Training That Opens Doors #shorts",
-      "link": "https://www.youtube.com/watch?v=O86eH0IV7VE",
-      "published_at": "2026-12-17T12:57:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O86eH0IV7VE/hqdefault.jpg"
     }
   ]
 }
