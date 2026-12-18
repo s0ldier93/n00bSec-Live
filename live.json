@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:11:16Z",
+  "updated": "2026-12-18T08:21:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "XVgx_4cgy-M",
+      "channel": "Pour1nfo",
+      "title": "PARLONS PROGRAMMES : Parler politique sans les clivages en jouant  #shorts",
+      "link": "https://www.youtube.com/watch?v=XVgx_4cgy-M",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XVgx_4cgy-M/hqdefault.jpg"
+    },
     {
       "video_id": "4vVdNdq0fEk",
       "channel": "censoredHacker",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=3qHNhxZPB_Y",
       "published_at": "2026-12-16T17:01:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3qHNhxZPB_Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "5hbFnFjMyNI",
-      "channel": "mbcrump",
-      "title": "PS5 and PS4 Game Roundup: Incantation, GODBREAKERS and More",
-      "link": "https://www.youtube.com/watch?v=5hbFnFjMyNI",
-      "published_at": "2026-12-16T17:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5hbFnFjMyNI/hqdefault.jpg"
     }
   ]
 }
