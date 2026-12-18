@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-18T22:20:22Z",
+  "updated": "2026-12-18T23:10:20Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "MaAT4g8E0GY",
+      "channel": "mbcrump",
+      "title": "Jordy's PS5 14.xx Release Plans: What the Developer Said",
+      "link": "https://www.youtube.com/watch?v=MaAT4g8E0GY",
+      "published_at": "2026-12-18T23:00:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MaAT4g8E0GY/hqdefault.jpg"
+    },
+    {
+      "video_id": "7rzxRHpmnTw",
+      "channel": "HackerMentor",
+      "title": "Nestl\u00e9, ransomware Akira y MediaTek: 3 alertas de ciberseguridad #shorts",
+      "link": "https://www.youtube.com/watch?v=7rzxRHpmnTw",
+      "published_at": "2026-12-18T23:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7rzxRHpmnTw/hqdefault.jpg"
+    },
     {
       "video_id": "sQDlJpbzqpQ",
       "channel": "SecurityWeekly",
@@ -312,22 +328,6 @@
       "link": "https://www.youtube.com/watch?v=pT1ySR5yyv4",
       "published_at": "2026-12-17T16:45:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pT1ySR5yyv4/hqdefault.jpg"
-    },
-    {
-      "video_id": "qIvl8BtdRZI",
-      "channel": "Critical_Thinking",
-      "title": "AI agents can have attention deficit too",
-      "link": "https://www.youtube.com/watch?v=qIvl8BtdRZI",
-      "published_at": "2026-12-17T16:30:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qIvl8BtdRZI/hqdefault.jpg"
-    },
-    {
-      "video_id": "eWUIdclxs60",
-      "channel": "TheLaluka",
-      "title": "Who Needs Extension Developer Mode? #shorts",
-      "link": "https://www.youtube.com/watch?v=eWUIdclxs60",
-      "published_at": "2026-12-17T15:22:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eWUIdclxs60/hqdefault.jpg"
     }
   ]
 }
