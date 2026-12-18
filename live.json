@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-18T05:11:15Z",
+  "updated": "2026-12-18T05:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd10Hashcat Unleashed: Cracking PGP Secrets, LUKS, PCAPs &iOS Backups with Linux",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -16,8 +16,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "O9Rnu7atnxk",
+      "channel": "HackerMentor",
+      "title": "As\u00ed funciona una p\u00e1gina falsa de inicio de sesi\u00f3n (phishing) #shorts",
+      "link": "https://www.youtube.com/watch?v=O9Rnu7atnxk",
+      "published_at": "2026-12-18T05:23:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/O9Rnu7atnxk/hqdefault.jpg"
+    },
     {
       "video_id": "nWJyNeHAeo0",
       "channel": "hack_smarter",
@@ -329,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=Rxspk432hWI",
       "published_at": "2026-12-16T16:45:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Rxspk432hWI/hqdefault.jpg"
-    },
-    {
-      "video_id": "15MdCc-m720",
-      "channel": "Critical_Thinking",
-      "title": "From BLIND to full disclosure",
-      "link": "https://www.youtube.com/watch?v=15MdCc-m720",
-      "published_at": "2026-12-16T16:30:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/15MdCc-m720/hqdefault.jpg"
     }
   ]
 }
