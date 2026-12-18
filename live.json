@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-18T21:10:33Z",
+  "updated": "2026-12-18T21:30:28Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-h_-YV9NxTU",
+      "channel": "TheShyHat",
+      "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
+      "link": "https://www.youtube.com/watch?v=-h_-YV9NxTU",
+      "published_at": "2026-12-18T21:21:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-h_-YV9NxTU/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "qey_dCzvfkI",
       "channel": "TheShyHat",
@@ -319,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=TxWGtfWwgyw",
       "published_at": "2026-12-17T15:20:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TxWGtfWwgyw/hqdefault.jpg"
-    },
-    {
-      "video_id": "jotdE5W-mlI",
-      "channel": "ProfitzTV",
-      "title": "Imagine Dying to a TORCH in a High-End WoW Raid \ud83d\ude02 #Shorts",
-      "link": "https://www.youtube.com/watch?v=jotdE5W-mlI",
-      "published_at": "2026-12-17T15:15:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jotdE5W-mlI/hqdefault.jpg"
     }
   ]
 }
