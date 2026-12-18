@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-18T15:21:17Z",
+  "updated": "2026-12-18T15:31:18Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "la fibre 8G enfin! je conf mon firewall  Netgate 6100 MAX/pfsense+",
       "link": "https://twitch.tv/topklean",
-      "viewers": 47
+      "viewers": 54
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 54,
   "videos": [
+    {
+      "video_id": "5T0u-04-CmY",
+      "channel": "TheLaluka",
+      "title": "Is Your Browser on the List? #shorts",
+      "link": "https://www.youtube.com/watch?v=5T0u-04-CmY",
+      "published_at": "2026-12-18T15:22:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/5T0u-04-CmY/hqdefault.jpg"
+    },
     {
       "video_id": "NfFL0H2B5xc",
       "channel": "TheLaluka",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=WLxwnjtayuQ",
       "published_at": "2026-12-16T22:00:56+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WLxwnjtayuQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "fvV2jXQvaKI",
-      "channel": "SecurityWeekly",
-      "title": "Stop Blaming Organizations for Every Breach",
-      "link": "https://www.youtube.com/watch?v=fvV2jXQvaKI",
-      "published_at": "2026-12-16T22:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fvV2jXQvaKI/hqdefault.jpg"
     }
   ]
 }
