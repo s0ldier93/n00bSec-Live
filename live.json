@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-18T12:40:24Z",
+  "updated": "2026-12-18T13:00:41Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "1XdBDTTQ8jo",
+      "channel": "GingerHacker",
+      "title": "Is Security+ Worth It? How the Certification Helps on the Job #shorts",
+      "link": "https://www.youtube.com/watch?v=1XdBDTTQ8jo",
+      "published_at": "2026-12-18T12:55:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1XdBDTTQ8jo/hqdefault.jpg"
+    },
     {
       "video_id": "mhQPzPRTWw4",
       "channel": "TheGoodHackerTV",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=0d5HxEVFH8w",
       "published_at": "2026-12-16T18:00:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0d5HxEVFH8w/hqdefault.jpg"
-    },
-    {
-      "video_id": "pmAtlrU0xJo",
-      "channel": "HaxrByte",
-      "title": "Two Hackers. One Big Difference.",
-      "link": "https://www.youtube.com/watch?v=pmAtlrU0xJo",
-      "published_at": "2026-12-16T17:30:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pmAtlrU0xJo/hqdefault.jpg"
     }
   ]
 }
