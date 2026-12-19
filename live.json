@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-19T09:51:16Z",
+  "updated": "2026-12-19T10:01:17Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking & News",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 2
-    },
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "Hunter of all Hunters!  Bloodborne Plat Hunt",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 1
+      "viewers": 3
     }
   ],
   "viewers_total": 3,
