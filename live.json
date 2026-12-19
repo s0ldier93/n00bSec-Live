@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T15:01:18Z",
+  "updated": "2026-12-19T15:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "1Password: We have a hardened human firewall | LinkedIn-Style Recruiter Pitch: \"Hold My Beer\"  | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 21
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -16,8 +16,16 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 22,
   "videos": [
+    {
+      "video_id": "ipwxobkLiEA",
+      "channel": "ippsec",
+      "title": "HackTheBox - Enigma",
+      "link": "https://www.youtube.com/watch?v=ipwxobkLiEA",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ipwxobkLiEA/hqdefault.jpg"
+    },
     {
       "video_id": "g1M46m_3Zfs",
       "channel": "ElPinguinoDeMario",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=Mr15z3-czZw",
       "published_at": "2026-12-17T23:00:40+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Mr15z3-czZw/hqdefault.jpg"
-    },
-    {
-      "video_id": "r6AsRCcYnig",
-      "channel": "SecurityWeekly",
-      "title": "AI Finds the One Server You Missed",
-      "link": "https://www.youtube.com/watch?v=r6AsRCcYnig",
-      "published_at": "2026-12-17T23:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r6AsRCcYnig/hqdefault.jpg"
     }
   ]
 }
