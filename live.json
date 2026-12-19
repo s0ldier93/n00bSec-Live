@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T07:31:17Z",
+  "updated": "2026-12-19T07:41:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd13Android Lab: Taking Full Control with ADB & Linux\ud83d\udc27",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 23,
   "videos": [
     {
       "video_id": "bUEZa5A2ehY",
