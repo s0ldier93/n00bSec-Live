@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T10:30:55Z",
+  "updated": "2026-12-19T10:41:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "Hunter of all Hunters!  Bloodborne Plat Hunt",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "b-OzENk4Ag4",
+      "channel": "keylogin",
+      "title": "Lord of the Rings Online (LIVE RO/EN) | Explor\u0103m P\u0103m\u00e2ntul de Mijloc! \u2694\ufe0f",
+      "link": "https://www.youtube.com/watch?v=b-OzENk4Ag4",
+      "published_at": "2026-12-19T10:27:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b-OzENk4Ag4/hqdefault.jpg"
+    },
     {
       "video_id": "bUEZa5A2ehY",
       "channel": "hack_smarter",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=r1t-ZLr0bKg",
       "published_at": "2026-12-17T19:45:54+00:00",
       "thumbnail": "https://i.ytimg.com/vi/r1t-ZLr0bKg/hqdefault.jpg"
-    },
-    {
-      "video_id": "Fl4j0v_0_8g",
-      "channel": "mttaggart",
-      "title": "The First Annual IFIN Awards (Presented by TTI)",
-      "link": "https://www.youtube.com/watch?v=Fl4j0v_0_8g",
-      "published_at": "2026-12-17T17:56:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Fl4j0v_0_8g/hqdefault.jpg"
     }
   ]
 }
