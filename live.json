@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-19T02:41:17Z",
+  "updated": "2026-12-19T02:50:42Z",
   "streams": [
     {
       "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hack smarter holiday boxes | ty: @probablyoverbuilt",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 11
+      "name": "hack_smarter",
+      "title": "[LIVE] - Friday Night Hacking!",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 7
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "[LIVE] - Friday Night Hacking!",
+      "link": "https://www.youtube.com/watch?v=kXl8zYF12oI",
+      "viewers": 17
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 24,
   "videos": [
+    {
+      "video_id": "kXl8zYF12oI",
+      "channel": "hack_smarter",
+      "title": "[LIVE] - Friday Night Hacking!",
+      "link": "https://www.youtube.com/watch?v=kXl8zYF12oI",
+      "published_at": "2026-12-19T02:44:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kXl8zYF12oI/hqdefault.jpg"
+    },
     {
       "video_id": "-pmlSQATucE",
       "channel": "SecurityWeekly",
@@ -327,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=EWba0w9p3eY",
       "published_at": "2026-12-17T17:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EWba0w9p3eY/hqdefault.jpg"
-    },
-    {
-      "video_id": "4IvYfixi8QU",
-      "channel": "Hackavis",
-      "title": "As\u00ed te DOXEAN en 10 minutos con OSINT (y c\u00f3mo evitarlo)",
-      "link": "https://www.youtube.com/watch?v=4IvYfixi8QU",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4IvYfixi8QU/hqdefault.jpg"
     }
   ]
 }
