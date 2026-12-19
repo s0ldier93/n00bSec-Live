@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-19T16:10:29Z",
+  "updated": "2026-12-19T16:40:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-rY-OjVXPpY",
+      "channel": "IC_null",
+      "title": "A scammer is born! Kanye... East?! | #zersiax on #Twitch",
+      "link": "https://www.youtube.com/watch?v=-rY-OjVXPpY",
+      "published_at": "2026-12-19T16:33:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-rY-OjVXPpY/hqdefault.jpg"
+    },
     {
       "video_id": "u2fWKgpLrm0",
       "channel": "HaxrByte",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=4vVdNdq0fEk",
       "published_at": "2026-12-18T06:40:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4vVdNdq0fEk/hqdefault.jpg"
-    },
-    {
-      "video_id": "ESWo812HW1U",
-      "channel": "Khaos_Farbauti",
-      "title": "Peu de journalistes \u00e0 la TV",
-      "link": "https://www.youtube.com/watch?v=ESWo812HW1U",
-      "published_at": "2026-12-18T06:36:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ESWo812HW1U/hqdefault.jpg"
     }
   ]
 }
