@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19T14:31:17Z",
+  "updated": "2026-12-19T14:41:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "1Password: We have a hardened human firewall | LinkedIn-Style Recruiter Pitch: \"Hold My Beer\"  | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 9
+      "viewers": 12
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox easy AD machine, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 7
+      "viewers": 4
     }
   ],
   "viewers_total": 16,
