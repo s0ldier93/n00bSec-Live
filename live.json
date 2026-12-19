@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:11:17Z",
+  "updated": "2026-12-19T22:21:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "N4TdH8tdrhg",
+      "channel": "ProfitzTV",
+      "title": "INVENTORY FULL?! BUT I NEED EVERYTHING! \ud83e\udd2f\ud83c\udf92 #Shorts",
+      "link": "https://www.youtube.com/watch?v=N4TdH8tdrhg",
+      "published_at": "2026-12-19T22:12:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/N4TdH8tdrhg/hqdefault.jpg"
+    },
     {
       "video_id": "A1JprxnJqlo",
       "channel": "MSec",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=3k5_8V0oxNI",
       "published_at": "2026-12-18T15:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3k5_8V0oxNI/hqdefault.jpg"
-    },
-    {
-      "video_id": "lzsD1PUVyDM",
-      "channel": "CyberWarriorStudios",
-      "title": "EVR:RDY: A Veteran's Startup Journey & the AI Workforce Shift | Security Happy Hour ft. Erin Burns",
-      "link": "https://www.youtube.com/watch?v=lzsD1PUVyDM",
-      "published_at": "2026-12-18T14:56:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lzsD1PUVyDM/hqdefault.jpg"
     }
   ]
 }
