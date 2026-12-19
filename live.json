@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:31:16Z",
+  "updated": "2026-12-19T23:41:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -27,7 +27,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
-      "viewers": 3
+      "viewers": 1
     }
   ],
   "viewers_total": 14,
