@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:41:17Z",
+  "updated": "2026-12-19T15:51:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
       "link": "https://www.youtube.com/watch?v=7WIkMSj5aLU",
       "published_at": "2026-12-19T15:32:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7WIkMSj5aLU/hqdefault.jpg"
+    },
+    {
+      "video_id": "BJCG30xsqu4",
+      "channel": "SecurityWeekly",
+      "title": "AI Wearables Are Recording Your Entire Life",
+      "link": "https://www.youtube.com/watch?v=BJCG30xsqu4",
+      "published_at": "2026-12-19T15:30:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/BJCG30xsqu4/hqdefault.jpg"
     },
     {
       "video_id": "IW2jpjsA2z0",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=O9Rnu7atnxk",
       "published_at": "2026-12-18T05:23:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/O9Rnu7atnxk/hqdefault.jpg"
-    },
-    {
-      "video_id": "nWJyNeHAeo0",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - O Come, All Ye Hackers...",
-      "link": "https://www.youtube.com/watch?v=nWJyNeHAeo0",
-      "published_at": "2026-12-18T02:12:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nWJyNeHAeo0/hqdefault.jpg"
     }
   ]
 }
