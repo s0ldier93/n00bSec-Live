@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19T00:21:17Z",
+  "updated": "2026-12-19T00:31:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "CyberWarriorStudios",
       "title": "EVR:RDY: A Veteran's Startup Journey & the AI Workforce Shift | Security Happy Hour ft. Erin Burns",
       "link": "https://twitch.tv/CyberWarriorStudios",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 18
+      "viewers": 13
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "-pmlSQATucE",
