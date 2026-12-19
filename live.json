@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-19T13:10:29Z",
-  "streams": [],
+  "updated": "2026-12-19T13:31:17Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "hadzah_fr",
+      "title": "hackthebox insane -> Rebound, no ia",
+      "link": "https://twitch.tv/hadzah_fr",
+      "viewers": 0
+    }
+  ],
   "viewers_total": 0,
   "videos": [
     {
