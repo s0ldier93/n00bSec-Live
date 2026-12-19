@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19T21:41:16Z",
+  "updated": "2026-12-19T21:51:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 36
+      "viewers": 29
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 36,
   "videos": [
     {
       "video_id": "A1JprxnJqlo",
