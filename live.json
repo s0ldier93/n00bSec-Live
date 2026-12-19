@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:00:44Z",
+  "updated": "2026-12-19T03:01:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 0
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 60,
+  "viewers_total": 66,
   "videos": [
     {
       "video_id": "grgwgO3XCOY",
