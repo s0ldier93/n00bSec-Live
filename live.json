@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T03:41:16Z",
+  "updated": "2026-12-19T03:51:18Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udd13Android Lab: Taking Full Control with ADB & Linux\ud83d\udc27",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "hack_smarter",
@@ -13,24 +20,24 @@
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 15
+      "viewers": 16
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "[LIVE] - Friday Night Hacking!",
       "link": "https://www.youtube.com/watch?v=kXl8zYF12oI",
-      "viewers": 43
+      "viewers": 41
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
       "link": "https://www.youtube.com/watch?v=grgwgO3XCOY",
-      "viewers": 5
+      "viewers": 3
     }
   ],
-  "viewers_total": 92,
+  "viewers_total": 91,
   "videos": [
     {
       "video_id": "grgwgO3XCOY",
