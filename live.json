@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T19:21:17Z",
+  "updated": "2026-12-19T19:31:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 24
     }
   ],
-  "viewers_total": 30,
+  "viewers_total": 24,
   "videos": [
     {
       "video_id": "cK5fpqPtX6E",
