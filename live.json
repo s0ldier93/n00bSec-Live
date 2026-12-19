@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-19T11:01:18Z",
+  "updated": "2026-12-19T11:20:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "cybertechvibes",
       "title": "Hunter of all Hunters!  Bloodborne Plat Hunt",
       "link": "https://twitch.tv/cybertechvibes",
-      "viewers": 3
-    },
-    {
-      "platform": "youtube",
-      "name": "keylogin",
-      "title": "Lord of the Rings Online (LIVE RO/EN) | Explor\u0103m P\u0103m\u00e2ntul de Mijloc! \u2694\ufe0f",
-      "link": "https://www.youtube.com/watch?v=b-OzENk4Ag4",
       "viewers": 1
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 1,
   "videos": [
     {
       "video_id": "b-OzENk4Ag4",
