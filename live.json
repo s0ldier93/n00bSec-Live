@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-19T16:01:18Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "b7h30",
-      "title": "1Password: We have a hardened human firewall | LinkedIn-Style Recruiter Pitch: \"Hold My Beer\"  | oscp study | !discord !botcmds",
-      "link": "https://twitch.tv/b7h30",
-      "viewers": 30
-    }
-  ],
-  "viewers_total": 30,
+  "updated": "2026-12-19T16:10:29Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "u2fWKgpLrm0",
+      "channel": "HaxrByte",
+      "title": "You're Using Hack The Box Wrong (Level Up Now)",
+      "link": "https://www.youtube.com/watch?v=u2fWKgpLrm0",
+      "published_at": "2026-12-19T16:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/u2fWKgpLrm0/hqdefault.jpg"
+    },
     {
       "video_id": "7WIkMSj5aLU",
       "channel": "TheGoodHackerTV",
@@ -327,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=ESWo812HW1U",
       "published_at": "2026-12-18T06:36:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ESWo812HW1U/hqdefault.jpg"
-    },
-    {
-      "video_id": "O9Rnu7atnxk",
-      "channel": "HackerMentor",
-      "title": "As\u00ed funciona una p\u00e1gina falsa de inicio de sesi\u00f3n (phishing) #shorts",
-      "link": "https://www.youtube.com/watch?v=O9Rnu7atnxk",
-      "published_at": "2026-12-18T05:23:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/O9Rnu7atnxk/hqdefault.jpg"
     }
   ]
 }
