@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-19T18:01:17Z",
+  "updated": "2026-12-19T18:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 18
+      "viewers": 28
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 28,
   "videos": [
+    {
+      "video_id": "cK5fpqPtX6E",
+      "channel": "JohnHammond010",
+      "title": "Catching ClickFix Chains",
+      "link": "https://www.youtube.com/watch?v=cK5fpqPtX6E",
+      "published_at": "2026-12-19T17:46:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cK5fpqPtX6E/hqdefault.jpg"
+    },
     {
       "video_id": "0S5db8pIq40",
       "channel": "mbcrump",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=mhQPzPRTWw4",
       "published_at": "2026-12-18T12:30:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mhQPzPRTWw4/hqdefault.jpg"
-    },
-    {
-      "video_id": "i-sgfCHgyBI",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 14 - Malware Awareness - The Pickpocket",
-      "link": "https://www.youtube.com/watch?v=i-sgfCHgyBI",
-      "published_at": "2026-12-18T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/i-sgfCHgyBI/hqdefault.jpg"
     }
   ]
 }
