@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-19T11:31:17Z",
+  "updated": "2026-12-19T12:10:22Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-zF21Ny4tPo",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 15 - Network Traffic Analysis - Who turned Out the Lights?",
+      "link": "https://www.youtube.com/watch?v=-zF21Ny4tPo",
+      "published_at": "2026-12-19T12:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-zF21Ny4tPo/hqdefault.jpg"
+    },
     {
       "video_id": "b-OzENk4Ag4",
       "channel": "keylogin",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=XPYGlPvmw2A",
       "published_at": "2026-12-17T21:36:51+00:00",
       "thumbnail": "https://i.ytimg.com/vi/XPYGlPvmw2A/hqdefault.jpg"
-    },
-    {
-      "video_id": "r1t-ZLr0bKg",
-      "channel": "NahamSec",
-      "title": "Hacky Holidays Giveaway Stream",
-      "link": "https://www.youtube.com/watch?v=r1t-ZLr0bKg",
-      "published_at": "2026-12-17T19:45:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/r1t-ZLr0bKg/hqdefault.jpg"
     }
   ]
 }
