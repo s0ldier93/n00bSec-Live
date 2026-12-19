@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T02:50:42Z",
+  "updated": "2026-12-19T02:51:15Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,6 +7,13 @@
       "title": "[LIVE] - Friday Night Hacking!",
       "link": "https://twitch.tv/hack_smarter",
       "viewers": 7
+    },
+    {
+      "platform": "twitch",
+      "name": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
+      "link": "https://twitch.tv/TheShyHat",
+      "viewers": 0
     },
     {
       "platform": "youtube",
