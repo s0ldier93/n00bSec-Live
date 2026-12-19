@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-19T20:11:16Z",
+  "updated": "2026-12-19T20:21:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 16
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 30
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://www.youtube.com/watch?v=meKArLcCJbU",
-      "viewers": 44
+      "viewers": 37
     }
   ],
-  "viewers_total": 88,
+  "viewers_total": 84,
   "videos": [
     {
       "video_id": "meKArLcCJbU",
