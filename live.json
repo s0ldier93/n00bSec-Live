@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-19T15:31:17Z",
+  "updated": "2026-12-19T15:41:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "1Password: We have a hardened human firewall | LinkedIn-Style Recruiter Pitch: \"Hold My Beer\"  | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 23
-    },
-    {
-      "platform": "twitch",
-      "name": "hadzah_fr",
-      "title": "hackthebox easy AD machine, no ia",
-      "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 8
+      "viewers": 26
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 26,
   "videos": [
+    {
+      "video_id": "7WIkMSj5aLU",
+      "channel": "TheGoodHackerTV",
+      "title": "Esta IA GRATIS hackea webs sin restricciones",
+      "link": "https://www.youtube.com/watch?v=7WIkMSj5aLU",
+      "published_at": "2026-12-19T15:32:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7WIkMSj5aLU/hqdefault.jpg"
+    },
     {
       "video_id": "IW2jpjsA2z0",
       "channel": "TheLaluka",
@@ -334,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=nWJyNeHAeo0",
       "published_at": "2026-12-18T02:12:54+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nWJyNeHAeo0/hqdefault.jpg"
-    },
-    {
-      "video_id": "rDSSYFP8wOY",
-      "channel": "HackerMentor",
-      "title": "Tablets nuevas con un virus de f\u00e1brica: as\u00ed revisas la tuya #shorts",
-      "link": "https://www.youtube.com/watch?v=rDSSYFP8wOY",
-      "published_at": "2026-12-17T23:39:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rDSSYFP8wOY/hqdefault.jpg"
     }
   ]
 }
