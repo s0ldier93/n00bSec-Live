@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-19T14:01:18Z",
+  "updated": "2026-12-19T14:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox easy AD machine, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 4
+      "viewers": 7
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 7,
   "videos": [
     {
       "video_id": "lN4_4LpBax4",
