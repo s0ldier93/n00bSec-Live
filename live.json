@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T02:51:15Z",
+  "updated": "2026-12-19T03:00:44Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "[LIVE] - Friday Night Hacking!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 7
+      "viewers": 13
     },
     {
       "platform": "twitch",
@@ -20,11 +20,26 @@
       "name": "hack_smarter",
       "title": "[LIVE] - Friday Night Hacking!",
       "link": "https://www.youtube.com/watch?v=kXl8zYF12oI",
-      "viewers": 17
+      "viewers": 44
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
+      "link": "https://www.youtube.com/watch?v=grgwgO3XCOY",
+      "viewers": 3
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 60,
   "videos": [
+    {
+      "video_id": "grgwgO3XCOY",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
+      "link": "https://www.youtube.com/watch?v=grgwgO3XCOY",
+      "published_at": "2026-12-19T02:50:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/grgwgO3XCOY/hqdefault.jpg"
+    },
     {
       "video_id": "kXl8zYF12oI",
       "channel": "hack_smarter",
@@ -341,14 +356,6 @@
       "link": "https://www.youtube.com/watch?v=pak5rQvwTfk",
       "published_at": "2026-12-17T17:00:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/pak5rQvwTfk/hqdefault.jpg"
-    },
-    {
-      "video_id": "EWba0w9p3eY",
-      "channel": "mbcrump",
-      "title": "PS4 14.04 Jailbreak Released and GoldHEN 2.4b19 Updated",
-      "link": "https://www.youtube.com/watch?v=EWba0w9p3eY",
-      "published_at": "2026-12-17T17:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EWba0w9p3eY/hqdefault.jpg"
     }
   ]
 }
