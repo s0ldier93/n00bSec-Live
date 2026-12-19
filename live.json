@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-19T12:10:22Z",
+  "updated": "2026-12-19T13:10:29Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "lN4_4LpBax4",
+      "channel": "GingerHacker",
+      "title": "From Air Force Electrician to Cybersecurity: Security+ in 30 Days #shorts",
+      "link": "https://www.youtube.com/watch?v=lN4_4LpBax4",
+      "published_at": "2026-12-19T13:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lN4_4LpBax4/hqdefault.jpg"
+    },
     {
       "video_id": "-zF21Ny4tPo",
       "channel": "TheShyHat",
@@ -319,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=hjb0qN2_jJ4",
       "published_at": "2026-12-17T22:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hjb0qN2_jJ4/hqdefault.jpg"
-    },
-    {
-      "video_id": "XPYGlPvmw2A",
-      "channel": "CyberWarriorStudios",
-      "title": "AI. Hacks. Breaches. Don't Let It Steal Your Peace of Mind \ud83d\udee1\ufe0f #Shorts",
-      "link": "https://www.youtube.com/watch?v=XPYGlPvmw2A",
-      "published_at": "2026-12-17T21:36:51+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XPYGlPvmw2A/hqdefault.jpg"
     }
   ]
 }
