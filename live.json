@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:01:16Z",
+  "updated": "2026-12-19T23:11:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "MSec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://www.youtube.com/watch?v=A1JprxnJqlo",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "youtube",
@@ -30,8 +30,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "6Hm_V_jjdt8",
+      "channel": "mbcrump",
+      "title": "PatchDL 0.3.17 Explains Failed PS5 and PS4 Game Updates",
+      "link": "https://www.youtube.com/watch?v=6Hm_V_jjdt8",
+      "published_at": "2026-12-19T23:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6Hm_V_jjdt8/hqdefault.jpg"
+    },
     {
       "video_id": "LQhvGpJZ8-g",
       "channel": "ProfitzTV",
@@ -348,14 +356,6 @@
       "link": "https://www.youtube.com/watch?v=HtLoJRie4BI",
       "published_at": "2026-12-18T15:38:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/HtLoJRie4BI/hqdefault.jpg"
-    },
-    {
-      "video_id": "5T0u-04-CmY",
-      "channel": "TheLaluka",
-      "title": "Is Your Browser on the List? #shorts",
-      "link": "https://www.youtube.com/watch?v=5T0u-04-CmY",
-      "published_at": "2026-12-18T15:22:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5T0u-04-CmY/hqdefault.jpg"
     }
   ]
 }
