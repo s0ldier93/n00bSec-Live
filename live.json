@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T20:41:17Z",
+  "updated": "2026-12-19T20:51:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 22
+      "viewers": 23
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://www.youtube.com/watch?v=meKArLcCJbU",
-      "viewers": 59
+      "viewers": 65
     }
   ],
-  "viewers_total": 104,
+  "viewers_total": 111,
   "videos": [
     {
       "video_id": "meKArLcCJbU",
