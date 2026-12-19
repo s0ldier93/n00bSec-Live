@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19T22:40:45Z",
+  "updated": "2026-12-19T22:51:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 10,
   "videos": [
     {
       "video_id": "LQhvGpJZ8-g",
