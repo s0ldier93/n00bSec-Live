@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-19T20:00:52Z",
+  "updated": "2026-12-19T20:11:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 8
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 28
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Saturdays are for... HACKING!",
       "link": "https://www.youtube.com/watch?v=meKArLcCJbU",
-      "viewers": 31
+      "viewers": 44
     }
   ],
-  "viewers_total": 64,
+  "viewers_total": 88,
   "videos": [
     {
       "video_id": "meKArLcCJbU",
@@ -32,6 +32,14 @@
       "link": "https://www.youtube.com/watch?v=meKArLcCJbU",
       "published_at": "2026-12-19T19:51:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/meKArLcCJbU/hqdefault.jpg"
+    },
+    {
+      "video_id": "JDxOankq7e8",
+      "channel": "CyberWarriorStudios",
+      "title": "Do You Still Need a SIEM? Build a Custom AI Agent \ud83e\udd16 #securityhappyhour",
+      "link": "https://www.youtube.com/watch?v=JDxOankq7e8",
+      "published_at": "2026-12-19T19:40:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/JDxOankq7e8/hqdefault.jpg"
     },
     {
       "video_id": "cK5fpqPtX6E",
@@ -341,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=rA0Y-qIashM",
       "published_at": "2026-12-18T13:24:13+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rA0Y-qIashM/hqdefault.jpg"
-    },
-    {
-      "video_id": "1XdBDTTQ8jo",
-      "channel": "GingerHacker",
-      "title": "Is Security+ Worth It? How the Certification Helps on the Job #shorts",
-      "link": "https://www.youtube.com/watch?v=1XdBDTTQ8jo",
-      "published_at": "2026-12-18T12:55:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1XdBDTTQ8jo/hqdefault.jpg"
     }
   ]
 }
