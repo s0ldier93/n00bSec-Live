@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-19T16:40:23Z",
+  "updated": "2026-12-19T17:10:30Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "0S5db8pIq40",
+      "channel": "mbcrump",
+      "title": "CellEngine Shows Minecraft PS3 Edition Running on PS5",
+      "link": "https://www.youtube.com/watch?v=0S5db8pIq40",
+      "published_at": "2026-12-19T17:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0S5db8pIq40/hqdefault.jpg"
+    },
+    {
+      "video_id": "FaEh4lXz0O0",
+      "channel": "Cyber_Insecurity",
+      "title": "Nvidia will not sell you a cheap GPU.",
+      "link": "https://www.youtube.com/watch?v=FaEh4lXz0O0",
+      "published_at": "2026-12-19T17:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FaEh4lXz0O0/hqdefault.jpg"
+    },
     {
       "video_id": "-rY-OjVXPpY",
       "channel": "IC_null",
@@ -311,22 +327,6 @@
       "link": "https://www.youtube.com/watch?v=i-sgfCHgyBI",
       "published_at": "2026-12-18T12:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/i-sgfCHgyBI/hqdefault.jpg"
-    },
-    {
-      "video_id": "XVgx_4cgy-M",
-      "channel": "Pour1nfo",
-      "title": "PARLONS PROGRAMMES : Parler politique sans les clivages en jouant  #shorts",
-      "link": "https://www.youtube.com/watch?v=XVgx_4cgy-M",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XVgx_4cgy-M/hqdefault.jpg"
-    },
-    {
-      "video_id": "4vVdNdq0fEk",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 9: Next Door Neighbour",
-      "link": "https://www.youtube.com/watch?v=4vVdNdq0fEk",
-      "published_at": "2026-12-18T06:40:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4vVdNdq0fEk/hqdefault.jpg"
     }
   ]
 }
