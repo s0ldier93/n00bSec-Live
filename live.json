@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:31:16Z",
+  "updated": "2026-12-19T22:40:45Z",
   "streams": [
     {
       "platform": "twitch",
@@ -21,10 +21,33 @@
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://www.youtube.com/watch?v=A1JprxnJqlo",
       "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
+      "viewers": 1
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "LQhvGpJZ8-g",
+      "channel": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
+      "published_at": "2026-12-19T22:34:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LQhvGpJZ8-g/hqdefault.jpg"
+    },
+    {
+      "video_id": "sQ6g89VVWm0",
+      "channel": "mbcrump",
+      "title": "PS5 14.00 / 14.10 Jailbreak Released! Let's try it!",
+      "link": "https://www.youtube.com/watch?v=sQ6g89VVWm0",
+      "published_at": "2026-12-19T22:27:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sQ6g89VVWm0/hqdefault.jpg"
+    },
     {
       "video_id": "N4TdH8tdrhg",
       "channel": "ProfitzTV",
@@ -333,22 +356,6 @@
       "link": "https://www.youtube.com/watch?v=5T0u-04-CmY",
       "published_at": "2026-12-18T15:22:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5T0u-04-CmY/hqdefault.jpg"
-    },
-    {
-      "video_id": "NfFL0H2B5xc",
-      "channel": "TheLaluka",
-      "title": "Chromium Recompiles the Poisoned Cache for You #shorts",
-      "link": "https://www.youtube.com/watch?v=NfFL0H2B5xc",
-      "published_at": "2026-12-18T15:20:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NfFL0H2B5xc/hqdefault.jpg"
-    },
-    {
-      "video_id": "3k5_8V0oxNI",
-      "channel": "SecurityWeekly",
-      "title": "When AI Safety Blocks Cyber Defenders",
-      "link": "https://www.youtube.com/watch?v=3k5_8V0oxNI",
-      "published_at": "2026-12-18T15:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3k5_8V0oxNI/hqdefault.jpg"
     }
   ]
 }
