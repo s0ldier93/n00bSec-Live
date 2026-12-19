@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-19T14:41:16Z",
+  "updated": "2026-12-19T14:51:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "1Password: We have a hardened human firewall | LinkedIn-Style Recruiter Pitch: \"Hold My Beer\"  | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 12
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "hadzah_fr",
       "title": "hackthebox easy AD machine, no ia",
       "link": "https://twitch.tv/hadzah_fr",
-      "viewers": 4
+      "viewers": 2
     }
   ],
-  "viewers_total": 16,
+  "viewers_total": 19,
   "videos": [
+    {
+      "video_id": "g1M46m_3Zfs",
+      "channel": "ElPinguinoDeMario",
+      "title": "C\u00f3mo LEEN tus chats por culpa de los WebSockets",
+      "link": "https://www.youtube.com/watch?v=g1M46m_3Zfs",
+      "published_at": "2026-12-19T14:39:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g1M46m_3Zfs/hqdefault.jpg"
+    },
     {
       "video_id": "lN4_4LpBax4",
       "channel": "GingerHacker",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=r6AsRCcYnig",
       "published_at": "2026-12-17T23:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/r6AsRCcYnig/hqdefault.jpg"
-    },
-    {
-      "video_id": "hjb0qN2_jJ4",
-      "channel": "SecurityWeekly",
-      "title": "AI Is Great, Until Its Not - PSW #957",
-      "link": "https://www.youtube.com/watch?v=hjb0qN2_jJ4",
-      "published_at": "2026-12-17T22:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/hjb0qN2_jJ4/hqdefault.jpg"
     }
   ]
 }
