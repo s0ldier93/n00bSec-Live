@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:11:17Z",
+  "updated": "2026-12-19T07:21:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,34 @@
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 14
+      "viewers": 13
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
       "link": "https://www.youtube.com/watch?v=9DXZBvSAy5U",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 22,
   "videos": [
+    {
+      "video_id": "bUEZa5A2ehY",
+      "channel": "hack_smarter",
+      "title": "Evasive // Windows Hacking",
+      "link": "https://www.youtube.com/watch?v=bUEZa5A2ehY",
+      "published_at": "2026-12-19T06:06:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/bUEZa5A2ehY/hqdefault.jpg"
+    },
+    {
+      "video_id": "9DXZBvSAy5U",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
+      "link": "https://www.youtube.com/watch?v=9DXZBvSAy5U",
+      "published_at": "2026-12-19T05:21:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9DXZBvSAy5U/hqdefault.jpg"
+    },
     {
       "video_id": "grgwgO3XCOY",
       "channel": "TheShyHat",
@@ -333,22 +349,6 @@
       "link": "https://www.youtube.com/watch?v=3ysWwQtJd9Q",
       "published_at": "2026-12-17T17:12:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3ysWwQtJd9Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "oEVa4s6Q09U",
-      "channel": "ElPinguinoDeMario",
-      "title": "El Mercado Actual de la Ciberseguridad (y c\u00f3mo encontrar tu primer empleo)",
-      "link": "https://www.youtube.com/watch?v=oEVa4s6Q09U",
-      "published_at": "2026-12-17T17:01:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/oEVa4s6Q09U/hqdefault.jpg"
-    },
-    {
-      "video_id": "pak5rQvwTfk",
-      "channel": "Cyber_Insecurity",
-      "title": "A cloud refusal killed the pentest.",
-      "link": "https://www.youtube.com/watch?v=pak5rQvwTfk",
-      "published_at": "2026-12-17T17:00:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pak5rQvwTfk/hqdefault.jpg"
     }
   ]
 }
