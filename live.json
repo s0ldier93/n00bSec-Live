@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:31:17Z",
+  "updated": "2026-12-20T06:41:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Inari",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 1
+      "viewers": 3
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "4i-Q4nSxMXU",
