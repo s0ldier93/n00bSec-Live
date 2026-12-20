@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:01:17Z",
+  "updated": "2026-12-20T07:21:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 16
+      "viewers": 13
     },
     {
       "platform": "twitch",
@@ -23,8 +23,16 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 18,
   "videos": [
+    {
+      "video_id": "QUWpaSZeRLw",
+      "channel": "GingerHacker",
+      "title": "That Cover we wish we had fully",
+      "link": "https://www.youtube.com/watch?v=QUWpaSZeRLw",
+      "published_at": "2026-12-20T06:55:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QUWpaSZeRLw/hqdefault.jpg"
+    },
     {
       "video_id": "4i-Q4nSxMXU",
       "channel": "GingerHacker",
@@ -341,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=DlWI9qUow4c",
       "published_at": "2026-12-18T17:46:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DlWI9qUow4c/hqdefault.jpg"
-    },
-    {
-      "video_id": "SPnPlYwV6iI",
-      "channel": "Cyber_Insecurity",
-      "title": "I managed AI like a Fortune 100. It broke.",
-      "link": "https://www.youtube.com/watch?v=SPnPlYwV6iI",
-      "published_at": "2026-12-18T17:04:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SPnPlYwV6iI/hqdefault.jpg"
     }
   ]
 }
