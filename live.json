@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T01:01:17Z",
+  "updated": "2026-12-20T01:11:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds en VALORANT | salgamos de hierro 3 \ud83d\ude0e",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 6
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 17
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -44,7 +44,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 34,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
