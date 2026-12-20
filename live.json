@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:40:52Z",
+  "updated": "2026-12-20T14:51:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "b7h30",
       "title": "Olive the other reindeer has a terrible password | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 1
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 32
+      "viewers": 28
     },
     {
       "platform": "twitch",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 110,
+  "viewers_total": 111,
   "videos": [
     {
       "video_id": "fGY6W3SZZrQ",
