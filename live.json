@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-20T23:11:15Z",
+  "updated": "2026-12-20T23:20:16Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "kWYPXRBCCSU",
+      "channel": "mbcrump",
+      "title": "PS5 Discord NG Adds Game Base Voice Chat and Go Live",
+      "link": "https://www.youtube.com/watch?v=kWYPXRBCCSU",
+      "published_at": "2026-12-20T23:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kWYPXRBCCSU/hqdefault.jpg"
+    },
     {
       "video_id": "t3hIs0TQJQk",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=b-OzENk4Ag4",
       "published_at": "2026-12-19T10:27:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/b-OzENk4Ag4/hqdefault.jpg"
-    },
-    {
-      "video_id": "bUEZa5A2ehY",
-      "channel": "hack_smarter",
-      "title": "Evasive // Windows Hacking",
-      "link": "https://www.youtube.com/watch?v=bUEZa5A2ehY",
-      "published_at": "2026-12-19T06:06:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/bUEZa5A2ehY/hqdefault.jpg"
     }
   ]
 }
