@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:11:17Z",
+  "updated": "2026-12-20T04:21:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 14
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -30,8 +30,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 23,
   "videos": [
+    {
+      "video_id": "9jSWg-gmFGg",
+      "channel": "pebl3",
+      "title": "A teddy bear left two million family voice messages online with no password.",
+      "link": "https://www.youtube.com/watch?v=9jSWg-gmFGg",
+      "published_at": "2026-12-20T03:54:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9jSWg-gmFGg/hqdefault.jpg"
+    },
     {
       "video_id": "xAY9wV7HNzA",
       "channel": "OALabsLive",
@@ -348,14 +356,6 @@
       "link": "https://www.youtube.com/watch?v=vdo9eVbLlic",
       "published_at": "2026-12-18T17:00:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/vdo9eVbLlic/hqdefault.jpg"
-    },
-    {
-      "video_id": "lRlCsscD8bc",
-      "channel": "Critical_Thinking",
-      "title": "How to make AI agents speak your language",
-      "link": "https://www.youtube.com/watch?v=lRlCsscD8bc",
-      "published_at": "2026-12-18T16:30:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lRlCsscD8bc/hqdefault.jpg"
     }
   ]
 }
