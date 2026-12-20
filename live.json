@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:51:16Z",
+  "updated": "2026-12-20T04:01:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
+      "viewers": 17
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
