@@ -1,33 +1,40 @@
 {
-  "updated": "2026-12-20T17:00:53Z",
+  "updated": "2026-12-20T17:10:56Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "C'est bient\u00f4t No\u00ebl ! | THM Epoch",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 35
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 1
+      "viewers": 2
+    },
+    {
+      "platform": "twitch",
+      "name": "pebl3",
+      "title": "External Pentest | Stavenhurst on Pebble Labs | !discord !youtube",
+      "link": "https://twitch.tv/pebl3",
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 71
+      "viewers": 73
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Do Data Breaches Still Matter?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -35,10 +42,41 @@
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://www.youtube.com/watch?v=x3VFP4rMW5M",
       "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "pebl3",
+      "title": "External Pentest | Stavenhurst on Pebble Labs",
+      "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
+      "viewers": 12
     }
   ],
-  "viewers_total": 110,
+  "viewers_total": 128,
   "videos": [
+    {
+      "video_id": "17B-1agO7NI",
+      "channel": "Infosec WIzard",
+      "title": "One CompTIA Cert, Then Go Technical",
+      "link": "https://www.youtube.com/watch?v=17B-1agO7NI",
+      "published_at": "2026-12-20T17:03:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/17B-1agO7NI/hqdefault.jpg"
+    },
+    {
+      "video_id": "4elmAVHf5EI",
+      "channel": "OALabsLive",
+      "title": "Can You Trust AI Malware Reports?",
+      "link": "https://www.youtube.com/watch?v=4elmAVHf5EI",
+      "published_at": "2026-12-20T17:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4elmAVHf5EI/hqdefault.jpg"
+    },
+    {
+      "video_id": "X2KV4explHo",
+      "channel": "mbcrump",
+      "title": "PKG Zone Preview Inside the PS5 Store Interface",
+      "link": "https://www.youtube.com/watch?v=X2KV4explHo",
+      "published_at": "2026-12-20T17:00:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X2KV4explHo/hqdefault.jpg"
+    },
     {
       "video_id": "4nBySrb_ZZw",
       "channel": "Cyber_Insecurity",
@@ -46,6 +84,22 @@
       "link": "https://www.youtube.com/watch?v=4nBySrb_ZZw",
       "published_at": "2026-12-20T16:58:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4nBySrb_ZZw/hqdefault.jpg"
+    },
+    {
+      "video_id": "x3VFP4rMW5M",
+      "channel": "MSec",
+      "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=x3VFP4rMW5M",
+      "published_at": "2026-12-20T16:57:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/x3VFP4rMW5M/hqdefault.jpg"
+    },
+    {
+      "video_id": "ebOW5mNRVAs",
+      "channel": "pebl3",
+      "title": "External Pentest | Stavenhurst on Pebble Labs",
+      "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
+      "published_at": "2026-12-20T16:50:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ebOW5mNRVAs/hqdefault.jpg"
     },
     {
       "video_id": "XEUQtIkwMo4",
@@ -318,46 +372,6 @@
       "link": "https://www.youtube.com/watch?v=grgwgO3XCOY",
       "published_at": "2026-12-19T02:50:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/grgwgO3XCOY/hqdefault.jpg"
-    },
-    {
-      "video_id": "kXl8zYF12oI",
-      "channel": "hack_smarter",
-      "title": "[LIVE] - Friday Night Hacking!",
-      "link": "https://www.youtube.com/watch?v=kXl8zYF12oI",
-      "published_at": "2026-12-19T02:44:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kXl8zYF12oI/hqdefault.jpg"
-    },
-    {
-      "video_id": "-pmlSQATucE",
-      "channel": "SecurityWeekly",
-      "title": "When AI Bots Start Negotiating Lawsuits",
-      "link": "https://www.youtube.com/watch?v=-pmlSQATucE",
-      "published_at": "2026-12-18T23:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-pmlSQATucE/hqdefault.jpg"
-    },
-    {
-      "video_id": "MaAT4g8E0GY",
-      "channel": "mbcrump",
-      "title": "Jordy's PS5 14.xx Release Plans: What the Developer Said",
-      "link": "https://www.youtube.com/watch?v=MaAT4g8E0GY",
-      "published_at": "2026-12-18T23:00:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MaAT4g8E0GY/hqdefault.jpg"
-    },
-    {
-      "video_id": "7rzxRHpmnTw",
-      "channel": "HackerMentor",
-      "title": "Nestl\u00e9, ransomware Akira y MediaTek: 3 alertas de ciberseguridad #shorts",
-      "link": "https://www.youtube.com/watch?v=7rzxRHpmnTw",
-      "published_at": "2026-12-18T23:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7rzxRHpmnTw/hqdefault.jpg"
-    },
-    {
-      "video_id": "sQDlJpbzqpQ",
-      "channel": "SecurityWeekly",
-      "title": "ARTEX, Ghostbroker, DOJ, Backups, Cisco, Amazon Bee, Clarence Darrow, and Josh Marpet - SWN #643",
-      "link": "https://www.youtube.com/watch?v=sQDlJpbzqpQ",
-      "published_at": "2026-12-18T22:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sQDlJpbzqpQ/hqdefault.jpg"
     }
   ]
 }
