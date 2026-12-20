@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:01:18Z",
+  "updated": "2026-12-20T12:11:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,18 +13,26 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 23
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 7
+      "viewers": 9
     }
   ],
-  "viewers_total": 31,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "b2Q143-C3i0",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 16 - Log Analysis - Footprints in the Snow",
+      "link": "https://www.youtube.com/watch?v=b2Q143-C3i0",
+      "published_at": "2026-12-20T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/b2Q143-C3i0/hqdefault.jpg"
+    },
     {
       "video_id": "QUWpaSZeRLw",
       "channel": "GingerHacker",
@@ -341,14 +349,6 @@
       "link": "https://www.youtube.com/watch?v=85eYUNrXE7M",
       "published_at": "2026-12-18T18:59:55+00:00",
       "thumbnail": "https://i.ytimg.com/vi/85eYUNrXE7M/hqdefault.jpg"
-    },
-    {
-      "video_id": "DlWI9qUow4c",
-      "channel": "LowLevelTV",
-      "title": "PHP situation just got worse (sort of)",
-      "link": "https://www.youtube.com/watch?v=DlWI9qUow4c",
-      "published_at": "2026-12-18T17:46:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DlWI9qUow4c/hqdefault.jpg"
     }
   ]
 }
