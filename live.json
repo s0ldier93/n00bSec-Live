@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T03:11:16Z",
+  "updated": "2026-12-20T03:21:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc27Android Hacking Lab | Root Magisk Termux SSH Osint & Password Cracking",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "youtube",
