@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-20T14:01:18Z",
+  "updated": "2026-12-20T14:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 27
+      "viewers": 24
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 63
+      "viewers": 69
     }
   ],
-  "viewers_total": 98,
+  "viewers_total": 100,
   "videos": [
     {
       "video_id": "-VR3WHjL4a4",
