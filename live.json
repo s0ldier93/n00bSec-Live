@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-20T10:51:16Z",
+  "updated": "2026-12-20T11:01:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 23
+      "viewers": 22
     }
   ],
-  "viewers_total": 26,
+  "viewers_total": 23,
   "videos": [
     {
       "video_id": "QUWpaSZeRLw",
