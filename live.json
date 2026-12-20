@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T06:41:16Z",
+  "updated": "2026-12-20T06:51:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc27Android Hacking Lab | Root Magisk Termux SSH Osint & Password Cracking",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 13
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Inari",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 4
     }
   ],
   "viewers_total": 19,
