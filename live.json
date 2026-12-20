@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-20T03:01:18Z",
+  "updated": "2026-12-20T03:11:16Z",
   "streams": [
     {
       "platform": "twitch",
-      "name": "c04tl",
-      "title": "Rankeds en VALORANT | salgamos de hierro 3 \ud83d\ude0e",
-      "link": "https://twitch.tv/c04tl",
+      "name": "freshforensics",
+      "title": "\ud83d\udc27Android Hacking Lab | Root Magisk Termux SSH Osint & Password Cracking",
+      "link": "https://twitch.tv/freshforensics",
       "viewers": 1
     },
     {
@@ -27,7 +27,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 7
+      "viewers": 8
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 30,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
