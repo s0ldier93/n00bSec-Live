@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T17:51:15Z",
+  "updated": "2026-12-20T18:01:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "I have learned, that I have learned nothing - Make suggestions for flashcards!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 12
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 29
+      "viewers": 38
     },
     {
       "platform": "twitch",
@@ -41,10 +41,10 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs",
       "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
-      "viewers": 25
+      "viewers": 22
     }
   ],
-  "viewers_total": 74,
+  "viewers_total": 84,
   "videos": [
     {
       "video_id": "17B-1agO7NI",
