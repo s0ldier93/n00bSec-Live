@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-20T02:21:16Z",
+  "updated": "2026-12-20T02:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds en VALORANT | salgamos de hierro 3 \ud83d\ude0e",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
-      "title": "hack smarter holiday boxes",
+      "title": "hack smarter holiday boxes | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 18
     },
     {
       "platform": "twitch",
@@ -24,17 +24,10 @@
     },
     {
       "platform": "twitch",
-      "name": "overgrowncarrot1",
-      "title": "Hack Smarter Not Harder",
-      "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 18
-    },
-    {
-      "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 10
+      "viewers": 11
     },
     {
       "platform": "youtube",
@@ -48,10 +41,10 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 40,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
