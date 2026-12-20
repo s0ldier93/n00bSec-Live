@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-20T16:21:16Z",
+  "updated": "2026-12-20T16:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer has a terrible password | oscp study | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 33
+      "viewers": 28
     },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "C'est bient\u00f4t No\u00ebl ! | THM Epoch",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 32
+      "viewers": 37
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 76
+      "viewers": 75
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Do Data Breaches Still Matter?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 1
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 143,
+  "viewers_total": 144,
   "videos": [
     {
       "video_id": "XEUQtIkwMo4",
