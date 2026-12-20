@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:11:16Z",
+  "updated": "2026-12-20T05:21:17Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 19
+      "viewers": 16
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 17,
   "videos": [
+    {
+      "video_id": "4i-Q4nSxMXU",
+      "channel": "GingerHacker",
+      "title": "You found it ! That Cover we wish we had",
+      "link": "https://www.youtube.com/watch?v=4i-Q4nSxMXU",
+      "published_at": "2026-12-20T04:59:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4i-Q4nSxMXU/hqdefault.jpg"
+    },
     {
       "video_id": "9jSWg-gmFGg",
       "channel": "pebl3",
@@ -334,14 +342,6 @@
       "link": "https://www.youtube.com/watch?v=SPnPlYwV6iI",
       "published_at": "2026-12-18T17:04:08+00:00",
       "thumbnail": "https://i.ytimg.com/vi/SPnPlYwV6iI/hqdefault.jpg"
-    },
-    {
-      "video_id": "vdo9eVbLlic",
-      "channel": "mbcrump",
-      "title": "PS5 14.42 and PS4 14.05 Firmware Updates: What Sony Says",
-      "link": "https://www.youtube.com/watch?v=vdo9eVbLlic",
-      "published_at": "2026-12-18T17:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vdo9eVbLlic/hqdefault.jpg"
     }
   ]
 }
