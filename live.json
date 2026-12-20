@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-20T17:41:17Z",
+  "updated": "2026-12-20T17:51:15Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "I have learned, that I have learned nothing - Make suggestions for flashcards!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 4
+      "viewers": 12
     },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 23
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Do Data Breaches Still Matter?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 8
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs",
       "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
-      "viewers": 18
+      "viewers": 25
     }
   ],
-  "viewers_total": 58,
+  "viewers_total": 74,
   "videos": [
     {
       "video_id": "17B-1agO7NI",
