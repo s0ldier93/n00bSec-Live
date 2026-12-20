@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T18:21:16Z",
+  "updated": "2026-12-20T18:31:16Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "FloraTheExplorer_cyber",
       "title": "I have learned, that I have learned nothing - Make suggestions for flashcards!",
       "link": "https://twitch.tv/FloraTheExplorer_cyber",
-      "viewers": 9
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -20,14 +20,14 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 32
+      "viewers": 27
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Do Data Breaches Still Matter?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs",
       "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
-      "viewers": 20
+      "viewers": 21
     }
   ],
-  "viewers_total": 69,
+  "viewers_total": 72,
   "videos": [
     {
       "video_id": "17B-1agO7NI",
