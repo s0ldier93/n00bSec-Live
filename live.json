@@ -1,30 +1,38 @@
 {
-  "updated": "2026-12-20T13:01:19Z",
+  "updated": "2026-12-20T13:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 26
+      "viewers": 29
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 5
+      "viewers": 29
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 61,
   "videos": [
+    {
+      "video_id": "ZtpIw6zaWk4",
+      "channel": "GingerHacker",
+      "title": "From Electrician to Cybersecurity: Robert\u2019s Career Switch #shorts",
+      "link": "https://www.youtube.com/watch?v=ZtpIw6zaWk4",
+      "published_at": "2026-12-20T12:56:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZtpIw6zaWk4/hqdefault.jpg"
+    },
     {
       "video_id": "b2Q143-C3i0",
       "channel": "TheShyHat",
@@ -341,14 +349,6 @@
       "published_at": "2026-12-18T19:46:44+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lySLSWBidLE/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "85eYUNrXE7M",
-      "channel": "mbcrump",
-      "title": "PS4 14.04 Complete Setup Guide | GoldHEN, Games, Homebrew Store & Themes",
-      "link": "https://www.youtube.com/watch?v=85eYUNrXE7M",
-      "published_at": "2026-12-18T18:59:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/85eYUNrXE7M/hqdefault.jpg"
     }
   ]
 }
