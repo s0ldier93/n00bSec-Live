@@ -1,33 +1,19 @@
 {
-  "updated": "2026-12-20T17:10:56Z",
+  "updated": "2026-12-20T17:21:16Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "Khaos_Farbauti",
-      "title": "C'est bient\u00f4t No\u00ebl ! | THM Epoch",
-      "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 27
-    },
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 10
-    },
-    {
-      "platform": "twitch",
-      "name": "topklean",
-      "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
-      "link": "https://twitch.tv/topklean",
-      "viewers": 73
+      "viewers": 19
     },
     {
       "platform": "twitch",
@@ -48,10 +34,10 @@
       "name": "pebl3",
       "title": "External Pentest | Stavenhurst on Pebble Labs",
       "link": "https://www.youtube.com/watch?v=ebOW5mNRVAs",
-      "viewers": 12
+      "viewers": 27
     }
   ],
-  "viewers_total": 128,
+  "viewers_total": 53,
   "videos": [
     {
       "video_id": "17B-1agO7NI",
@@ -60,6 +46,14 @@
       "link": "https://www.youtube.com/watch?v=17B-1agO7NI",
       "published_at": "2026-12-20T17:03:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/17B-1agO7NI/hqdefault.jpg"
+    },
+    {
+      "video_id": "qgrZ2Em2sp8",
+      "channel": "JohnHammond010",
+      "title": "DNS TXT Staging",
+      "link": "https://www.youtube.com/watch?v=qgrZ2Em2sp8",
+      "published_at": "2026-12-20T17:02:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg"
     },
     {
       "video_id": "4elmAVHf5EI",
@@ -364,14 +358,6 @@
       "link": "https://www.youtube.com/watch?v=KO9M_kxUNqE",
       "published_at": "2026-12-19T05:21:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KO9M_kxUNqE/hqdefault.jpg"
-    },
-    {
-      "video_id": "grgwgO3XCOY",
-      "channel": "TheShyHat",
-      "title": "HOLIDAY HACKING LIVE! TryHackMe Advent of Cyber + Monomoon",
-      "link": "https://www.youtube.com/watch?v=grgwgO3XCOY",
-      "published_at": "2026-12-19T02:50:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/grgwgO3XCOY/hqdefault.jpg"
     }
   ]
 }
