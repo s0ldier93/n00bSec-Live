@@ -1,44 +1,52 @@
 {
-  "updated": "2026-12-20T16:51:16Z",
+  "updated": "2026-12-20T17:00:53Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "b7h30",
-      "title": "Olive the other reindeer has a terrible password | oscp study | !discord !botcmds",
-      "link": "https://twitch.tv/b7h30",
-      "viewers": 34
-    },
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "C'est bient\u00f4t No\u00ebl ! | THM Epoch",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 41
+      "viewers": 35
+    },
+    {
+      "platform": "twitch",
+      "name": "msec",
+      "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
+      "link": "https://twitch.tv/msec",
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 75
+      "viewers": 71
     },
     {
       "platform": "twitch",
       "name": "yourcyberdoctor",
       "title": "Do Data Breaches Still Matter?",
       "link": "https://twitch.tv/yourcyberdoctor",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
-      "name": "B7H30",
-      "title": "Olive the other reindeer has a terrible password | oscp study",
-      "link": "https://www.youtube.com/watch?v=fGY6W3SZZrQ",
+      "name": "MSec",
+      "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
+      "link": "https://www.youtube.com/watch?v=x3VFP4rMW5M",
       "viewers": 1
     }
   ],
-  "viewers_total": 152,
+  "viewers_total": 110,
   "videos": [
+    {
+      "video_id": "4nBySrb_ZZw",
+      "channel": "Cyber_Insecurity",
+      "title": "Ideas are cheap. Execution is the problem.",
+      "link": "https://www.youtube.com/watch?v=4nBySrb_ZZw",
+      "published_at": "2026-12-20T16:58:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4nBySrb_ZZw/hqdefault.jpg"
+    },
     {
       "video_id": "XEUQtIkwMo4",
       "channel": "TheLaluka",
@@ -350,15 +358,6 @@
       "link": "https://www.youtube.com/watch?v=sQDlJpbzqpQ",
       "published_at": "2026-12-18T22:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sQDlJpbzqpQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "-h_-YV9NxTU",
-      "channel": "TheShyHat",
-      "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
-      "link": "https://www.youtube.com/watch?v=-h_-YV9NxTU",
-      "published_at": "2026-12-18T21:21:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-h_-YV9NxTU/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
