@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-20T00:11:16Z",
+  "updated": "2026-12-20T00:21:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 5
+      "viewers": 6
+    },
+    {
+      "platform": "twitch",
+      "name": "overgrowncarrot1",
+      "title": "Hack Smarter Not Harder",
+      "link": "https://twitch.tv/overgrowncarrot1",
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 5
+      "viewers": 7
     },
     {
       "platform": "youtube",
@@ -27,11 +34,19 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 24,
   "videos": [
+    {
+      "video_id": "xAY9wV7HNzA",
+      "channel": "OALabsLive",
+      "title": "FLARE-ON in 42 Minutes. Are CTFs Over?",
+      "link": "https://www.youtube.com/watch?v=xAY9wV7HNzA",
+      "published_at": "2026-12-20T00:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xAY9wV7HNzA/hqdefault.jpg"
+    },
     {
       "video_id": "6Hm_V_jjdt8",
       "channel": "mbcrump",
@@ -348,14 +363,6 @@
       "link": "https://www.youtube.com/watch?v=lRlCsscD8bc",
       "published_at": "2026-12-18T16:30:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lRlCsscD8bc/hqdefault.jpg"
-    },
-    {
-      "video_id": "HtLoJRie4BI",
-      "channel": "CyberWarriorStudios",
-      "title": "Active Duty to Cyber, Mental Health & AI's Impact on the Workforce \ud83c\udf7b #SecurityHappyHour",
-      "link": "https://www.youtube.com/watch?v=HtLoJRie4BI",
-      "published_at": "2026-12-18T15:38:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/HtLoJRie4BI/hqdefault.jpg"
     }
   ]
 }
