@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:41:16Z",
+  "updated": "2026-12-20T02:51:16Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 16
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -27,7 +27,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 7
+      "viewers": 9
     },
     {
       "platform": "youtube",
@@ -41,10 +41,10 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
