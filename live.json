@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-20T15:01:18Z",
+  "updated": "2026-12-20T15:11:17Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 2
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -20,25 +20,33 @@
       "name": "goproslowyo",
       "title": "hack smarter holiday boxes | ty: @msec @overgrowncarrot1",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 28
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "du r\u00e9seau 10G, presque fonctionnel et de l'app edge",
       "link": "https://twitch.tv/topklean",
-      "viewers": 76
+      "viewers": 83
     },
     {
       "platform": "youtube",
       "name": "B7H30",
       "title": "Olive the other reindeer has a terrible password | oscp study",
       "link": "https://www.youtube.com/watch?v=fGY6W3SZZrQ",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 118,
+  "viewers_total": 129,
   "videos": [
+    {
+      "video_id": "H-FIc-dEqQc",
+      "channel": "ElPinguinoDeMario",
+      "title": "C\u00f3mo Auditar la Seguridad de un Documento PDF",
+      "link": "https://www.youtube.com/watch?v=H-FIc-dEqQc",
+      "published_at": "2026-12-20T15:00:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H-FIc-dEqQc/hqdefault.jpg"
+    },
     {
       "video_id": "fGY6W3SZZrQ",
       "channel": "B7H30",
@@ -351,15 +359,6 @@
       "link": "https://www.youtube.com/watch?v=qey_dCzvfkI",
       "published_at": "2026-12-18T21:07:05+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qey_dCzvfkI/hqdefault.jpg",
-      "upcoming": true
-    },
-    {
-      "video_id": "g9gQ-FV68Uw",
-      "channel": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 24's Top Cyber News NOW! - Ep 1315",
-      "link": "https://www.youtube.com/watch?v=g9gQ-FV68Uw",
-      "published_at": "2026-12-18T20:30:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g9gQ-FV68Uw/hqdefault.jpg",
       "upcoming": true
     }
   ]
