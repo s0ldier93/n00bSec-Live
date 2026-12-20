@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:31:17Z",
+  "updated": "2026-12-20T03:40:42Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "msec",
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://twitch.tv/msec",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
@@ -35,16 +35,9 @@
       "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
       "link": "https://www.youtube.com/watch?v=A1JprxnJqlo",
       "viewers": 1
-    },
-    {
-      "platform": "youtube",
-      "name": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
-      "viewers": 1
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "xAY9wV7HNzA",
