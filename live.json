@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-21T15:27:20Z",
+  "updated": "2026-12-21T15:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 1,
+  "viewers_total": 2,
   "videos": [
+    {
+      "video_id": "Z7l9iE3RXDs",
+      "channel": "TheLaluka",
+      "title": "What Happens When Two Extensions Share One ID? #shorts",
+      "link": "https://www.youtube.com/watch?v=Z7l9iE3RXDs",
+      "published_at": "2026-12-21T15:20:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Z7l9iE3RXDs/hqdefault.jpg"
+    },
     {
       "video_id": "pw8fJJOwVCw",
       "channel": "ProfitzTV",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=N4TdH8tdrhg",
       "published_at": "2026-12-19T22:12:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/N4TdH8tdrhg/hqdefault.jpg"
-    },
-    {
-      "video_id": "A1JprxnJqlo",
-      "channel": "MSec",
-      "title": "Metroid Prime 4: Beyond (2026) First Playthrough",
-      "link": "https://www.youtube.com/watch?v=A1JprxnJqlo",
-      "published_at": "2026-12-19T21:07:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/A1JprxnJqlo/hqdefault.jpg"
     }
   ]
 }
