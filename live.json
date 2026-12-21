@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:37:19Z",
+  "updated": "2026-12-21T05:07:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "7uuMTCVj4Lw",
+      "channel": "overgrowncarrot1",
+      "title": "HackSmarter: StellarComms",
+      "link": "https://www.youtube.com/watch?v=7uuMTCVj4Lw",
+      "published_at": "2026-12-21T05:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7uuMTCVj4Lw/hqdefault.jpg"
+    },
     {
       "video_id": "kWYPXRBCCSU",
       "channel": "mbcrump",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=-zF21Ny4tPo",
       "published_at": "2026-12-19T12:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-zF21Ny4tPo/hqdefault.jpg"
-    },
-    {
-      "video_id": "b-OzENk4Ag4",
-      "channel": "keylogin",
-      "title": "Lord of the Rings Online (LIVE RO/EN) | Explor\u0103m P\u0103m\u00e2ntul de Mijloc! \u2694\ufe0f",
-      "link": "https://www.youtube.com/watch?v=b-OzENk4Ag4",
-      "published_at": "2026-12-19T10:27:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b-OzENk4Ag4/hqdefault.jpg"
     }
   ]
 }
