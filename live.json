@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:17:20Z",
+  "updated": "2026-12-21T02:27:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "chiefgyk3d",
       "title": "Anthropic Admits they Nerfed Claude | TES3:Morrowind | Cybersecurity,Rants,&Gaming on Linux|12-20-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 20
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 16,
   "videos": [
     {
       "video_id": "kWYPXRBCCSU",
