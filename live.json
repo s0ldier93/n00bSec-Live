@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-21T18:57:21Z",
+  "updated": "2026-12-21T19:06:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "F38e2-ov-QQ",
+      "channel": "TheGoodHackerTV",
+      "title": "IA gratis con API para tus scripts de hacking",
+      "link": "https://www.youtube.com/watch?v=F38e2-ov-QQ",
+      "published_at": "2026-12-21T19:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/F38e2-ov-QQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "qxzEdc1Lxq4",
+      "channel": "ElPinguinoDeMario",
+      "title": "Reto de Hacking 5000\u20ac en Premios",
+      "link": "https://www.youtube.com/watch?v=qxzEdc1Lxq4",
+      "published_at": "2026-12-21T18:56:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qxzEdc1Lxq4/hqdefault.jpg"
+    },
     {
       "video_id": "KY2Vun2_xLI",
       "channel": "Infosec WIzard",
@@ -308,22 +324,6 @@
       "link": "https://www.youtube.com/watch?v=ZtpIw6zaWk4",
       "published_at": "2026-12-20T12:56:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZtpIw6zaWk4/hqdefault.jpg"
-    },
-    {
-      "video_id": "b2Q143-C3i0",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 16 - Log Analysis - Footprints in the Snow",
-      "link": "https://www.youtube.com/watch?v=b2Q143-C3i0",
-      "published_at": "2026-12-20T12:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/b2Q143-C3i0/hqdefault.jpg"
-    },
-    {
-      "video_id": "QUWpaSZeRLw",
-      "channel": "GingerHacker",
-      "title": "That Cover we wish we had fully",
-      "link": "https://www.youtube.com/watch?v=QUWpaSZeRLw",
-      "published_at": "2026-12-20T06:55:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QUWpaSZeRLw/hqdefault.jpg"
     }
   ]
 }
