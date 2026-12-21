@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:27:20Z",
+  "updated": "2026-12-21T06:46:48Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,16 +7,9 @@
       "title": "The Angry Alchemist Plays: X-4 Foundations, Learning some of the ropes then trying the Star Wars Mod for it",
       "link": "https://twitch.tv/irasakai",
       "viewers": 6
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 11: SAY THE MAGIC WORDS",
-      "link": "https://www.youtube.com/watch?v=fxzJw3inv5E",
-      "viewers": 2
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "7uuMTCVj4Lw",
