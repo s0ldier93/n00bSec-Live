@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-21T11:26:26Z",
+  "updated": "2026-12-21T12:16:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "UGK3YcoV8wc",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 17 - Digital Forensics - Unwrap the Evidence",
+      "link": "https://www.youtube.com/watch?v=UGK3YcoV8wc",
+      "published_at": "2026-12-21T12:00:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UGK3YcoV8wc/hqdefault.jpg"
+    },
     {
       "video_id": "inRn94wZFJo",
       "channel": "DCCyberSec",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=IW2jpjsA2z0",
       "published_at": "2026-12-19T15:22:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IW2jpjsA2z0/hqdefault.jpg"
-    },
-    {
-      "video_id": "ipwxobkLiEA",
-      "channel": "ippsec",
-      "title": "HackTheBox - Enigma",
-      "link": "https://www.youtube.com/watch?v=ipwxobkLiEA",
-      "published_at": "2026-12-19T15:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ipwxobkLiEA/hqdefault.jpg"
     }
   ]
 }
