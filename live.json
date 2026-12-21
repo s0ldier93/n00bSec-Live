@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:57:21Z",
+  "updated": "2026-12-21T22:07:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "WzXN4zhvUY8",
+      "channel": "pebl3",
+      "title": "Researchers dropped nearly 300 USB sticks on a campus to see who would plug them in.",
+      "link": "https://www.youtube.com/watch?v=WzXN4zhvUY8",
+      "published_at": "2026-12-21T22:03:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WzXN4zhvUY8/hqdefault.jpg"
+    },
     {
       "video_id": "FVIT7BYmpW8",
       "channel": "SecurityWeekly",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=fGY6W3SZZrQ",
       "published_at": "2026-12-20T14:32:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fGY6W3SZZrQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "-VR3WHjL4a4",
-      "channel": "overgrowncarrot1",
-      "title": "HackSmarter: BitStream",
-      "link": "https://www.youtube.com/watch?v=-VR3WHjL4a4",
-      "published_at": "2026-12-20T13:04:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-VR3WHjL4a4/hqdefault.jpg"
     }
   ]
 }
