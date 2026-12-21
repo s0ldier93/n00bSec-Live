@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-21T14:46:45Z",
+  "updated": "2026-12-21T15:06:26Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "diGhR6AQ_fM",
+      "channel": "jarnobaselier",
+      "title": "I Found an Open-Source AI SOC That Can Investigate Cyberattacks for FREE! | AiSOC Review",
+      "link": "https://www.youtube.com/watch?v=diGhR6AQ_fM",
+      "published_at": "2026-12-21T15:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/diGhR6AQ_fM/hqdefault.jpg"
+    },
+    {
+      "video_id": "8AmtMwyo2VY",
+      "channel": "LowLevelTV",
+      "title": "Why Linux page cache vulnerabilities happen",
+      "link": "https://www.youtube.com/watch?v=8AmtMwyo2VY",
+      "published_at": "2026-12-21T14:58:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8AmtMwyo2VY/hqdefault.jpg"
+    },
     {
       "video_id": "ynlejHx3X8c",
       "channel": "ProfitzTV",
@@ -306,22 +322,6 @@
       "link": "https://www.youtube.com/watch?v=cK5fpqPtX6E",
       "published_at": "2026-12-19T17:46:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cK5fpqPtX6E/hqdefault.jpg"
-    },
-    {
-      "video_id": "0S5db8pIq40",
-      "channel": "mbcrump",
-      "title": "CellEngine Shows Minecraft PS3 Edition Running on PS5",
-      "link": "https://www.youtube.com/watch?v=0S5db8pIq40",
-      "published_at": "2026-12-19T17:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0S5db8pIq40/hqdefault.jpg"
-    },
-    {
-      "video_id": "FaEh4lXz0O0",
-      "channel": "Cyber_Insecurity",
-      "title": "Nvidia will not sell you a cheap GPU.",
-      "link": "https://www.youtube.com/watch?v=FaEh4lXz0O0",
-      "published_at": "2026-12-19T17:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FaEh4lXz0O0/hqdefault.jpg"
     }
   ]
 }
