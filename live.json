@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-21T12:16:34Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-21T13:06:56Z",
+  "streams": [
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 21's Top Cyber News NOW! - Ep 1312",
+      "link": "https://www.youtube.com/watch?v=8-OTbyIWGSs",
+      "viewers": 119
+    }
+  ],
+  "viewers_total": 119,
   "videos": [
+    {
+      "video_id": "dwXhxSu5GeA",
+      "channel": "GingerHacker",
+      "title": "SOC Burnout: How to Unplug, Recharge, and Reset #shorts",
+      "link": "https://www.youtube.com/watch?v=dwXhxSu5GeA",
+      "published_at": "2026-12-21T12:57:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dwXhxSu5GeA/hqdefault.jpg"
+    },
     {
       "video_id": "UGK3YcoV8wc",
       "channel": "TheShyHat",
@@ -314,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=BJCG30xsqu4",
       "published_at": "2026-12-19T15:30:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/BJCG30xsqu4/hqdefault.jpg"
-    },
-    {
-      "video_id": "IW2jpjsA2z0",
-      "channel": "TheLaluka",
-      "title": "Would You Trust That Extension Update? #shorts",
-      "link": "https://www.youtube.com/watch?v=IW2jpjsA2z0",
-      "published_at": "2026-12-19T15:22:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IW2jpjsA2z0/hqdefault.jpg"
     }
   ]
 }
