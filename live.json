@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-21T16:07:21Z",
+  "updated": "2026-12-21T16:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 6
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 13
+      "viewers": 20
     }
   ],
-  "viewers_total": 19,
+  "viewers_total": 24,
   "videos": [
+    {
+      "video_id": "Sd_UZhP5VOU",
+      "channel": "Critical_Thinking",
+      "title": "Creative ways to XSS you probably never thought of",
+      "link": "https://www.youtube.com/watch?v=Sd_UZhP5VOU",
+      "published_at": "2026-12-21T16:15:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Sd_UZhP5VOU/hqdefault.jpg"
+    },
     {
       "video_id": "Z7l9iE3RXDs",
       "channel": "TheLaluka",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=sQ6g89VVWm0",
       "published_at": "2026-12-19T22:27:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sQ6g89VVWm0/hqdefault.jpg"
-    },
-    {
-      "video_id": "N4TdH8tdrhg",
-      "channel": "ProfitzTV",
-      "title": "INVENTORY FULL?! BUT I NEED EVERYTHING! \ud83e\udd2f\ud83c\udf92 #Shorts",
-      "link": "https://www.youtube.com/watch?v=N4TdH8tdrhg",
-      "published_at": "2026-12-19T22:12:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/N4TdH8tdrhg/hqdefault.jpg"
     }
   ]
 }
