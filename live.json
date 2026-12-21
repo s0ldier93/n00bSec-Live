@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-21T06:57:20Z",
+  "updated": "2026-12-21T07:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: X-4 Foundations, Learning some of the ropes then trying the Star Wars Mod for it",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 7
+      "viewers": 6
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "fxzJw3inv5E",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 11: SAY THE MAGIC WORDS",
+      "link": "https://www.youtube.com/watch?v=fxzJw3inv5E",
+      "published_at": "2026-12-21T05:44:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fxzJw3inv5E/hqdefault.jpg"
+    },
     {
       "video_id": "7uuMTCVj4Lw",
       "channel": "overgrowncarrot1",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=lN4_4LpBax4",
       "published_at": "2026-12-19T13:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lN4_4LpBax4/hqdefault.jpg"
-    },
-    {
-      "video_id": "-zF21Ny4tPo",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 15 - Network Traffic Analysis - Who turned Out the Lights?",
-      "link": "https://www.youtube.com/watch?v=-zF21Ny4tPo",
-      "published_at": "2026-12-19T12:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-zF21Ny4tPo/hqdefault.jpg"
     }
   ]
 }
