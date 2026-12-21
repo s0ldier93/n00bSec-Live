@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-21T16:17:21Z",
+  "updated": "2026-12-21T16:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 20
+      "viewers": 26
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 33,
   "videos": [
+    {
+      "video_id": "XVcujk1GiKY",
+      "channel": "TheGoodHackerTV",
+      "title": "IAs de OpenAI se REBELAN  #ciberseguridad #IA #openai",
+      "link": "https://www.youtube.com/watch?v=XVcujk1GiKY",
+      "published_at": "2026-12-21T16:15:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XVcujk1GiKY/hqdefault.jpg"
+    },
     {
       "video_id": "Sd_UZhP5VOU",
       "channel": "Critical_Thinking",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=LQhvGpJZ8-g",
       "published_at": "2026-12-19T22:34:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/LQhvGpJZ8-g/hqdefault.jpg"
-    },
-    {
-      "video_id": "sQ6g89VVWm0",
-      "channel": "mbcrump",
-      "title": "PS5 14.00 / 14.10 Jailbreak Released! Let's try it!",
-      "link": "https://www.youtube.com/watch?v=sQ6g89VVWm0",
-      "published_at": "2026-12-19T22:27:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sQ6g89VVWm0/hqdefault.jpg"
     }
   ]
 }
