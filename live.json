@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21T17:07:22Z",
+  "updated": "2026-12-21T17:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 9
+      "viewers": 12
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 12,
   "videos": [
     {
       "video_id": "KY2Vun2_xLI",
@@ -20,12 +20,28 @@
       "thumbnail": "https://i.ytimg.com/vi/KY2Vun2_xLI/hqdefault.jpg"
     },
     {
+      "video_id": "A6wZKe40KBk",
+      "channel": "mbcrump",
+      "title": "OrbisNet Brings Community Online Play to PS4 Games",
+      "link": "https://www.youtube.com/watch?v=A6wZKe40KBk",
+      "published_at": "2026-12-21T17:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/A6wZKe40KBk/hqdefault.jpg"
+    },
+    {
       "video_id": "NkdzvNxydqw",
       "channel": "OALabsLive",
       "title": "Who Still Writes Their Own Code?",
       "link": "https://www.youtube.com/watch?v=NkdzvNxydqw",
       "published_at": "2026-12-21T17:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NkdzvNxydqw/hqdefault.jpg"
+    },
+    {
+      "video_id": "6KfEGuAAoMk",
+      "channel": "gerald_auger_simplycyber",
+      "title": "How Do You Handle Full Disk Encryption Without the Password? | DFIR Interview (4/5)",
+      "link": "https://www.youtube.com/watch?v=6KfEGuAAoMk",
+      "published_at": "2026-12-21T17:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6KfEGuAAoMk/hqdefault.jpg"
     },
     {
       "video_id": "sktaCWpDbcM",
@@ -316,22 +332,6 @@
       "link": "https://www.youtube.com/watch?v=QUWpaSZeRLw",
       "published_at": "2026-12-20T06:55:20+00:00",
       "thumbnail": "https://i.ytimg.com/vi/QUWpaSZeRLw/hqdefault.jpg"
-    },
-    {
-      "video_id": "4i-Q4nSxMXU",
-      "channel": "GingerHacker",
-      "title": "You found it ! That Cover we wish we had",
-      "link": "https://www.youtube.com/watch?v=4i-Q4nSxMXU",
-      "published_at": "2026-12-20T04:59:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4i-Q4nSxMXU/hqdefault.jpg"
-    },
-    {
-      "video_id": "9jSWg-gmFGg",
-      "channel": "pebl3",
-      "title": "A teddy bear left two million family voice messages online with no password.",
-      "link": "https://www.youtube.com/watch?v=9jSWg-gmFGg",
-      "published_at": "2026-12-20T03:54:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9jSWg-gmFGg/hqdefault.jpg"
     }
   ]
 }
