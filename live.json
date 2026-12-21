@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-21T08:17:21Z",
+  "updated": "2026-12-21T10:06:26Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "faY32pfvo6I",
+      "channel": "SecurityWeekly",
+      "title": "Study Gen Z to predict the future of work; did agent hype peak in 2026, and the news - ESW #490",
+      "link": "https://www.youtube.com/watch?v=faY32pfvo6I",
+      "published_at": "2026-12-21T10:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/faY32pfvo6I/hqdefault.jpg"
+    },
     {
       "video_id": "fxzJw3inv5E",
       "channel": "censoredHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=g1M46m_3Zfs",
       "published_at": "2026-12-19T14:39:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/g1M46m_3Zfs/hqdefault.jpg"
-    },
-    {
-      "video_id": "lN4_4LpBax4",
-      "channel": "GingerHacker",
-      "title": "From Air Force Electrician to Cybersecurity: Security+ in 30 Days #shorts",
-      "link": "https://www.youtube.com/watch?v=lN4_4LpBax4",
-      "published_at": "2026-12-19T13:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/lN4_4LpBax4/hqdefault.jpg"
     }
   ]
 }
