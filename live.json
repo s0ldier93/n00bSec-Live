@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:17:20Z",
+  "updated": "2026-12-21T06:27:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,10 +13,10 @@
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 11: SAY THE MAGIC WORDS",
       "link": "https://www.youtube.com/watch?v=fxzJw3inv5E",
-      "viewers": 5
+      "viewers": 2
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "7uuMTCVj4Lw",
