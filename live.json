@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-21T13:47:20Z",
+  "updated": "2026-12-21T13:57:20Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 21's Top Cyber News NOW! - Ep 1312",
       "link": "https://www.youtube.com/watch?v=8-OTbyIWGSs",
-      "viewers": 271
+      "viewers": 270
     }
   ],
-  "viewers_total": 271,
+  "viewers_total": 270,
   "videos": [
+    {
+      "video_id": "VafuT3TivvA",
+      "channel": "NahamSec",
+      "title": "I Made Over $500K Finding SSRF Bugs. Here\u2019s Everything I Know.",
+      "link": "https://www.youtube.com/watch?v=VafuT3TivvA",
+      "published_at": "2026-12-21T13:45:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VafuT3TivvA/hqdefault.jpg"
+    },
     {
       "video_id": "dwXhxSu5GeA",
       "channel": "GingerHacker",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=7WIkMSj5aLU",
       "published_at": "2026-12-19T15:32:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7WIkMSj5aLU/hqdefault.jpg"
-    },
-    {
-      "video_id": "BJCG30xsqu4",
-      "channel": "SecurityWeekly",
-      "title": "AI Wearables Are Recording Your Entire Life",
-      "link": "https://www.youtube.com/watch?v=BJCG30xsqu4",
-      "published_at": "2026-12-19T15:30:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/BJCG30xsqu4/hqdefault.jpg"
     }
   ]
 }
