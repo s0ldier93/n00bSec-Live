@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-21T03:37:20Z",
+  "updated": "2026-12-21T03:47:20Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "c04tl",
-      "title": "Rankeds en VALORANT",
-      "link": "https://twitch.tv/c04tl",
-      "viewers": 1
-    },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
@@ -20,10 +13,10 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: X-4 Foundations, Learning some of the ropes then trying the Star Wars Mod for it",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 21,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "kWYPXRBCCSU",
