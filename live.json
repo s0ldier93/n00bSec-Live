@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-21T03:07:21Z",
+  "updated": "2026-12-21T03:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Rankeds en VALORANT",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 3
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Anthropic Admits they Nerfed Claude | TES3:Morrowind | Cybersecurity,Rants,&Gaming on Linux|12-20-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 20
+      "viewers": 18
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: X-4 Foundations, Learning some of the ropes then trying the Star Wars Mod for it",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 6
+      "viewers": 4
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 23,
   "videos": [
     {
       "video_id": "kWYPXRBCCSU",
