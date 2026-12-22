@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-22T07:56:51Z",
+  "updated": "2026-12-22T08:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs | ty: @theshyhat",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 28
+      "viewers": 25
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 25,
   "videos": [
+    {
+      "video_id": "eKhjFbJEpvY",
+      "channel": "pebl3",
+      "title": "Social Engineering vs. The World's Most Tired Help Desk | GoProSlowYo Animated",
+      "link": "https://www.youtube.com/watch?v=eKhjFbJEpvY",
+      "published_at": "2026-12-22T07:49:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eKhjFbJEpvY/hqdefault.jpg"
+    },
     {
       "video_id": "4OVN9iKUnSs",
       "channel": "censoredHacker",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=t3hIs0TQJQk",
       "published_at": "2026-12-20T20:31:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/t3hIs0TQJQk/hqdefault.jpg"
-    },
-    {
-      "video_id": "arJDC71v-bY",
-      "channel": "GingerHacker",
-      "title": "Bambu Tool Box ",
-      "link": "https://www.youtube.com/watch?v=arJDC71v-bY",
-      "published_at": "2026-12-20T20:27:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/arJDC71v-bY/hqdefault.jpg"
     }
   ]
 }
