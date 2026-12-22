@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-22T23:07:21Z",
+  "updated": "2026-12-22T23:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS | MARTINIAD hacksmarter",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
+      "viewers": 32
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "osxs66mjRMY",
+      "channel": "SecurityWeekly",
+      "title": "The Race Between Encryption and Computing",
+      "link": "https://www.youtube.com/watch?v=osxs66mjRMY",
+      "published_at": "2026-12-22T23:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/osxs66mjRMY/hqdefault.jpg"
+    },
     {
       "video_id": "jZXyYp8mN4Y",
       "channel": "pebl3",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=A6wZKe40KBk",
       "published_at": "2026-12-21T17:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/A6wZKe40KBk/hqdefault.jpg"
-    },
-    {
-      "video_id": "NkdzvNxydqw",
-      "channel": "OALabsLive",
-      "title": "Who Still Writes Their Own Code?",
-      "link": "https://www.youtube.com/watch?v=NkdzvNxydqw",
-      "published_at": "2026-12-21T17:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NkdzvNxydqw/hqdefault.jpg"
     }
   ]
 }
