@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-22T02:37:19Z",
+  "updated": "2026-12-22T02:47:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Modem Crashed | Homelab Rebuild Progress Updates | Cybersecurity,Rants,&Gaming on Linux|12-21-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 20
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "pebble labs box",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 5
+      "viewers": 8
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 34,
   "videos": [
     {
       "video_id": "7OZb8QYprU8",
