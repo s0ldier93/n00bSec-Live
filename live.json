@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22T17:17:20Z",
+  "updated": "2026-12-22T17:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 7
+      "viewers": 17
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 17,
   "videos": [
     {
       "video_id": "S8ZrJ1tST6c",
@@ -26,6 +26,14 @@
       "link": "https://www.youtube.com/watch?v=Mcqj30VK7Ic",
       "published_at": "2026-12-22T17:00:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Mcqj30VK7Ic/hqdefault.jpg"
+    },
+    {
+      "video_id": "M4ySWdN-Bao",
+      "channel": "OALabsLive",
+      "title": "Malware Slopocalypse",
+      "link": "https://www.youtube.com/watch?v=M4ySWdN-Bao",
+      "published_at": "2026-12-22T17:00:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/M4ySWdN-Bao/hqdefault.jpg"
     },
     {
       "video_id": "tM3XRr8ByVc",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=5PoTs-RBO0g",
       "published_at": "2026-12-21T15:00:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5PoTs-RBO0g/hqdefault.jpg"
-    },
-    {
-      "video_id": "diGhR6AQ_fM",
-      "channel": "jarnobaselier",
-      "title": "I Found an Open-Source AI SOC That Can Investigate Cyberattacks for FREE! | AiSOC Review",
-      "link": "https://www.youtube.com/watch?v=diGhR6AQ_fM",
-      "published_at": "2026-12-21T15:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/diGhR6AQ_fM/hqdefault.jpg"
     }
   ]
 }
