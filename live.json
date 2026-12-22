@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-22T03:37:21Z",
+  "updated": "2026-12-22T03:47:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Modem Crashed | Homelab Rebuild Progress Updates | Cybersecurity,Rants,&Gaming on Linux|12-21-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 41
+      "viewers": 63
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "pebble labs box",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Monday Night Hacking!!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 9
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 5
+      "viewers": 8
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Monday Night Hacking!!",
       "link": "https://www.youtube.com/watch?v=-INq4jmH-eI",
-      "viewers": 48
+      "viewers": 45
     },
     {
       "platform": "youtube",
@@ -44,7 +44,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 111,
+  "viewers_total": 135,
   "videos": [
     {
       "video_id": "-INq4jmH-eI",
