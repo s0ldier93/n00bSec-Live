@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T06:07:20Z",
+  "updated": "2026-12-22T06:16:49Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 7
+      "viewers": 12
     },
     {
       "platform": "twitch",
@@ -17,13 +17,20 @@
     },
     {
       "platform": "youtube",
+      "name": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 12: Neighbourhood Watch",
+      "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
+      "viewers": 1
+    },
+    {
+      "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 35,
   "videos": [
     {
       "video_id": "-INq4jmH-eI",
