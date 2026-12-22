@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-22T16:16:32Z",
+  "updated": "2026-12-22T16:26:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "UutwQRCQbYM",
+      "channel": "Critical_Thinking",
+      "title": "Some SKILLs are more valuable than others",
+      "link": "https://www.youtube.com/watch?v=UutwQRCQbYM",
+      "published_at": "2026-12-22T16:15:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/UutwQRCQbYM/hqdefault.jpg"
+    },
+    {
+      "video_id": "Gn7oA1c9rfQ",
+      "channel": "GingerHacker",
+      "title": "Your Personal Data Is for Sale. Here's Proof.",
+      "link": "https://www.youtube.com/watch?v=Gn7oA1c9rfQ",
+      "published_at": "2026-12-22T16:13:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Gn7oA1c9rfQ/hqdefault.jpg"
+    },
     {
       "video_id": "tXYc6HYupzA",
       "channel": "LuNiZz",
@@ -308,22 +324,6 @@
       "link": "https://www.youtube.com/watch?v=iLWl3edKKb8",
       "published_at": "2026-12-21T14:27:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/iLWl3edKKb8/hqdefault.jpg"
-    },
-    {
-      "video_id": "dcVVAvEgPIM",
-      "channel": "GingerHacker",
-      "title": "A New Foundation. The Same Mission. A Bigger Impact.",
-      "link": "https://www.youtube.com/watch?v=dcVVAvEgPIM",
-      "published_at": "2026-12-21T14:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dcVVAvEgPIM/hqdefault.jpg"
-    },
-    {
-      "video_id": "VafuT3TivvA",
-      "channel": "NahamSec",
-      "title": "I Made Over $500K Finding SSRF Bugs. Here\u2019s Everything I Know.",
-      "link": "https://www.youtube.com/watch?v=VafuT3TivvA",
-      "published_at": "2026-12-21T13:45:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VafuT3TivvA/hqdefault.jpg"
     }
   ]
 }
