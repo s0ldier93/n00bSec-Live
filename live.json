@@ -1,37 +1,45 @@
 {
-  "updated": "2026-12-22T06:17:20Z",
+  "updated": "2026-12-22T06:27:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 12
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 24
+      "viewers": 22
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 12: Neighbourhood Watch",
+      "title": "Advent of Cyber 2026 \u2013 Day 12: Last Cookie Standing",
       "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "viewers": 2
+      "viewers": 1
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 35,
   "videos": [
+    {
+      "video_id": "4OVN9iKUnSs",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 12: Last Cookie Standing",
+      "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
+      "published_at": "2026-12-22T06:03:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4OVN9iKUnSs/hqdefault.jpg"
+    },
     {
       "video_id": "-INq4jmH-eI",
       "channel": "hack_smarter",
@@ -345,14 +353,6 @@
       "link": "https://www.youtube.com/watch?v=17B-1agO7NI",
       "published_at": "2026-12-20T17:03:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/17B-1agO7NI/hqdefault.jpg"
-    },
-    {
-      "video_id": "qgrZ2Em2sp8",
-      "channel": "JohnHammond010",
-      "title": "DNS TXT Staging",
-      "link": "https://www.youtube.com/watch?v=qgrZ2Em2sp8",
-      "published_at": "2026-12-20T17:02:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qgrZ2Em2sp8/hqdefault.jpg"
     }
   ]
 }
