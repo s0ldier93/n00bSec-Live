@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T02:56:45Z",
+  "updated": "2026-12-22T02:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "Modem Crashed | Homelab Rebuild Progress Updates | Cybersecurity,Rants,&Gaming on Linux|12-21-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 26
+      "viewers": 20
     },
     {
       "platform": "twitch",
@@ -16,6 +16,13 @@
       "viewers": 6
     },
     {
+      "platform": "twitch",
+      "name": "TheShyHat",
+      "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
+      "link": "https://twitch.tv/TheShyHat",
+      "viewers": 4
+    },
+    {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
@@ -23,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "OdtafZbvsD8",
