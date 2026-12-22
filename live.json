@@ -1,22 +1,15 @@
 {
-  "updated": "2026-12-22T07:47:21Z",
+  "updated": "2026-12-22T07:56:51Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs | ty: @theshyhat",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 32
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 12: Last Cookie Standing",
-      "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
-      "viewers": 4
+      "viewers": 28
     }
   ],
-  "viewers_total": 36,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "4OVN9iKUnSs",
