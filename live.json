@@ -1,30 +1,31 @@
 {
-  "updated": "2026-12-22T20:07:21Z",
+  "updated": "2026-12-22T20:16:54Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 6
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS | MARTINIAD hacksmarter",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 17
-    },
-    {
-      "platform": "youtube",
-      "name": "ElPinguinoDeMario",
-      "title": "Reto de Hacking 5000\u20ac en Premios",
-      "link": "https://www.youtube.com/watch?v=MmJkxzzOgoc",
-      "viewers": 221
+      "viewers": 19
     }
   ],
-  "viewers_total": 244,
+  "viewers_total": 28,
   "videos": [
+    {
+      "video_id": "9L6rTxqhZYY",
+      "channel": "SecurityWeekly",
+      "title": "Stop Finding Vulnerabilities. Start Fixing Them.",
+      "link": "https://www.youtube.com/watch?v=9L6rTxqhZYY",
+      "published_at": "2026-12-22T20:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9L6rTxqhZYY/hqdefault.jpg"
+    },
     {
       "video_id": "eh1uq2FMqB8",
       "channel": "gerald_auger_simplycyber",
@@ -338,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=sktaCWpDbcM",
       "published_at": "2026-12-21T16:58:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sktaCWpDbcM/hqdefault.jpg"
-    },
-    {
-      "video_id": "XVcujk1GiKY",
-      "channel": "TheGoodHackerTV",
-      "title": "IAs de OpenAI se REBELAN  #ciberseguridad #IA #openai",
-      "link": "https://www.youtube.com/watch?v=XVcujk1GiKY",
-      "published_at": "2026-12-21T16:15:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XVcujk1GiKY/hqdefault.jpg"
     }
   ]
 }
