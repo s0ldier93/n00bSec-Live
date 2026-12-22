@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-22T16:06:25Z",
+  "updated": "2026-12-22T16:16:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "tXYc6HYupzA",
+      "channel": "LuNiZz",
+      "title": "BUG\u00dcN YAPAY ZEK\u00c2 AJANI SE\u00c7SEM BUNLARA BAKARDIM..",
+      "link": "https://www.youtube.com/watch?v=tXYc6HYupzA",
+      "published_at": "2026-12-22T16:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tXYc6HYupzA/hqdefault.jpg"
+    },
     {
       "video_id": "AbDP_oxPm58",
       "channel": "thecybermentor",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=VafuT3TivvA",
       "published_at": "2026-12-21T13:45:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VafuT3TivvA/hqdefault.jpg"
-    },
-    {
-      "video_id": "dwXhxSu5GeA",
-      "channel": "GingerHacker",
-      "title": "SOC Burnout: How to Unplug, Recharge, and Reset #shorts",
-      "link": "https://www.youtube.com/watch?v=dwXhxSu5GeA",
-      "published_at": "2026-12-21T12:57:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dwXhxSu5GeA/hqdefault.jpg"
     }
   ]
 }
