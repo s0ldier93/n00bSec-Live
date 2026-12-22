@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:47:20Z",
+  "updated": "2026-12-22T02:56:45Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,26 @@
       "name": "goproslowyo",
       "title": "pebble labs box",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 6
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
+      "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
+      "viewers": 1
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 33,
   "videos": [
+    {
+      "video_id": "OdtafZbvsD8",
+      "channel": "TheShyHat",
+      "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
+      "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
+      "published_at": "2026-12-22T02:51:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OdtafZbvsD8/hqdefault.jpg"
+    },
     {
       "video_id": "7OZb8QYprU8",
       "channel": "HackerMentor",
@@ -331,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=4elmAVHf5EI",
       "published_at": "2026-12-20T17:00:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4elmAVHf5EI/hqdefault.jpg"
-    },
-    {
-      "video_id": "X2KV4explHo",
-      "channel": "mbcrump",
-      "title": "PKG Zone Preview Inside the PS5 Store Interface",
-      "link": "https://www.youtube.com/watch?v=X2KV4explHo",
-      "published_at": "2026-12-20T17:00:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/X2KV4explHo/hqdefault.jpg"
     }
   ]
 }
