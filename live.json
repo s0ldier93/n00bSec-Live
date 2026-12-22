@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-22T18:17:24Z",
+  "updated": "2026-12-22T18:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS | MARTINIAD hacksmarter",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 42
+      "viewers": 34
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "TKCPaxWCASs",
+      "channel": "CyberWarriorStudios",
+      "title": "I Lost My Job in January. I Didn't Wait for \"Next Year.\" \ud83d\udcc5 #Shorts",
+      "link": "https://www.youtube.com/watch?v=TKCPaxWCASs",
+      "published_at": "2026-12-22T18:10:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TKCPaxWCASs/hqdefault.jpg"
+    },
     {
       "video_id": "TJ_heZfgnTc",
       "channel": "HackerMentor",
@@ -322,15 +330,6 @@
       "link": "https://www.youtube.com/watch?v=Z7l9iE3RXDs",
       "published_at": "2026-12-21T15:20:25+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Z7l9iE3RXDs/hqdefault.jpg"
-    },
-    {
-      "video_id": "pw8fJJOwVCw",
-      "channel": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=pw8fJJOwVCw",
-      "published_at": "2026-12-21T15:16:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/pw8fJJOwVCw/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
