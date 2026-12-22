@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:27:19Z",
+  "updated": "2026-12-22T06:37:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 22
+      "viewers": 27
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 12: Last Cookie Standing",
       "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 43,
   "videos": [
     {
       "video_id": "4OVN9iKUnSs",
@@ -39,6 +39,14 @@
       "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
       "published_at": "2026-12-22T06:03:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/4OVN9iKUnSs/hqdefault.jpg"
+    },
+    {
+      "video_id": "f_PtTqdJw-A",
+      "channel": "hack_smarter",
+      "title": "Wordplay // OSCP Prep",
+      "link": "https://www.youtube.com/watch?v=f_PtTqdJw-A",
+      "published_at": "2026-12-22T05:56:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/f_PtTqdJw-A/hqdefault.jpg"
     },
     {
       "video_id": "-INq4jmH-eI",
@@ -345,14 +353,6 @@
       "link": "https://www.youtube.com/watch?v=arJDC71v-bY",
       "published_at": "2026-12-20T20:27:50+00:00",
       "thumbnail": "https://i.ytimg.com/vi/arJDC71v-bY/hqdefault.jpg"
-    },
-    {
-      "video_id": "17B-1agO7NI",
-      "channel": "Infosec WIzard",
-      "title": "One CompTIA Cert, Then Go Technical",
-      "link": "https://www.youtube.com/watch?v=17B-1agO7NI",
-      "published_at": "2026-12-20T17:03:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/17B-1agO7NI/hqdefault.jpg"
     }
   ]
 }
