@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-22T16:26:23Z",
+  "updated": "2026-12-22T17:06:38Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "Mcqj30VK7Ic",
+      "channel": "HaxrByte",
+      "title": "If You Don't Understand Failure, You Don't Understand HACKING",
+      "link": "https://www.youtube.com/watch?v=Mcqj30VK7Ic",
+      "published_at": "2026-12-22T17:00:42+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Mcqj30VK7Ic/hqdefault.jpg"
+    },
+    {
+      "video_id": "tM3XRr8ByVc",
+      "channel": "hadzah_fr",
+      "title": "Rebound - Hack The Box (Write-up FR) : Blind Kerberosting + KrbRelay + Exploitation KCD via RBCD",
+      "link": "https://www.youtube.com/watch?v=tM3XRr8ByVc",
+      "published_at": "2026-12-22T17:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tM3XRr8ByVc/hqdefault.jpg"
+    },
+    {
+      "video_id": "jO9n3aAU898",
+      "channel": "Cyber_Insecurity",
+      "title": "Online courses are cooked.",
+      "link": "https://www.youtube.com/watch?v=jO9n3aAU898",
+      "published_at": "2026-12-22T16:58:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jO9n3aAU898/hqdefault.jpg"
+    },
     {
       "video_id": "UutwQRCQbYM",
       "channel": "Critical_Thinking",
@@ -300,30 +324,6 @@
       "published_at": "2026-12-21T14:59:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-O6O0sDFbm8/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "8AmtMwyo2VY",
-      "channel": "LowLevelTV",
-      "title": "Why Linux page cache vulnerabilities happen",
-      "link": "https://www.youtube.com/watch?v=8AmtMwyo2VY",
-      "published_at": "2026-12-21T14:58:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/8AmtMwyo2VY/hqdefault.jpg"
-    },
-    {
-      "video_id": "ynlejHx3X8c",
-      "channel": "ProfitzTV",
-      "title": "5 MOBS VS ME?! DON'T PANIC! \ud83d\ude31\u2694\ufe0f #Shorts",
-      "link": "https://www.youtube.com/watch?v=ynlejHx3X8c",
-      "published_at": "2026-12-21T14:45:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ynlejHx3X8c/hqdefault.jpg"
-    },
-    {
-      "video_id": "iLWl3edKKb8",
-      "channel": "LowLevelTV",
-      "title": "AI keeps dropping new Linux 0days",
-      "link": "https://www.youtube.com/watch?v=iLWl3edKKb8",
-      "published_at": "2026-12-21T14:27:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/iLWl3edKKb8/hqdefault.jpg"
     }
   ]
 }
