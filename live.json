@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-22T05:17:20Z",
+  "updated": "2026-12-22T05:26:47Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
-      "title": "pebble labs box",
+      "title": "hacksmarter labs",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 7
-    },
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "Monday Night Hacking!!",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 25
+      "viewers": 11
     },
     {
       "platform": "twitch",
@@ -24,20 +17,13 @@
     },
     {
       "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "Monday Night Hacking!!",
-      "link": "https://www.youtube.com/watch?v=-INq4jmH-eI",
-      "viewers": 36
-    },
-    {
-      "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "viewers": 4
+      "viewers": 5
     }
   ],
-  "viewers_total": 93,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "-INq4jmH-eI",
