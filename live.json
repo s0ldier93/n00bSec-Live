@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-22T22:07:21Z",
+  "updated": "2026-12-22T22:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS | MARTINIAD hacksmarter",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 34
+      "viewers": 36
     }
   ],
-  "viewers_total": 34,
+  "viewers_total": 36,
   "videos": [
+    {
+      "video_id": "jZXyYp8mN4Y",
+      "channel": "pebl3",
+      "title": "A password for an emergency agency turned up in a news photo, on a sticky note.",
+      "link": "https://www.youtube.com/watch?v=jZXyYp8mN4Y",
+      "published_at": "2026-12-22T22:03:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/jZXyYp8mN4Y/hqdefault.jpg"
+    },
     {
       "video_id": "OcStoHfibvA",
       "channel": "SecurityWeekly",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=NkdzvNxydqw",
       "published_at": "2026-12-21T17:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NkdzvNxydqw/hqdefault.jpg"
-    },
-    {
-      "video_id": "6KfEGuAAoMk",
-      "channel": "gerald_auger_simplycyber",
-      "title": "How Do You Handle Full Disk Encryption Without the Password? | DFIR Interview (4/5)",
-      "link": "https://www.youtube.com/watch?v=6KfEGuAAoMk",
-      "published_at": "2026-12-21T17:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6KfEGuAAoMk/hqdefault.jpg"
     }
   ]
 }
