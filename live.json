@@ -1,16 +1,32 @@
 {
-  "updated": "2026-12-22T18:37:20Z",
+  "updated": "2026-12-22T18:47:25Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & News",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 1
+    },
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "parasocial hacker steals 2 hours of your time for HACKMAS | MARTINIAD hacksmarter",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 30
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 31,
   "videos": [
+    {
+      "video_id": "Y9WE0CZ-UDM",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 30's Top Cyber News NOW! - Ep 1318",
+      "link": "https://www.youtube.com/watch?v=Y9WE0CZ-UDM",
+      "published_at": "2026-12-22T18:35:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Y9WE0CZ-UDM/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "TKCPaxWCASs",
       "channel": "CyberWarriorStudios",
@@ -322,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=Sd_UZhP5VOU",
       "published_at": "2026-12-21T16:15:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Sd_UZhP5VOU/hqdefault.jpg"
-    },
-    {
-      "video_id": "Z7l9iE3RXDs",
-      "channel": "TheLaluka",
-      "title": "What Happens When Two Extensions Share One ID? #shorts",
-      "link": "https://www.youtube.com/watch?v=Z7l9iE3RXDs",
-      "published_at": "2026-12-21T15:20:25+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Z7l9iE3RXDs/hqdefault.jpg"
     }
   ]
 }
