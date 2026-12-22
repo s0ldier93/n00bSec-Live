@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-22T17:06:38Z",
+  "updated": "2026-12-22T17:16:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "S8ZrJ1tST6c",
+      "channel": "Infosec WIzard",
+      "title": "Give AI the Least Context That Works",
+      "link": "https://www.youtube.com/watch?v=S8ZrJ1tST6c",
+      "published_at": "2026-12-22T17:03:46+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/S8ZrJ1tST6c/hqdefault.jpg"
+    },
     {
       "video_id": "Mcqj30VK7Ic",
       "channel": "HaxrByte",
@@ -315,15 +323,6 @@
       "link": "https://www.youtube.com/watch?v=diGhR6AQ_fM",
       "published_at": "2026-12-21T15:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/diGhR6AQ_fM/hqdefault.jpg"
-    },
-    {
-      "video_id": "-O6O0sDFbm8",
-      "channel": "B7H30",
-      "title": "Olive the other reindeer has a terrible password | oscp study",
-      "link": "https://www.youtube.com/watch?v=-O6O0sDFbm8",
-      "published_at": "2026-12-21T14:59:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-O6O0sDFbm8/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
