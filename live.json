@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-22T13:17:21Z",
+  "updated": "2026-12-22T13:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 12
+      "viewers": 10
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 22's Top Cyber News NOW! - Ep 1313",
       "link": "https://www.youtube.com/watch?v=thIHMpiz_9k",
-      "viewers": 210
+      "viewers": 235
     }
   ],
-  "viewers_total": 222,
+  "viewers_total": 245,
   "videos": [
     {
       "video_id": "2ae0TojUXAM",
