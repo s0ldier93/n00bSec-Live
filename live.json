@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T05:27:20Z",
+  "updated": "2026-12-22T05:37:22Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 31
+      "viewers": 24
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "viewers": 5
+      "viewers": 4
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "-INq4jmH-eI",
