@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22T08:07:21Z",
+  "updated": "2026-12-22T08:27:32Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs | ty: @theshyhat",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 25
+      "viewers": 28
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "eKhjFbJEpvY",
