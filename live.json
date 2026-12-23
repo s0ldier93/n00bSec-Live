@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-23T11:26:25Z",
+  "updated": "2026-12-23T12:06:22Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "mZGfA3heaLM",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 19 - Offensive Fundamentals - Battle Plan",
+      "link": "https://www.youtube.com/watch?v=mZGfA3heaLM",
+      "published_at": "2026-12-23T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mZGfA3heaLM/hqdefault.jpg"
+    },
     {
       "video_id": "kMiWHCkCpFg",
       "channel": "MDISEC",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=OQb9sXr50gk",
       "published_at": "2026-12-21T23:10:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OQb9sXr50gk/hqdefault.jpg"
-    },
-    {
-      "video_id": "dPM6u5BXPcs",
-      "channel": "mbcrump",
-      "title": "PS5 and PS4 Game Roundup: Legacy of Kain, The Last Cube and More",
-      "link": "https://www.youtube.com/watch?v=dPM6u5BXPcs",
-      "published_at": "2026-12-21T23:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dPM6u5BXPcs/hqdefault.jpg"
     }
   ]
 }
