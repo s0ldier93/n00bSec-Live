@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-23T00:27:21Z",
+  "updated": "2026-12-23T00:36:20Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "y12ZAhSajVM",
+      "channel": "mbcrump",
+      "title": "PlayStation Homebrew News (PS5 14.23 Jailbreak, PS5 Blu-Point, New GoldHEN Release & More)",
+      "link": "https://www.youtube.com/watch?v=y12ZAhSajVM",
+      "published_at": "2026-12-23T00:24:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/y12ZAhSajVM/hqdefault.jpg"
+    },
     {
       "video_id": "XNJmyqqA1-w",
       "channel": "HackerMentor",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=qxzEdc1Lxq4",
       "published_at": "2026-12-21T18:56:42+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qxzEdc1Lxq4/hqdefault.jpg"
-    },
-    {
-      "video_id": "KY2Vun2_xLI",
-      "channel": "Infosec WIzard",
-      "title": "Tracing Why a Job Listing Vanished",
-      "link": "https://www.youtube.com/watch?v=KY2Vun2_xLI",
-      "published_at": "2026-12-21T17:00:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KY2Vun2_xLI/hqdefault.jpg"
     }
   ]
 }
