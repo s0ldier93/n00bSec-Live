@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T02:46:45Z",
+  "updated": "2026-12-23T02:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @thefamoustk",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 10
+      "viewers": 15
     },
     {
       "platform": "twitch",
@@ -20,18 +20,26 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 5
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Tuesdays = Live Hacking!",
       "link": "https://www.youtube.com/watch?v=1ICsjZG6BFY",
-      "viewers": 17
+      "viewers": 15
     }
   ],
   "viewers_total": 41,
   "videos": [
+    {
+      "video_id": "1ICsjZG6BFY",
+      "channel": "hack_smarter",
+      "title": "Tuesdays = Live Hacking!",
+      "link": "https://www.youtube.com/watch?v=1ICsjZG6BFY",
+      "published_at": "2026-12-23T02:39:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1ICsjZG6BFY/hqdefault.jpg"
+    },
     {
       "video_id": "u0ssSv8TeYA",
       "channel": "HackerMentor",
@@ -345,14 +353,6 @@
       "link": "https://www.youtube.com/watch?v=FVIT7BYmpW8",
       "published_at": "2026-12-21T20:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/FVIT7BYmpW8/hqdefault.jpg"
-    },
-    {
-      "video_id": "F38e2-ov-QQ",
-      "channel": "TheGoodHackerTV",
-      "title": "IA gratis con API para tus scripts de hacking",
-      "link": "https://www.youtube.com/watch?v=F38e2-ov-QQ",
-      "published_at": "2026-12-21T19:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/F38e2-ov-QQ/hqdefault.jpg"
     }
   ]
 }
