@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-23T16:07:21Z",
+  "updated": "2026-12-23T16:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 12
+      "viewers": 7
+    },
+    {
+      "platform": "twitch",
+      "name": "b7h30",
+      "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
+      "link": "https://twitch.tv/b7h30",
+      "viewers": 0
     }
   ],
-  "viewers_total": 12,
+  "viewers_total": 7,
   "videos": [
+    {
+      "video_id": "HwlEbdpXnKQ",
+      "channel": "Critical_Thinking",
+      "title": "Use the right tool for the right task even if it makes you look crazy",
+      "link": "https://www.youtube.com/watch?v=HwlEbdpXnKQ",
+      "published_at": "2026-12-23T16:15:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/HwlEbdpXnKQ/hqdefault.jpg"
+    },
     {
       "video_id": "3nI58PAGKUE",
       "channel": "TheLaluka",
@@ -325,14 +340,6 @@
       "link": "https://www.youtube.com/watch?v=f_PtTqdJw-A",
       "published_at": "2026-12-22T05:56:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/f_PtTqdJw-A/hqdefault.jpg"
-    },
-    {
-      "video_id": "-INq4jmH-eI",
-      "channel": "hack_smarter",
-      "title": "Monday Night Hacking!!",
-      "link": "https://www.youtube.com/watch?v=-INq4jmH-eI",
-      "published_at": "2026-12-22T03:05:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-INq4jmH-eI/hqdefault.jpg"
     }
   ]
 }
