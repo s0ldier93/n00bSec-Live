@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-23T10:16:23Z",
+  "updated": "2026-12-23T11:26:25Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "kMiWHCkCpFg",
+      "channel": "MDISEC",
+      "title": "G\u00fcney Afrika\u2019da b\u00fct\u00fcn Linux da\u011f\u0131t\u0131mlar\u0131n\u0131 buldum",
+      "link": "https://www.youtube.com/watch?v=kMiWHCkCpFg",
+      "published_at": "2026-12-23T11:11:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kMiWHCkCpFg/hqdefault.jpg"
+    },
     {
       "video_id": "Crzt_5MVIDY",
       "channel": "SecurityWeekly",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=dPM6u5BXPcs",
       "published_at": "2026-12-21T23:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dPM6u5BXPcs/hqdefault.jpg"
-    },
-    {
-      "video_id": "9GVCLuv0N2Y",
-      "channel": "Khaos_Farbauti",
-      "title": "UNE APPLI POUR NO\u00cbL | THM Epoch",
-      "link": "https://www.youtube.com/watch?v=9GVCLuv0N2Y",
-      "published_at": "2026-12-21T22:30:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9GVCLuv0N2Y/hqdefault.jpg"
     }
   ]
 }
