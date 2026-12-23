@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-23T15:17:21Z",
+  "updated": "2026-12-23T15:27:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 5
+      "viewers": 3
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 3,
   "videos": [
+    {
+      "video_id": "3nI58PAGKUE",
+      "channel": "TheLaluka",
+      "title": "OffenZap  - Service Worker by Day, C2 by Night - Best-Of PoC with Astra 6.3",
+      "link": "https://www.youtube.com/watch?v=3nI58PAGKUE",
+      "published_at": "2026-12-23T15:20:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3nI58PAGKUE/hqdefault.jpg"
+    },
     {
       "video_id": "w4F8MgVDMXU",
       "channel": "IC_null",
@@ -325,14 +333,6 @@
       "link": "https://www.youtube.com/watch?v=-INq4jmH-eI",
       "published_at": "2026-12-22T03:05:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-INq4jmH-eI/hqdefault.jpg"
-    },
-    {
-      "video_id": "OdtafZbvsD8",
-      "channel": "TheShyHat",
-      "title": "HOLIDAY CO-WORKING LIVE! TryHackMe Advent of Cyber & Android Dev",
-      "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
-      "published_at": "2026-12-22T02:51:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OdtafZbvsD8/hqdefault.jpg"
     }
   ]
 }
