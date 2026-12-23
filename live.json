@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-23T21:07:21Z",
+  "updated": "2026-12-23T21:17:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 15
+      "viewers": 18
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 18,
   "videos": [
+    {
+      "video_id": "g3T7flAqCcI",
+      "channel": "mbcrump",
+      "title": "PS5 Updates : ElNino, Kraken and Blu-Point",
+      "link": "https://www.youtube.com/watch?v=g3T7flAqCcI",
+      "published_at": "2026-12-23T21:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g3T7flAqCcI/hqdefault.jpg"
+    },
     {
       "video_id": "EexmveJ3UeI",
       "channel": "HackerMentor",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=ACNkIQSdjbU",
       "published_at": "2026-12-22T14:53:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ACNkIQSdjbU/hqdefault.jpg"
-    },
-    {
-      "video_id": "2ae0TojUXAM",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Training: Stay Sharp and Plan Your Next Certs #shorts",
-      "link": "https://www.youtube.com/watch?v=2ae0TojUXAM",
-      "published_at": "2026-12-22T12:55:40+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2ae0TojUXAM/hqdefault.jpg"
     }
   ]
 }
