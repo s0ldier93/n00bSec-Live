@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T17:17:21Z",
+  "updated": "2026-12-23T17:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 14
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 34
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 49,
+  "viewers_total": 43,
   "videos": [
+    {
+      "video_id": "EexmveJ3UeI",
+      "channel": "HackerMentor",
+      "title": "Ciberseguridad: +6 millones de empleos hasta 2032, seg\u00fan el WEF #shorts",
+      "link": "https://www.youtube.com/watch?v=EexmveJ3UeI",
+      "published_at": "2026-12-23T17:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EexmveJ3UeI/hqdefault.jpg"
+    },
     {
       "video_id": "ZUyqvgrPDYI",
       "channel": "TheGoodHackerTV",
@@ -339,14 +347,6 @@
       "link": "https://www.youtube.com/watch?v=2ae0TojUXAM",
       "published_at": "2026-12-22T12:55:40+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2ae0TojUXAM/hqdefault.jpg"
-    },
-    {
-      "video_id": "TcivG4Y0JOI",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 18 - Windows LOLBins - Homemade",
-      "link": "https://www.youtube.com/watch?v=TcivG4Y0JOI",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TcivG4Y0JOI/hqdefault.jpg"
     }
   ]
 }
