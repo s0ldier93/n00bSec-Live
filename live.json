@@ -1,23 +1,24 @@
 {
-  "updated": "2026-12-23T14:37:20Z",
+  "updated": "2026-12-23T14:46:56Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 4
-    },
-    {
-      "platform": "youtube",
-      "name": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 23's Top Cyber News NOW! - Ep 1314",
-      "link": "https://www.youtube.com/watch?v=mbsbI3BRNDM",
-      "viewers": 143
+      "viewers": 9
     }
   ],
-  "viewers_total": 147,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "YXBidiArYk8",
+      "channel": "MDISEC",
+      "title": "Tatil Bo\u015f \u0130\u015f Demi\u015ftim\u2026 | G\u00fcney Afrika\u2019da 11 G\u00fcn @aysebilgegunduz ",
+      "link": "https://www.youtube.com/watch?v=YXBidiArYk8",
+      "published_at": "2026-12-23T14:40:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/YXBidiArYk8/hqdefault.jpg"
+    },
     {
       "video_id": "zOoT6s2M0VQ",
       "channel": "GingerHacker",
@@ -331,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=9lDwVwy_4AA",
       "published_at": "2026-12-21T23:37:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9lDwVwy_4AA/hqdefault.jpg"
-    },
-    {
-      "video_id": "24ZuVxS-41k",
-      "channel": "HackerMentor",
-      "title": "Una IA adivina lo que escribes escuchando tu teclado (95 % de acierto) #shorts",
-      "link": "https://www.youtube.com/watch?v=24ZuVxS-41k",
-      "published_at": "2026-12-21T23:31:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/24ZuVxS-41k/hqdefault.jpg"
     }
   ]
 }
