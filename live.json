@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T16:57:23Z",
+  "updated": "2026-12-23T17:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 13
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 29
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -23,8 +23,24 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 43,
+  "viewers_total": 39,
   "videos": [
+    {
+      "video_id": "cLChqF_GB90",
+      "channel": "Cyber_Insecurity",
+      "title": "Years of bad risk decisions, collected.",
+      "link": "https://www.youtube.com/watch?v=cLChqF_GB90",
+      "published_at": "2026-12-23T17:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cLChqF_GB90/hqdefault.jpg"
+    },
+    {
+      "video_id": "NQa9FtqqD-8",
+      "channel": "OALabsLive",
+      "title": "Can You Learn Reverse Engineering With AI?",
+      "link": "https://www.youtube.com/watch?v=NQa9FtqqD-8",
+      "published_at": "2026-12-23T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NQa9FtqqD-8/hqdefault.jpg"
+    },
     {
       "video_id": "HwlEbdpXnKQ",
       "channel": "Critical_Thinking",
@@ -331,22 +347,6 @@
       "link": "https://www.youtube.com/watch?v=eKhjFbJEpvY",
       "published_at": "2026-12-22T07:49:41+00:00",
       "thumbnail": "https://i.ytimg.com/vi/eKhjFbJEpvY/hqdefault.jpg"
-    },
-    {
-      "video_id": "4OVN9iKUnSs",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 12: Last Cookie Standing",
-      "link": "https://www.youtube.com/watch?v=4OVN9iKUnSs",
-      "published_at": "2026-12-22T06:03:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/4OVN9iKUnSs/hqdefault.jpg"
-    },
-    {
-      "video_id": "f_PtTqdJw-A",
-      "channel": "hack_smarter",
-      "title": "Wordplay // OSCP Prep",
-      "link": "https://www.youtube.com/watch?v=f_PtTqdJw-A",
-      "published_at": "2026-12-22T05:56:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/f_PtTqdJw-A/hqdefault.jpg"
     }
   ]
 }
