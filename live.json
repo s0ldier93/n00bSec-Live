@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T18:26:58Z",
+  "updated": "2026-12-23T18:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 11
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 33
+      "viewers": 31
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "EexmveJ3UeI",
