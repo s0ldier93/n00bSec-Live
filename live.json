@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T18:37:21Z",
+  "updated": "2026-12-23T18:47:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 31
+      "viewers": 23
     },
     {
       "platform": "youtube",
@@ -27,10 +27,10 @@
       "name": "IC_null",
       "title": "Twas the stream before Christmas, and we play as a... god?!",
       "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "EexmveJ3UeI",
