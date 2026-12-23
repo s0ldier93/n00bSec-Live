@@ -1,16 +1,25 @@
 {
-  "updated": "2026-12-23T15:07:22Z",
+  "updated": "2026-12-23T15:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 7
+      "viewers": 5
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "w4F8MgVDMXU",
+      "channel": "IC_null",
+      "title": "Twas the stream before Christmas, and we play as a... god?!",
+      "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
+      "published_at": "2026-12-23T15:04:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/w4F8MgVDMXU/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "XDe4mOUOi2c",
       "channel": "SecurityWeekly",
@@ -324,14 +333,6 @@
       "link": "https://www.youtube.com/watch?v=OdtafZbvsD8",
       "published_at": "2026-12-22T02:51:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OdtafZbvsD8/hqdefault.jpg"
-    },
-    {
-      "video_id": "7OZb8QYprU8",
-      "channel": "HackerMentor",
-      "title": "Google Dorks: de 4 millones de resultados a 8 \ud83d\udd0e",
-      "link": "https://www.youtube.com/watch?v=7OZb8QYprU8",
-      "published_at": "2026-12-22T02:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7OZb8QYprU8/hqdefault.jpg"
     }
   ]
 }
