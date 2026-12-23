@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:07:20Z",
+  "updated": "2026-12-23T05:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "KqHcNGgRpxg",
+      "channel": "hack_smarter",
+      "title": "ShadowGate2 // Active Directory Hacking",
+      "link": "https://www.youtube.com/watch?v=KqHcNGgRpxg",
+      "published_at": "2026-12-23T04:54:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KqHcNGgRpxg/hqdefault.jpg"
+    },
     {
       "video_id": "1ICsjZG6BFY",
       "channel": "hack_smarter",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=WzXN4zhvUY8",
       "published_at": "2026-12-21T22:03:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/WzXN4zhvUY8/hqdefault.jpg"
-    },
-    {
-      "video_id": "FVIT7BYmpW8",
-      "channel": "SecurityWeekly",
-      "title": "AI Agents Got Trapped Playing Video Games",
-      "link": "https://www.youtube.com/watch?v=FVIT7BYmpW8",
-      "published_at": "2026-12-21T20:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FVIT7BYmpW8/hqdefault.jpg"
     }
   ]
 }
