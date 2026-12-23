@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T18:17:21Z",
+  "updated": "2026-12-23T18:26:58Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 15
+      "viewers": 11
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 38
+      "viewers": 33
     },
     {
       "platform": "youtube",
@@ -21,9 +21,16 @@
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | oscp study",
       "link": "https://www.youtube.com/watch?v=-O6O0sDFbm8",
       "viewers": 1
+    },
+    {
+      "platform": "youtube",
+      "name": "IC_null",
+      "title": "Twas the stream before Christmas, and we play as a... god?!",
+      "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
+      "viewers": 1
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 46,
   "videos": [
     {
       "video_id": "EexmveJ3UeI",
@@ -87,8 +94,7 @@
       "title": "Twas the stream before Christmas, and we play as a... god?!",
       "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
       "published_at": "2026-12-23T15:04:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w4F8MgVDMXU/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/w4F8MgVDMXU/hqdefault.jpg"
     },
     {
       "video_id": "XDe4mOUOi2c",
