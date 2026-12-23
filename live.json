@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T03:57:21Z",
+  "updated": "2026-12-23T04:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @thefamoustk",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 13
+      "viewers": 9
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Tuesdays = Live Hacking!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 20
+      "viewers": 19
     },
     {
       "platform": "twitch",
@@ -27,10 +27,10 @@
       "name": "hack_smarter",
       "title": "Tuesdays = Live Hacking!",
       "link": "https://www.youtube.com/watch?v=1ICsjZG6BFY",
-      "viewers": 44
+      "viewers": 46
     }
   ],
-  "viewers_total": 80,
+  "viewers_total": 77,
   "videos": [
     {
       "video_id": "1ICsjZG6BFY",
