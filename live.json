@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23T17:07:21Z",
+  "updated": "2026-12-23T17:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 7
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "b7h30",
       "title": "Olive the other reindeer doesn't use passkeys | holiday hacking shenanigans | !discord !botcmds",
       "link": "https://twitch.tv/b7h30",
-      "viewers": 31
+      "viewers": 34
     },
     {
       "platform": "youtube",
@@ -23,8 +23,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 49,
   "videos": [
+    {
+      "video_id": "ZUyqvgrPDYI",
+      "channel": "TheGoodHackerTV",
+      "title": "LLEVA TU IA EN UNA USB #IA #LLM #ciberseguridad",
+      "link": "https://www.youtube.com/watch?v=ZUyqvgrPDYI",
+      "published_at": "2026-12-23T17:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZUyqvgrPDYI/hqdefault.jpg"
+    },
     {
       "video_id": "cLChqF_GB90",
       "channel": "Cyber_Insecurity",
@@ -40,6 +48,14 @@
       "link": "https://www.youtube.com/watch?v=NQa9FtqqD-8",
       "published_at": "2026-12-23T17:00:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NQa9FtqqD-8/hqdefault.jpg"
+    },
+    {
+      "video_id": "oJeDpaNddes",
+      "channel": "Infosec WIzard",
+      "title": "Entry-Level Cyber Jobs Are Hard to Find",
+      "link": "https://www.youtube.com/watch?v=oJeDpaNddes",
+      "published_at": "2026-12-23T16:58:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oJeDpaNddes/hqdefault.jpg"
     },
     {
       "video_id": "HwlEbdpXnKQ",
@@ -331,22 +347,6 @@
       "link": "https://www.youtube.com/watch?v=TcivG4Y0JOI",
       "published_at": "2026-12-22T12:00:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TcivG4Y0JOI/hqdefault.jpg"
-    },
-    {
-      "video_id": "p5Z9W1vfMI4",
-      "channel": "SecurityWeekly",
-      "title": "Curl's Odyssey through Vuln Noise, Vuln Volume, and Software Quality - Daniel Stenberg - ASW #414",
-      "link": "https://www.youtube.com/watch?v=p5Z9W1vfMI4",
-      "published_at": "2026-12-22T10:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/p5Z9W1vfMI4/hqdefault.jpg"
-    },
-    {
-      "video_id": "eKhjFbJEpvY",
-      "channel": "pebl3",
-      "title": "Social Engineering vs. The World's Most Tired Help Desk | GoProSlowYo Animated",
-      "link": "https://www.youtube.com/watch?v=eKhjFbJEpvY",
-      "published_at": "2026-12-22T07:49:41+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eKhjFbJEpvY/hqdefault.jpg"
     }
   ]
 }
