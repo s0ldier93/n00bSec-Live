@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-24T06:57:20Z",
+  "updated": "2026-12-24T07:07:21Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "0day_3301",
+      "title": "Hacking & News",
+      "link": "https://twitch.tv/0day_3301",
+      "viewers": 3
+    },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -30,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "N97x6MDml_A",
