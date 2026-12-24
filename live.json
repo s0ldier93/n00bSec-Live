@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-24T17:17:20Z",
+  "updated": "2026-12-24T17:27:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 7
+      "viewers": 13
     }
   ],
-  "viewers_total": 7,
+  "viewers_total": 13,
   "videos": [
+    {
+      "video_id": "1GZ0KZIJU7I",
+      "channel": "GingerHacker",
+      "title": "Users aren't the problem | Bryson Bort",
+      "link": "https://www.youtube.com/watch?v=1GZ0KZIJU7I",
+      "published_at": "2026-12-24T17:10:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1GZ0KZIJU7I/hqdefault.jpg"
+    },
     {
       "video_id": "d1D-MObO_gs",
       "channel": "Infosec WIzard",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=Crzt_5MVIDY",
       "published_at": "2026-12-23T10:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Crzt_5MVIDY/hqdefault.jpg"
-    },
-    {
-      "video_id": "KqHcNGgRpxg",
-      "channel": "hack_smarter",
-      "title": "ShadowGate2 // Active Directory Hacking",
-      "link": "https://www.youtube.com/watch?v=KqHcNGgRpxg",
-      "published_at": "2026-12-23T04:54:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KqHcNGgRpxg/hqdefault.jpg"
     }
   ]
 }
