@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:37:21Z",
+  "updated": "2026-12-24T02:56:44Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,9 +7,16 @@
       "title": "UPS Died | New SBC| Homelab Rebuild Progress| Cybersecurity,Rants,&Gaming on Linux|12-23-26",
       "link": "https://twitch.tv/chiefgyk3d",
       "viewers": 20
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
+      "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
+      "viewers": 1
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 21,
   "videos": [
     {
       "video_id": "xJ0vfnXbXXI",
