@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:07:20Z",
+  "updated": "2026-12-24T05:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 19
+      "viewers": 21
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "viewers": 1
+      "viewers": 5
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "N97x6MDml_A",
@@ -39,6 +39,22 @@
       "link": "https://www.youtube.com/watch?v=N97x6MDml_A",
       "published_at": "2026-12-24T04:39:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/N97x6MDml_A/hqdefault.jpg"
+    },
+    {
+      "video_id": "2ZmbAUGDRYg",
+      "channel": "TheShyHat",
+      "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
+      "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
+      "published_at": "2026-12-24T02:50:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2ZmbAUGDRYg/hqdefault.jpg"
+    },
+    {
+      "video_id": "zN4OGPEEDhs",
+      "channel": "mbcrump",
+      "title": "Copy PS5 Saves to Your PC Without a Jailbreak",
+      "link": "https://www.youtube.com/watch?v=zN4OGPEEDhs",
+      "published_at": "2026-12-24T02:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zN4OGPEEDhs/hqdefault.jpg"
     },
     {
       "video_id": "xJ0vfnXbXXI",
@@ -337,22 +353,6 @@
       "link": "https://www.youtube.com/watch?v=M4ySWdN-Bao",
       "published_at": "2026-12-22T17:00:31+00:00",
       "thumbnail": "https://i.ytimg.com/vi/M4ySWdN-Bao/hqdefault.jpg"
-    },
-    {
-      "video_id": "tM3XRr8ByVc",
-      "channel": "hadzah_fr",
-      "title": "Rebound - Hack The Box (Write-up FR) : Blind Kerberosting + KrbRelay + Exploitation KCD via RBCD",
-      "link": "https://www.youtube.com/watch?v=tM3XRr8ByVc",
-      "published_at": "2026-12-22T17:00:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tM3XRr8ByVc/hqdefault.jpg"
-    },
-    {
-      "video_id": "jO9n3aAU898",
-      "channel": "Cyber_Insecurity",
-      "title": "Online courses are cooked.",
-      "link": "https://www.youtube.com/watch?v=jO9n3aAU898",
-      "published_at": "2026-12-22T16:58:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jO9n3aAU898/hqdefault.jpg"
     }
   ]
 }
