@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:47:20Z",
+  "updated": "2026-12-24T03:57:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,31 +13,31 @@
       "name": "freshforensics",
       "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 18
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 57,
   "videos": [
     {
       "video_id": "xJ0vfnXbXXI",
