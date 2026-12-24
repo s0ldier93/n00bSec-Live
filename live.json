@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:57:20Z",
+  "updated": "2026-12-24T18:07:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 11,
   "videos": [
+    {
+      "video_id": "eLpJ3i7UNjU",
+      "channel": "GingerHacker",
+      "title": "Breaking Into Cybersecurity: Ignore the Naysayers and Find Your Niche #shorts",
+      "link": "https://www.youtube.com/watch?v=eLpJ3i7UNjU",
+      "published_at": "2026-12-24T18:00:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eLpJ3i7UNjU/hqdefault.jpg"
+    },
     {
       "video_id": "1GZ0KZIJU7I",
       "channel": "GingerHacker",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=kMiWHCkCpFg",
       "published_at": "2026-12-23T11:11:21+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kMiWHCkCpFg/hqdefault.jpg"
-    },
-    {
-      "video_id": "Crzt_5MVIDY",
-      "channel": "SecurityWeekly",
-      "title": "Say Easy, Do Hard: Build an AI Employee, Securely - BSW #479",
-      "link": "https://www.youtube.com/watch?v=Crzt_5MVIDY",
-      "published_at": "2026-12-23T10:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Crzt_5MVIDY/hqdefault.jpg"
     }
   ]
 }
