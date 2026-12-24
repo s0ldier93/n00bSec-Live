@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-24T20:57:20Z",
+  "updated": "2026-12-24T21:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 8
+      "viewers": 9
     }
   ],
-  "viewers_total": 8,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "3uTNV6em2nc",
+      "channel": "mbcrump",
+      "title": "Kraken Jailbreak with AniketosHEN (PS5 14.00-14.10)",
+      "link": "https://www.youtube.com/watch?v=3uTNV6em2nc",
+      "published_at": "2026-12-24T20:48:52+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3uTNV6em2nc/hqdefault.jpg"
+    },
     {
       "video_id": "SrRdGQZLk1Q",
       "channel": "mbcrump",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=zOoT6s2M0VQ",
       "published_at": "2026-12-23T13:04:44+00:00",
       "thumbnail": "https://i.ytimg.com/vi/zOoT6s2M0VQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "mZGfA3heaLM",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 19 - Offensive Fundamentals - Battle Plan",
-      "link": "https://www.youtube.com/watch?v=mZGfA3heaLM",
-      "published_at": "2026-12-23T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mZGfA3heaLM/hqdefault.jpg"
     }
   ]
 }
