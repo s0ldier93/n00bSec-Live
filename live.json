@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-24T21:07:21Z",
+  "updated": "2026-12-24T21:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 9
+      "viewers": 16
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 16,
   "videos": [
+    {
+      "video_id": "2PBlji8LEHE",
+      "channel": "CyberWarriorStudios",
+      "title": "Work's Done. Family Time. Merry Christmas Eve! \ud83c\udf84 #Shorts",
+      "link": "https://www.youtube.com/watch?v=2PBlji8LEHE",
+      "published_at": "2026-12-24T21:03:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2PBlji8LEHE/hqdefault.jpg"
+    },
     {
       "video_id": "3uTNV6em2nc",
       "channel": "mbcrump",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=YXBidiArYk8",
       "published_at": "2026-12-23T14:40:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/YXBidiArYk8/hqdefault.jpg"
-    },
-    {
-      "video_id": "zOoT6s2M0VQ",
-      "channel": "GingerHacker",
-      "title": "Career Networking: How Mentors Can Help Your Next Opportunity #shorts",
-      "link": "https://www.youtube.com/watch?v=zOoT6s2M0VQ",
-      "published_at": "2026-12-23T13:04:44+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zOoT6s2M0VQ/hqdefault.jpg"
     }
   ]
 }
