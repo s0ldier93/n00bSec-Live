@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-24T22:17:20Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking & News",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 16
-    }
-  ],
-  "viewers_total": 16,
+  "updated": "2026-12-24T22:27:20Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "CKYE_DEe2FY",
@@ -18,6 +10,14 @@
       "link": "https://www.youtube.com/watch?v=CKYE_DEe2FY",
       "published_at": "2026-12-24T22:02:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CKYE_DEe2FY/hqdefault.jpg"
+    },
+    {
+      "video_id": "0pxjLCGifs4",
+      "channel": "SecurityWeekly",
+      "title": "AI SBOMs - What's Inside Your AI? - Helen Oakley - PSW #958",
+      "link": "https://www.youtube.com/watch?v=0pxjLCGifs4",
+      "published_at": "2026-12-24T22:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0pxjLCGifs4/hqdefault.jpg"
     },
     {
       "video_id": "2PBlji8LEHE",
@@ -322,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
       "published_at": "2026-12-23T15:04:49+00:00",
       "thumbnail": "https://i.ytimg.com/vi/w4F8MgVDMXU/hqdefault.jpg"
-    },
-    {
-      "video_id": "XDe4mOUOi2c",
-      "channel": "SecurityWeekly",
-      "title": "Stop the Breach or Break Business?",
-      "link": "https://www.youtube.com/watch?v=XDe4mOUOi2c",
-      "published_at": "2026-12-23T15:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XDe4mOUOi2c/hqdefault.jpg"
     }
   ]
 }
