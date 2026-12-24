@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-24T03:57:20Z",
+  "updated": "2026-12-24T04:07:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "UPS Died | New SBC| Homelab Rebuild Progress| Cybersecurity,Rants,&Gaming on Linux|12-23-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 31
+      "viewers": 26
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 17
+      "viewers": 19
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 55,
   "videos": [
     {
       "video_id": "xJ0vfnXbXXI",
