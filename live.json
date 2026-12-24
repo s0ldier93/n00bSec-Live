@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-24T14:07:21Z",
+  "updated": "2026-12-24T14:17:20Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "irasakai",
-      "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
-      "link": "https://twitch.tv/irasakai",
-      "viewers": 1
-    },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
@@ -16,7 +9,7 @@
       "viewers": 146
     }
   ],
-  "viewers_total": 147,
+  "viewers_total": 146,
   "videos": [
     {
       "video_id": "ZYR883l_Kk0",
