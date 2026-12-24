@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-24T06:37:21Z",
+  "updated": "2026-12-24T06:47:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 18
+      "viewers": 16
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "N97x6MDml_A",
