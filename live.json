@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:06:59Z",
+  "updated": "2026-12-24T13:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 24's Top Cyber News NOW! - Ep 1315",
       "link": "https://www.youtube.com/watch?v=g9gQ-FV68Uw",
-      "viewers": 59
+      "viewers": 91
     }
   ],
-  "viewers_total": 62,
+  "viewers_total": 94,
   "videos": [
+    {
+      "video_id": "zC9p07Ac3g8",
+      "channel": "womaninredpresents",
+      "title": "Marta Strzelec The Head of Content Engineering @ TryHackMe on Inspiring Ladies of Cyber Podcast",
+      "link": "https://www.youtube.com/watch?v=zC9p07Ac3g8",
+      "published_at": "2026-12-24T13:06:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zC9p07Ac3g8/hqdefault.jpg"
+    },
     {
       "video_id": "z1vLbHW_s9w",
       "channel": "GingerHacker",
@@ -329,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=OcStoHfibvA",
       "published_at": "2026-12-22T22:00:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OcStoHfibvA/hqdefault.jpg"
-    },
-    {
-      "video_id": "9L6rTxqhZYY",
-      "channel": "SecurityWeekly",
-      "title": "Stop Finding Vulnerabilities. Start Fixing Them.",
-      "link": "https://www.youtube.com/watch?v=9L6rTxqhZYY",
-      "published_at": "2026-12-22T20:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9L6rTxqhZYY/hqdefault.jpg"
     }
   ]
 }
