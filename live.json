@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:07:21Z",
+  "updated": "2026-12-24T11:17:22Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 22,
   "videos": [
+    {
+      "video_id": "C2zwArAUVgA",
+      "channel": "Critical_Thinking",
+      "title": "Hacking Memories (Ep. 205)",
+      "link": "https://www.youtube.com/watch?v=C2zwArAUVgA",
+      "published_at": "2026-12-24T11:00:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C2zwArAUVgA/hqdefault.jpg"
+    },
     {
       "video_id": "5ODl59WqZl8",
       "channel": "ElPinguinoDeMario",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=TKCPaxWCASs",
       "published_at": "2026-12-22T18:10:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TKCPaxWCASs/hqdefault.jpg"
-    },
-    {
-      "video_id": "TJ_heZfgnTc",
-      "channel": "HackerMentor",
-      "title": "El hackeo de 1834: as\u00ed vulneraron la red del gobierno de Francia #shorts",
-      "link": "https://www.youtube.com/watch?v=TJ_heZfgnTc",
-      "published_at": "2026-12-22T17:08:11+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TJ_heZfgnTc/hqdefault.jpg"
     }
   ]
 }
