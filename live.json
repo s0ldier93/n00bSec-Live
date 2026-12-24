@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-24T15:16:52Z",
+  "updated": "2026-12-24T16:26:22Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "6Wxq2WVEZdc",
+      "channel": "Critical_Thinking",
+      "title": "AI killed our passion for hacking? Of course not",
+      "link": "https://www.youtube.com/watch?v=6Wxq2WVEZdc",
+      "published_at": "2026-12-24T16:15:21+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6Wxq2WVEZdc/hqdefault.jpg"
+    },
     {
       "video_id": "ZYR883l_Kk0",
       "channel": "HackerMentor",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=osxs66mjRMY",
       "published_at": "2026-12-22T23:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/osxs66mjRMY/hqdefault.jpg"
-    },
-    {
-      "video_id": "jZXyYp8mN4Y",
-      "channel": "pebl3",
-      "title": "A password for an emergency agency turned up in a news photo, on a sticky note.",
-      "link": "https://www.youtube.com/watch?v=jZXyYp8mN4Y",
-      "published_at": "2026-12-22T22:03:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jZXyYp8mN4Y/hqdefault.jpg"
     }
   ]
 }
