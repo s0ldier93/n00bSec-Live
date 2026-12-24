@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:07:21Z",
+  "updated": "2026-12-24T12:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
   ],
   "viewers_total": 15,
   "videos": [
+    {
+      "video_id": "1jow8-sXc4g",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 20 - Nmap - Casing the Joint",
+      "link": "https://www.youtube.com/watch?v=1jow8-sXc4g",
+      "published_at": "2026-12-24T12:00:12+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1jow8-sXc4g/hqdefault.jpg"
+    },
     {
       "video_id": "C2zwArAUVgA",
       "channel": "Critical_Thinking",
@@ -331,14 +339,6 @@
       "published_at": "2026-12-22T18:35:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Y9WE0CZ-UDM/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "TKCPaxWCASs",
-      "channel": "CyberWarriorStudios",
-      "title": "I Lost My Job in January. I Didn't Wait for \"Next Year.\" \ud83d\udcc5 #Shorts",
-      "link": "https://www.youtube.com/watch?v=TKCPaxWCASs",
-      "published_at": "2026-12-22T18:10:59+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TKCPaxWCASs/hqdefault.jpg"
     }
   ]
 }
