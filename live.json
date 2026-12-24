@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-24T10:47:21Z",
+  "updated": "2026-12-24T10:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 17
+      "viewers": 19
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 5
+      "viewers": 3
     }
   ],
   "viewers_total": 22,
