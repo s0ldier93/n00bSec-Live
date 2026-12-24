@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-24T07:17:21Z",
+  "updated": "2026-12-24T07:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
@@ -20,24 +20,24 @@
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 13
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Advent of Cyber 2026 \u2013 Day 13: Neighbourhood Watch",
       "link": "https://www.youtube.com/watch?v=EkFqy9CNxwk",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "viewers": 3
+      "viewers": 2
     }
   ],
-  "viewers_total": 23,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "N97x6MDml_A",
