@@ -1,37 +1,46 @@
 {
-  "updated": "2026-12-24T07:57:20Z",
+  "updated": "2026-12-24T08:07:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 4
-    },
-    {
-      "platform": "twitch",
-      "name": "freshforensics",
-      "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
-      "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 11
+      "viewers": 15
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 20,
+  "viewers_total": 24,
   "videos": [
+    {
+      "video_id": "EkFqy9CNxwk",
+      "channel": "censoredHacker",
+      "title": "Advent of Cyber 2026 \u2013 Day 13: Neighbourhood Watch",
+      "link": "https://www.youtube.com/watch?v=EkFqy9CNxwk",
+      "published_at": "2026-12-24T06:27:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EkFqy9CNxwk/hqdefault.jpg"
+    },
+    {
+      "video_id": "0y_anfz0tso",
+      "channel": "GingerHacker",
+      "title": "Who Actually Gets the Second Interview? | Breaking Into Cyber",
+      "link": "https://www.youtube.com/watch?v=0y_anfz0tso",
+      "published_at": "2026-12-24T06:07:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0y_anfz0tso/hqdefault.jpg"
+    },
     {
       "video_id": "N97x6MDml_A",
       "channel": "GingerHacker",
@@ -337,22 +346,6 @@
       "link": "https://www.youtube.com/watch?v=S8ZrJ1tST6c",
       "published_at": "2026-12-22T17:03:46+00:00",
       "thumbnail": "https://i.ytimg.com/vi/S8ZrJ1tST6c/hqdefault.jpg"
-    },
-    {
-      "video_id": "Mcqj30VK7Ic",
-      "channel": "HaxrByte",
-      "title": "If You Don't Understand Failure, You Don't Understand HACKING",
-      "link": "https://www.youtube.com/watch?v=Mcqj30VK7Ic",
-      "published_at": "2026-12-22T17:00:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Mcqj30VK7Ic/hqdefault.jpg"
-    },
-    {
-      "video_id": "M4ySWdN-Bao",
-      "channel": "OALabsLive",
-      "title": "Malware Slopocalypse",
-      "link": "https://www.youtube.com/watch?v=M4ySWdN-Bao",
-      "published_at": "2026-12-22T17:00:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/M4ySWdN-Bao/hqdefault.jpg"
     }
   ]
 }
