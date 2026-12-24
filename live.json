@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:47:20Z",
+  "updated": "2026-12-24T17:07:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,46 @@
   ],
   "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "d1D-MObO_gs",
+      "channel": "Infosec WIzard",
+      "title": "Passing OSCP Fast Takes Methodology",
+      "link": "https://www.youtube.com/watch?v=d1D-MObO_gs",
+      "published_at": "2026-12-24T17:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/d1D-MObO_gs/hqdefault.jpg"
+    },
+    {
+      "video_id": "g0rrzRHWy7k",
+      "channel": "HackerMentor",
+      "title": "Red Team: \u00bfh\u00e9roe o villano? Atacan empresas para protegerlas #shorts",
+      "link": "https://www.youtube.com/watch?v=g0rrzRHWy7k",
+      "published_at": "2026-12-24T17:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/g0rrzRHWy7k/hqdefault.jpg"
+    },
+    {
+      "video_id": "otdvprrtZac",
+      "channel": "OALabsLive",
+      "title": "Is The Chat Window The New IDA/Binja?",
+      "link": "https://www.youtube.com/watch?v=otdvprrtZac",
+      "published_at": "2026-12-24T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/otdvprrtZac/hqdefault.jpg"
+    },
+    {
+      "video_id": "vHA8zcHJOpU",
+      "channel": "mbcrump",
+      "title": "GoldHEN on PS4 | Two Builds, Two Different Crash Fixes",
+      "link": "https://www.youtube.com/watch?v=vHA8zcHJOpU",
+      "published_at": "2026-12-24T17:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vHA8zcHJOpU/hqdefault.jpg"
+    },
+    {
+      "video_id": "yOzvlO3Ow7M",
+      "channel": "Cyber_Insecurity",
+      "title": "Starting puts you in the top 1%.",
+      "link": "https://www.youtube.com/watch?v=yOzvlO3Ow7M",
+      "published_at": "2026-12-24T16:57:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yOzvlO3Ow7M/hqdefault.jpg"
+    },
     {
       "video_id": "6Wxq2WVEZdc",
       "channel": "Critical_Thinking",
@@ -290,46 +330,6 @@
       "link": "https://www.youtube.com/watch?v=KqHcNGgRpxg",
       "published_at": "2026-12-23T04:54:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KqHcNGgRpxg/hqdefault.jpg"
-    },
-    {
-      "video_id": "1ICsjZG6BFY",
-      "channel": "hack_smarter",
-      "title": "Tuesdays = Live Hacking!",
-      "link": "https://www.youtube.com/watch?v=1ICsjZG6BFY",
-      "published_at": "2026-12-23T02:39:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1ICsjZG6BFY/hqdefault.jpg"
-    },
-    {
-      "video_id": "u0ssSv8TeYA",
-      "channel": "HackerMentor",
-      "title": "5 puestos de ciberseguridad que pagan m\u00e1s que ser hacker #shorts",
-      "link": "https://www.youtube.com/watch?v=u0ssSv8TeYA",
-      "published_at": "2026-12-23T02:00:34+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/u0ssSv8TeYA/hqdefault.jpg"
-    },
-    {
-      "video_id": "y12ZAhSajVM",
-      "channel": "mbcrump",
-      "title": "PlayStation Homebrew News (PS5 14.23 Jailbreak, PS5 Blu-Point, New GoldHEN Release & More)",
-      "link": "https://www.youtube.com/watch?v=y12ZAhSajVM",
-      "published_at": "2026-12-23T00:24:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/y12ZAhSajVM/hqdefault.jpg"
-    },
-    {
-      "video_id": "XNJmyqqA1-w",
-      "channel": "HackerMentor",
-      "title": "Gan\u00f3 1 mill\u00f3n de d\u00f3lares hackeando empresas, legalmente: try_to_hack #shorts",
-      "link": "https://www.youtube.com/watch?v=XNJmyqqA1-w",
-      "published_at": "2026-12-22T23:31:45+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XNJmyqqA1-w/hqdefault.jpg"
-    },
-    {
-      "video_id": "osxs66mjRMY",
-      "channel": "SecurityWeekly",
-      "title": "The Race Between Encryption and Computing",
-      "link": "https://www.youtube.com/watch?v=osxs66mjRMY",
-      "published_at": "2026-12-22T23:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/osxs66mjRMY/hqdefault.jpg"
     }
   ]
 }
