@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-24T03:27:20Z",
+  "updated": "2026-12-24T03:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "UPS Died | New SBC| Homelab Rebuild Progress| Cybersecurity,Rants,&Gaming on Linux|12-23-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 22
+      "viewers": 31
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udc80Rooting Android Without Unlocking the Bootloader?! | Exploits & KernelSU",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 13
+      "viewers": 15
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 51,
   "videos": [
     {
       "video_id": "xJ0vfnXbXXI",
