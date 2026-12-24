@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-24T19:17:20Z",
+  "updated": "2026-12-24T19:27:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 18
+      "viewers": 16
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 16,
   "videos": [
+    {
+      "video_id": "SrRdGQZLk1Q",
+      "channel": "mbcrump",
+      "title": "PS5 Native KFC Store | Watch the Custom Catalog in Action",
+      "link": "https://www.youtube.com/watch?v=SrRdGQZLk1Q",
+      "published_at": "2026-12-24T19:00:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SrRdGQZLk1Q/hqdefault.jpg"
+    },
     {
       "video_id": "eLpJ3i7UNjU",
       "channel": "GingerHacker",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=mZGfA3heaLM",
       "published_at": "2026-12-23T12:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mZGfA3heaLM/hqdefault.jpg"
-    },
-    {
-      "video_id": "kMiWHCkCpFg",
-      "channel": "MDISEC",
-      "title": "G\u00fcney Afrika\u2019da b\u00fct\u00fcn Linux da\u011f\u0131t\u0131mlar\u0131n\u0131 buldum",
-      "link": "https://www.youtube.com/watch?v=kMiWHCkCpFg",
-      "published_at": "2026-12-23T11:11:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kMiWHCkCpFg/hqdefault.jpg"
     }
   ]
 }
