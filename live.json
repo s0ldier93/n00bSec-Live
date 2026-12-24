@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-24T12:17:21Z",
+  "updated": "2026-12-24T12:27:21Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking & News",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 12
-    },
     {
       "platform": "twitch",
       "name": "irasakai",
@@ -16,7 +9,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 15,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "1jow8-sXc4g",
