@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-24T22:27:20Z",
+  "updated": "2026-12-24T23:16:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "OLDPkPrcSyw",
+      "channel": "SecurityWeekly",
+      "title": "AI Automation Is Outpacing Organizational Control",
+      "link": "https://www.youtube.com/watch?v=OLDPkPrcSyw",
+      "published_at": "2026-12-24T23:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/OLDPkPrcSyw/hqdefault.jpg"
+    },
     {
       "video_id": "CKYE_DEe2FY",
       "channel": "pebl3",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=3nI58PAGKUE",
       "published_at": "2026-12-23T15:20:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3nI58PAGKUE/hqdefault.jpg"
-    },
-    {
-      "video_id": "w4F8MgVDMXU",
-      "channel": "IC_null",
-      "title": "Twas the stream before Christmas, and we play as a... god?!",
-      "link": "https://www.youtube.com/watch?v=w4F8MgVDMXU",
-      "published_at": "2026-12-23T15:04:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/w4F8MgVDMXU/hqdefault.jpg"
     }
   ]
 }
