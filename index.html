@@ -292,6 +292,8 @@
     filter: grayscale(1) invert(1) sepia(1) hue-rotate(70deg) saturate(4) brightness(.85) contrast(1.2);
   }
   #shipMap .shipUpdated { color: #6fae80; font-size: 11px; padding: 6px 8px; }
+  #shipMap .shipUpdated a { color: #39ff6a; display: inline-block; padding: 4px 0; }
+  #shipMap.shipDown .shipScreen { display: none; }
   #recentVideos { margin-top: 16px; }
   #recentVideos h3 { font-size: 13px; color: #9aa0ab; margin: 0 4px 8px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
   .recentItem {
@@ -352,7 +354,7 @@
   #libTypes button:hover { color: #fff; }
   #libTypes button.active { background: #12352a; color: #fff; font-weight: 600; box-shadow: inset 0 0 0 1px #39d98a; }
   #libCatPick {
-    margin-left: auto; background: #161920; color: #e6e6e6; border: 1px solid #2b2f3a; border-radius: 8px; padding: 8px 10px;
+    background: #161920; color: #e6e6e6; border: 1px solid #2b2f3a; border-radius: 8px; padding: 8px 10px;
     font: inherit; font-size: 13px; max-width: 100%;
   }
 
@@ -452,6 +454,7 @@
       position: static;
     }
     #grid.hasLive { min-height: auto; }
+    #content > #shipMap { margin: 6px 12px 18px; }
     #recentGrid { grid-template-columns: 1fr; }
 
     /* ---- Phones / small tablets ---- */
@@ -479,7 +482,8 @@
     .libRow .libItem { width: 150px; }
     .lt { font-size: 13px; }
     #libTypes button { padding: 9px 11px; }
-    #libCatPick { margin-left: 0; flex: 1; font-size: 16px; }
+    #libCatPick { flex: 1; min-width: 0; padding: 10px; font-size: 16px; }
+    #libTypes { width: 100%; }
     #libBack { padding: 10px 4px; }
     /* Player sticks to the top while the cards scroll under it, so a tapped video is always in view. */
     #libStage { position: sticky; top: 0; z-index: 5; margin: 0 -12px 14px; box-shadow: 0 6px 16px rgba(0,0,0,.55); scroll-margin-top: 0; }
@@ -488,6 +492,12 @@
     #libPlayer .libBar button { padding: 8px 11px; font-size: 13px; }
     #libPlayer .libNow { font-size: 12.5px; }
     .tvInfo { flex-direction: column; gap: 6px; }
+  }
+  @media (max-width: 480px) {
+    /* VesselFinder's ship popup is cut off below about 390px and grows a tall photo above about 420px, so the map
+       always renders 400px wide and --ship-scale (set by the ship script) fits it to the phone. */
+    #content > #shipMap .shipScreen { height: 402px; overflow: hidden; }
+    #content > #shipMap iframe { width: 400px; height: calc(400px / var(--ship-scale, .87)); transform: scale(var(--ship-scale, .87)); transform-origin: 0 0; }
   }
   @media (max-width: 800px) and (orientation: landscape) and (max-height: 500px) {
     #libStage { position: static; }   /* a sticky 16:9 player would fill a landscape phone */
@@ -520,12 +530,13 @@
       <div class="shipTitle" title="Where's the Scarlet Lady?"><span class="prompt">n00b@sec:~$</span> track --imo 9804801<span class="cursor"></span></div>
       <div class="shipScreen">
         <script>
-          var vfScarletLady = { width: "100%", height: "400", names: true, imo: "9804801", show_track: true };
+          var vfScarletLady = { width: "100%", height: "400", names: true, imo: "9804801", show_track: true, store_position: false };
           var map_options_name = "vfScarletLady";
         </script>
         <script src="https://www.vesselfinder.com/aismap.js"></script>
       </div>
-      <div class="shipUpdated" id="shipUpdated"></div>
+      <div class="shipUpdated"><span id="shipUpdated"></span>
+        <a href="https://www.vesselfinder.com/vessels/details/9804801" target="_blank" rel="noopener noreferrer">open on VesselFinder ↗</a></div>
       <script>
         // Reload the map iframe every 30 min so the ship position stays fresh without reloading the page (and the live players).
         (function () {
@@ -534,7 +545,28 @@
             document.getElementById('shipUpdated').textContent = '> last sync ' +
               new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }) + ' · refresh every 30m';
           }
-          stamp();
+          var box = document.getElementById('shipMap');
+          if (document.getElementById('vesselfinder')) stamp();
+          else {   // embed script refused or blocked (VesselFinder error, ad blocker)
+            box.classList.add('shipDown');
+            document.getElementById('shipUpdated').textContent = '> no signal: the map did not load.';
+          }
+          // Phones: the sidebar is a short scroll box, so the map gets its own full-width spot above the library.
+          var mq = window.matchMedia('(max-width: 800px)');
+          function place() {
+            if (mq.matches) document.getElementById('content').insertBefore(box, document.getElementById('librarySection'));
+            else document.getElementById('sidebar').insertBefore(box, document.getElementById('recentVideos'));
+          }
+          function fit() {
+            var w = box.querySelector('.shipScreen').clientWidth;
+            if (w) box.style.setProperty('--ship-scale', (w / 400).toFixed(4));
+          }
+          window.addEventListener('resize', fit);
+          document.addEventListener('DOMContentLoaded', function () {
+            if (mq.matches) place();
+            fit();
+            if (mq.addEventListener) mq.addEventListener('change', place);
+          });
           setInterval(function () {
             var f = document.getElementById('vesselfinder');
             if (f) { f.src = f.src; stamp(); }
@@ -572,9 +604,9 @@
         <aside id="libQueue" aria-label="Queue"><div id="libQueueIn"><h3 id="libQueueHead"></h3><div id="libQueueList"></div></div></aside>
       </div>
       <div class="libTools">
+        <select id="libCatPick" aria-label="Category"></select>
         <button type="button" id="libBack" hidden>← All categories</button>
         <div id="libTypes" role="group" aria-label="Filter by type"></div>
-        <select id="libCatPick" aria-label="Category" hidden></select>
       </div>
       <div id="libList"></div>
     </section>
@@ -1580,8 +1612,7 @@
     cards = [];
     visible = [];
     backBtn.hidden = home;
-    catPick.hidden = home || !!q;
-    catPick.value = activeCat;
+    catPick.value = q ? 'all' : activeCat;   // a search covers every category
     Array.prototype.forEach.call(typesEl.children, function (b) {
       var on = b.dataset.t === activeType;
       b.classList.toggle('active', on);
