@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T12:57:20Z",
+  "updated": "2026-12-24T13:06:59Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,10 +7,25 @@
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
       "viewers": 3
+    },
+    {
+      "platform": "youtube",
+      "name": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Dec 24's Top Cyber News NOW! - Ep 1315",
+      "link": "https://www.youtube.com/watch?v=g9gQ-FV68Uw",
+      "viewers": 59
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 62,
   "videos": [
+    {
+      "video_id": "z1vLbHW_s9w",
+      "channel": "GingerHacker",
+      "title": "Breaking Into Cybersecurity? Start Networking Locally #shorts",
+      "link": "https://www.youtube.com/watch?v=z1vLbHW_s9w",
+      "published_at": "2026-12-24T12:56:58+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/z1vLbHW_s9w/hqdefault.jpg"
+    },
     {
       "video_id": "IhnpESiNcds",
       "channel": "womaninredpresents",
@@ -322,15 +337,6 @@
       "link": "https://www.youtube.com/watch?v=9L6rTxqhZYY",
       "published_at": "2026-12-22T20:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9L6rTxqhZYY/hqdefault.jpg"
-    },
-    {
-      "video_id": "eh1uq2FMqB8",
-      "channel": "gerald_auger_simplycyber",
-      "title": "\ud83d\udd34 Dec 31's Top Cyber News NOW! - Ep 1319",
-      "link": "https://www.youtube.com/watch?v=eh1uq2FMqB8",
-      "published_at": "2026-12-22T19:29:55+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eh1uq2FMqB8/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
