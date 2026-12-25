@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-25T17:06:33Z",
+  "updated": "2026-12-25T17:16:29Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "SYJjO2_gvGc",
+      "channel": "OALabsLive",
+      "title": "Cyber Violations For Thee But Not For Me",
+      "link": "https://www.youtube.com/watch?v=SYJjO2_gvGc",
+      "published_at": "2026-12-25T17:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SYJjO2_gvGc/hqdefault.jpg"
+    },
+    {
+      "video_id": "odC6wNiNcJo",
+      "channel": "Cyber_Insecurity",
+      "title": "Cybersecurity now starts with AI.",
+      "link": "https://www.youtube.com/watch?v=odC6wNiNcJo",
+      "published_at": "2026-12-25T16:59:03+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/odC6wNiNcJo/hqdefault.jpg"
+    },
     {
       "video_id": "tsJ0xzlImCw",
       "channel": "Infosec WIzard",
@@ -306,22 +322,6 @@
       "link": "https://www.youtube.com/watch?v=j4bu3j3hqv0",
       "published_at": "2026-12-23T23:31:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/j4bu3j3hqv0/hqdefault.jpg"
-    },
-    {
-      "video_id": "m_86EPKtAYA",
-      "channel": "HackerMentor",
-      "title": "\u00bfTienes guardia ma\u00f1ana 24? Tu regalo ser\u00e1 un ticket de incidente \ud83c\udf84 #shorts",
-      "link": "https://www.youtube.com/watch?v=m_86EPKtAYA",
-      "published_at": "2026-12-23T23:13:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/m_86EPKtAYA/hqdefault.jpg"
-    },
-    {
-      "video_id": "kTryLgLtI-o",
-      "channel": "mbcrump",
-      "title": "Kstuff-NG v1.05 and the Unofficial PS5 Build Explained",
-      "link": "https://www.youtube.com/watch?v=kTryLgLtI-o",
-      "published_at": "2026-12-23T23:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/kTryLgLtI-o/hqdefault.jpg"
     }
   ]
 }
