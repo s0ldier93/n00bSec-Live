@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T05:47:19Z",
+  "updated": "2026-12-25T05:57:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Linux Unleashed LIVE | Hidden Commands, Terminal Tricks & Giveaways!",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 8,
   "videos": [
     {
       "video_id": "UTJlZk7x-W0",
