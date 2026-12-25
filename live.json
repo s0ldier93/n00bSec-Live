@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T14:16:37Z",
+  "updated": "2026-12-25T15:16:35Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "LMswguKy4GI",
+      "channel": "Across the Pondcast",
+      "title": "Episode 52: NemesIIS the Season!",
+      "link": "https://www.youtube.com/watch?v=LMswguKy4GI",
+      "published_at": "2026-12-25T15:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/LMswguKy4GI/hqdefault.jpg"
+    },
     {
       "video_id": "X_mORrVD2Uc",
       "channel": "TheGoodHackerTV",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=649lo-9DFw8",
       "published_at": "2026-12-23T22:02:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/649lo-9DFw8/hqdefault.jpg"
-    },
-    {
-      "video_id": "g3T7flAqCcI",
-      "channel": "mbcrump",
-      "title": "PS5 Updates : ElNino, Kraken and Blu-Point",
-      "link": "https://www.youtube.com/watch?v=g3T7flAqCcI",
-      "published_at": "2026-12-23T21:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g3T7flAqCcI/hqdefault.jpg"
     }
   ]
 }
