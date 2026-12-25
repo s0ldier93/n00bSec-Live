@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T12:06:23Z",
+  "updated": "2026-12-25T13:16:35Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "gIqC7g0CVXc",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Career Growth: Get Certified While You Work #shorts",
+      "link": "https://www.youtube.com/watch?v=gIqC7g0CVXc",
+      "published_at": "2026-12-25T12:58:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/gIqC7g0CVXc/hqdefault.jpg"
+    },
     {
       "video_id": "SznU-zoln7Y",
       "channel": "TheShyHat",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=EexmveJ3UeI",
       "published_at": "2026-12-23T17:00:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EexmveJ3UeI/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZUyqvgrPDYI",
-      "channel": "TheGoodHackerTV",
-      "title": "LLEVA TU IA EN UNA USB #IA #LLM #ciberseguridad",
-      "link": "https://www.youtube.com/watch?v=ZUyqvgrPDYI",
-      "published_at": "2026-12-23T17:00:22+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZUyqvgrPDYI/hqdefault.jpg"
     }
   ]
 }
