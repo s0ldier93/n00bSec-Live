@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:17:20Z",
+  "updated": "2026-12-25T11:06:27Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
@@ -292,6 +292,14 @@
       "thumbnail": "https://i.ytimg.com/vi/g3T7flAqCcI/hqdefault.jpg"
     },
     {
+      "video_id": "ZGHcSwGi-3k",
+      "channel": "antisyphon",
+      "title": "Our Holiday Gift to You: 200+ Free Cybersecurity Labs \ud83c\udf81",
+      "link": "https://www.youtube.com/watch?v=ZGHcSwGi-3k",
+      "published_at": "2026-12-23T19:37:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZGHcSwGi-3k/hqdefault.jpg"
+    },
+    {
       "video_id": "EexmveJ3UeI",
       "channel": "HackerMentor",
       "title": "Ciberseguridad: +6 millones de empleos hasta 2032, seg\u00fan el WEF #shorts",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=cLChqF_GB90",
       "published_at": "2026-12-23T17:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cLChqF_GB90/hqdefault.jpg"
-    },
-    {
-      "video_id": "NQa9FtqqD-8",
-      "channel": "OALabsLive",
-      "title": "Can You Learn Reverse Engineering With AI?",
-      "link": "https://www.youtube.com/watch?v=NQa9FtqqD-8",
-      "published_at": "2026-12-23T17:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NQa9FtqqD-8/hqdefault.jpg"
     }
   ]
 }
