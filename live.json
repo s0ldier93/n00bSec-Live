@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T16:16:32Z",
+  "updated": "2026-12-25T17:06:33Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "tsJ0xzlImCw",
+      "channel": "Infosec WIzard",
+      "title": "SOC Analyst Job? AI Says Help Desk",
+      "link": "https://www.youtube.com/watch?v=tsJ0xzlImCw",
+      "published_at": "2026-12-25T16:54:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tsJ0xzlImCw/hqdefault.jpg"
+    },
     {
       "video_id": "uX2XWZUaATg",
       "channel": "Critical_Thinking",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=kTryLgLtI-o",
       "published_at": "2026-12-23T23:00:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/kTryLgLtI-o/hqdefault.jpg"
-    },
-    {
-      "video_id": "7mi6IJf2UlQ",
-      "channel": "CyberWarriorStudios",
-      "title": "Loyalty Over Likes: Stop Losing Friends to Social Media \ud83c\udf84 #Shorts",
-      "link": "https://www.youtube.com/watch?v=7mi6IJf2UlQ",
-      "published_at": "2026-12-23T22:55:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/7mi6IJf2UlQ/hqdefault.jpg"
     }
   ]
 }
