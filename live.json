@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T11:06:27Z",
+  "updated": "2026-12-25T12:06:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "SznU-zoln7Y",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 21 - Privilege Escalation - Top of the Stairs",
+      "link": "https://www.youtube.com/watch?v=SznU-zoln7Y",
+      "published_at": "2026-12-25T12:00:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SznU-zoln7Y/hqdefault.jpg"
+    },
     {
       "video_id": "vklVHMT_S5M",
       "channel": "mbcrump",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=ZUyqvgrPDYI",
       "published_at": "2026-12-23T17:00:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZUyqvgrPDYI/hqdefault.jpg"
-    },
-    {
-      "video_id": "cLChqF_GB90",
-      "channel": "Cyber_Insecurity",
-      "title": "Years of bad risk decisions, collected.",
-      "link": "https://www.youtube.com/watch?v=cLChqF_GB90",
-      "published_at": "2026-12-23T17:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cLChqF_GB90/hqdefault.jpg"
     }
   ]
 }
