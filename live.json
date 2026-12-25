@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-25T03:37:21Z",
+  "updated": "2026-12-25T03:47:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Linux Unleashed LIVE | Hidden Commands, Terminal Tricks & Giveaways!",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 0
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuf",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 22
+      "viewers": 25
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "UTJlZk7x-W0",
