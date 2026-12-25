@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T22:16:32Z",
+  "updated": "2026-12-25T23:06:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "C-0idR_kCfo",
+      "channel": "HackerMentor",
+      "title": "Nunca pegues esto en tu computadora: as\u00ed enga\u00f1aron a una IA #shorts",
+      "link": "https://www.youtube.com/watch?v=C-0idR_kCfo",
+      "published_at": "2026-12-25T23:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/C-0idR_kCfo/hqdefault.jpg"
+    },
     {
       "video_id": "9Kio_7jiJOQ",
       "channel": "pebl3",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=5ODl59WqZl8",
       "published_at": "2026-12-24T08:45:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/5ODl59WqZl8/hqdefault.jpg"
-    },
-    {
-      "video_id": "EkFqy9CNxwk",
-      "channel": "censoredHacker",
-      "title": "Advent of Cyber 2026 \u2013 Day 13: Neighbourhood Watch",
-      "link": "https://www.youtube.com/watch?v=EkFqy9CNxwk",
-      "published_at": "2026-12-24T06:27:03+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/EkFqy9CNxwk/hqdefault.jpg"
     }
   ]
 }
