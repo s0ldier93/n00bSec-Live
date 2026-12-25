@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T15:16:35Z",
+  "updated": "2026-12-25T16:16:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "uX2XWZUaATg",
+      "channel": "Critical_Thinking",
+      "title": "Getting banned like this almost sounds like a compliment",
+      "link": "https://www.youtube.com/watch?v=uX2XWZUaATg",
+      "published_at": "2026-12-25T16:15:20+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/uX2XWZUaATg/hqdefault.jpg"
+    },
     {
       "video_id": "LMswguKy4GI",
       "channel": "Across the Pondcast",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=7mi6IJf2UlQ",
       "published_at": "2026-12-23T22:55:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/7mi6IJf2UlQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "649lo-9DFw8",
-      "channel": "pebl3",
-      "title": "A 19 year old got a million friends in under a day without asking one.",
-      "link": "https://www.youtube.com/watch?v=649lo-9DFw8",
-      "published_at": "2026-12-23T22:02:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/649lo-9DFw8/hqdefault.jpg"
     }
   ]
 }
