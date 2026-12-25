@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T08:57:20Z",
+  "updated": "2026-12-25T09:07:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Planetcrafter w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 4,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "vklVHMT_S5M",
