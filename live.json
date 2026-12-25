@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T18:06:23Z",
+  "updated": "2026-12-25T19:56:31Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "DtQjJ7SvOrg",
+      "channel": "team_whoami",
+      "title": "Oferta de fin de a\u00f1o Team Whoami Academic",
+      "link": "https://www.youtube.com/watch?v=DtQjJ7SvOrg",
+      "published_at": "2026-12-25T19:54:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/DtQjJ7SvOrg/hqdefault.jpg"
+    },
     {
       "video_id": "MfKoD1RtHBc",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
       "published_at": "2026-12-24T02:50:47+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2ZmbAUGDRYg/hqdefault.jpg"
-    },
-    {
-      "video_id": "zN4OGPEEDhs",
-      "channel": "mbcrump",
-      "title": "Copy PS5 Saves to Your PC Without a Jailbreak",
-      "link": "https://www.youtube.com/watch?v=zN4OGPEEDhs",
-      "published_at": "2026-12-24T02:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/zN4OGPEEDhs/hqdefault.jpg"
     }
   ]
 }
