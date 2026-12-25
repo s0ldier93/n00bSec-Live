@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-25T03:17:19Z",
+  "updated": "2026-12-25T03:27:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuf",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 27
+      "viewers": 26
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "UTJlZk7x-W0",
