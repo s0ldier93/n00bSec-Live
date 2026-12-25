@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:06:26Z",
+  "updated": "2026-12-25T22:16:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
@@ -10,6 +10,14 @@
       "link": "https://www.youtube.com/watch?v=9Kio_7jiJOQ",
       "published_at": "2026-12-25T22:02:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9Kio_7jiJOQ/hqdefault.jpg"
+    },
+    {
+      "video_id": "lXdzf8Em1Tk",
+      "channel": "SecurityWeekly",
+      "title": "Quantum Computing, AI, Encryption, Aaran Leyland, Krampus, Ganesha, and Sol Invictus - SWN #645",
+      "link": "https://www.youtube.com/watch?v=lXdzf8Em1Tk",
+      "published_at": "2026-12-25T22:00:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/lXdzf8Em1Tk/hqdefault.jpg"
     },
     {
       "video_id": "fNjPgVHOYys",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=EkFqy9CNxwk",
       "published_at": "2026-12-24T06:27:03+00:00",
       "thumbnail": "https://i.ytimg.com/vi/EkFqy9CNxwk/hqdefault.jpg"
-    },
-    {
-      "video_id": "0y_anfz0tso",
-      "channel": "GingerHacker",
-      "title": "Who Actually Gets the Second Interview? | Breaking Into Cyber",
-      "link": "https://www.youtube.com/watch?v=0y_anfz0tso",
-      "published_at": "2026-12-24T06:07:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0y_anfz0tso/hqdefault.jpg"
     }
   ]
 }
