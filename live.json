@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T17:36:34Z",
+  "updated": "2026-12-25T18:06:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "MfKoD1RtHBc",
+      "channel": "GingerHacker",
+      "title": "IT Career Paths: Skip Help Desk and Build Your Niche #shorts",
+      "link": "https://www.youtube.com/watch?v=MfKoD1RtHBc",
+      "published_at": "2026-12-25T18:04:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/MfKoD1RtHBc/hqdefault.jpg"
+    },
     {
       "video_id": "1ZYOXfNyHj8",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=zN4OGPEEDhs",
       "published_at": "2026-12-24T02:00:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/zN4OGPEEDhs/hqdefault.jpg"
-    },
-    {
-      "video_id": "xJ0vfnXbXXI",
-      "channel": "GingerHacker",
-      "title": "Blue Dragon ",
-      "link": "https://www.youtube.com/watch?v=xJ0vfnXbXXI",
-      "published_at": "2026-12-23T23:44:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xJ0vfnXbXXI/hqdefault.jpg"
     }
   ]
 }
