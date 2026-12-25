@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-25T05:27:20Z",
+  "updated": "2026-12-25T05:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd25Linux Unleashed LIVE | Hidden Commands, Terminal Tricks & Giveaways!",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 5
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Planetcrafter w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 4
     }
   ],
   "viewers_total": 8,
