@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T19:56:31Z",
+  "updated": "2026-12-25T21:26:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "fNjPgVHOYys",
+      "channel": "mbcrump",
+      "title": "PS5 14.42: What Actually Works?",
+      "link": "https://www.youtube.com/watch?v=fNjPgVHOYys",
+      "published_at": "2026-12-25T21:00:08+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fNjPgVHOYys/hqdefault.jpg"
+    },
     {
       "video_id": "DtQjJ7SvOrg",
       "channel": "team_whoami",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=N97x6MDml_A",
       "published_at": "2026-12-24T04:39:28+00:00",
       "thumbnail": "https://i.ytimg.com/vi/N97x6MDml_A/hqdefault.jpg"
-    },
-    {
-      "video_id": "2ZmbAUGDRYg",
-      "channel": "TheShyHat",
-      "title": "CHRISTMAS CYBER HACKING LIVE! TryHackMe Advent of Cyber & HackSmarter",
-      "link": "https://www.youtube.com/watch?v=2ZmbAUGDRYg",
-      "published_at": "2026-12-24T02:50:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2ZmbAUGDRYg/hqdefault.jpg"
     }
   ]
 }
