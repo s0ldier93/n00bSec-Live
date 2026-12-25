@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-25T14:06:23Z",
+  "updated": "2026-12-25T14:16:37Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "X_mORrVD2Uc",
+      "channel": "TheGoodHackerTV",
+      "title": "Tu Laboratorio de Hacking en 5 minutos! (La Forma CORRECTA)",
+      "link": "https://www.youtube.com/watch?v=X_mORrVD2Uc",
+      "published_at": "2026-12-25T14:05:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/X_mORrVD2Uc/hqdefault.jpg"
+    },
     {
       "video_id": "spWoHJAMxI0",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=g3T7flAqCcI",
       "published_at": "2026-12-23T21:00:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/g3T7flAqCcI/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZGHcSwGi-3k",
-      "channel": "antisyphon",
-      "title": "Our Holiday Gift to You: 200+ Free Cybersecurity Labs \ud83c\udf81",
-      "link": "https://www.youtube.com/watch?v=ZGHcSwGi-3k",
-      "published_at": "2026-12-23T19:37:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZGHcSwGi-3k/hqdefault.jpg"
     }
   ]
 }
