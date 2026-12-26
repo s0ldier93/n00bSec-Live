@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26T18:16:34Z",
+  "updated": "2026-12-26T22:06:32Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "cxHadnssRmc",
+      "channel": "pebl3",
+      "title": "In 1903 a stage magician hijacked Marconi's wireless demo with one word: rats.",
+      "link": "https://www.youtube.com/watch?v=cxHadnssRmc",
+      "published_at": "2026-12-26T22:02:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/cxHadnssRmc/hqdefault.jpg"
+    },
     {
       "video_id": "CtcA9Kjd3p4",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=SrRdGQZLk1Q",
       "published_at": "2026-12-24T19:00:22+00:00",
       "thumbnail": "https://i.ytimg.com/vi/SrRdGQZLk1Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "eLpJ3i7UNjU",
-      "channel": "GingerHacker",
-      "title": "Breaking Into Cybersecurity: Ignore the Naysayers and Find Your Niche #shorts",
-      "link": "https://www.youtube.com/watch?v=eLpJ3i7UNjU",
-      "published_at": "2026-12-24T18:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/eLpJ3i7UNjU/hqdefault.jpg"
     }
   ]
 }
