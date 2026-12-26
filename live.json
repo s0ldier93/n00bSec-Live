@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-26T02:56:44Z",
+  "updated": "2026-12-26T02:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Get in here chooms, we doing Christmas in Night City!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 2
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "OS Upgrade, Hangout, and Testing Stream| Cybersecurity,Rants,&Gaming on Linux|12-25-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 37
+      "viewers": 32
+    },
+    {
+      "platform": "twitch",
+      "name": "TheShyHat",
+      "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
+      "link": "https://twitch.tv/TheShyHat",
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -23,7 +30,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 44,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
