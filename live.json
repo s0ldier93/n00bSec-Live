@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-26T14:07:21Z",
+  "updated": "2026-12-26T14:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 3
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 3,
   "videos": [
     {
       "video_id": "Wi2gTsrpq-0",
