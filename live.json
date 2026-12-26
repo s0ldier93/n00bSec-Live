@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26T08:07:20Z",
+  "updated": "2026-12-26T08:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 17
+      "viewers": 19
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
