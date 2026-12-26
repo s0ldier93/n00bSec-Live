@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-26T02:37:19Z",
+  "updated": "2026-12-26T02:47:19Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BlaiseBits",
+      "title": "Get in here chooms, we doing Christmas in Night City!",
+      "link": "https://twitch.tv/BlaiseBits",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "OS Upgrade, Hangout, and Testing Stream| Cybersecurity,Rants,&Gaming on Linux|12-25-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 38
+      "viewers": 37
     }
   ],
-  "viewers_total": 38,
+  "viewers_total": 39,
   "videos": [
     {
       "video_id": "eAaOMEdBrTE",
