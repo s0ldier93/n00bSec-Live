@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-26T17:06:30Z",
+  "updated": "2026-12-26T17:16:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "CKuAnrnFWfc",
+      "channel": "GingerHacker",
+      "title": "How to become a seasoned cyber pro | Evan Kirstein",
+      "link": "https://www.youtube.com/watch?v=CKuAnrnFWfc",
+      "published_at": "2026-12-26T17:10:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CKuAnrnFWfc/hqdefault.jpg"
+    },
+    {
+      "video_id": "yyNe1Y0C93w",
+      "channel": "Infosec WIzard",
+      "title": "Make AI Explain Its Plan First",
+      "link": "https://www.youtube.com/watch?v=yyNe1Y0C93w",
+      "published_at": "2026-12-26T17:03:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yyNe1Y0C93w/hqdefault.jpg"
+    },
+    {
+      "video_id": "tfuIfXU-ewk",
+      "channel": "Cyber_Insecurity",
+      "title": "Leaked keys beat open models as a threat",
+      "link": "https://www.youtube.com/watch?v=tfuIfXU-ewk",
+      "published_at": "2026-12-26T17:01:36+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tfuIfXU-ewk/hqdefault.jpg"
+    },
     {
       "video_id": "subydKP82Y8",
       "channel": "HackerMentor",
@@ -10,6 +34,14 @@
       "link": "https://www.youtube.com/watch?v=subydKP82Y8",
       "published_at": "2026-12-26T17:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/subydKP82Y8/hqdefault.jpg"
+    },
+    {
+      "video_id": "NZjnoO8-8BY",
+      "channel": "OALabsLive",
+      "title": "Agentic Offensive Frameworks - Can Incident Response Keep Up With AI Agents?",
+      "link": "https://www.youtube.com/watch?v=NZjnoO8-8BY",
+      "published_at": "2026-12-26T17:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/NZjnoO8-8BY/hqdefault.jpg"
     },
     {
       "video_id": "dxCjlC9c4t4",
@@ -290,38 +322,6 @@
       "link": "https://www.youtube.com/watch?v=1GZ0KZIJU7I",
       "published_at": "2026-12-24T17:10:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1GZ0KZIJU7I/hqdefault.jpg"
-    },
-    {
-      "video_id": "d1D-MObO_gs",
-      "channel": "Infosec WIzard",
-      "title": "Passing OSCP Fast Takes Methodology",
-      "link": "https://www.youtube.com/watch?v=d1D-MObO_gs",
-      "published_at": "2026-12-24T17:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/d1D-MObO_gs/hqdefault.jpg"
-    },
-    {
-      "video_id": "g0rrzRHWy7k",
-      "channel": "HackerMentor",
-      "title": "Red Team: \u00bfh\u00e9roe o villano? Atacan empresas para protegerlas #shorts",
-      "link": "https://www.youtube.com/watch?v=g0rrzRHWy7k",
-      "published_at": "2026-12-24T17:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/g0rrzRHWy7k/hqdefault.jpg"
-    },
-    {
-      "video_id": "otdvprrtZac",
-      "channel": "OALabsLive",
-      "title": "Is The Chat Window The New IDA/Binja?",
-      "link": "https://www.youtube.com/watch?v=otdvprrtZac",
-      "published_at": "2026-12-24T17:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/otdvprrtZac/hqdefault.jpg"
-    },
-    {
-      "video_id": "vHA8zcHJOpU",
-      "channel": "mbcrump",
-      "title": "GoldHEN on PS4 | Two Builds, Two Different Crash Fixes",
-      "link": "https://www.youtube.com/watch?v=vHA8zcHJOpU",
-      "published_at": "2026-12-24T17:00:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vHA8zcHJOpU/hqdefault.jpg"
     }
   ]
 }
