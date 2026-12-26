@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T06:27:20Z",
+  "updated": "2026-12-26T06:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Get in here chooms, we doing Christmas in Night City!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 9
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "TheShyHat",
       "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 20
+      "viewers": 18
     },
     {
       "platform": "youtube",
@@ -30,7 +30,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 32,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
