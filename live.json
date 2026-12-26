@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:57:20Z",
+  "updated": "2026-12-26T03:07:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,24 +13,24 @@
       "name": "chiefgyk3d",
       "title": "OS Upgrade, Hangout, and Testing Stream| Cybersecurity,Rants,&Gaming on Linux|12-25-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 32
+      "viewers": 34
     },
     {
       "platform": "twitch",
       "name": "TheShyHat",
       "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 2
+      "viewers": 7
     },
     {
       "platform": "youtube",
       "name": "TheShyHat",
       "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
       "link": "https://www.youtube.com/watch?v=-h_-YV9NxTU",
-      "viewers": 3
+      "viewers": 6
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 54,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
