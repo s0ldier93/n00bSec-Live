@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:47:19Z",
+  "updated": "2026-12-26T02:56:44Z",
   "streams": [
     {
       "platform": "twitch",
@@ -14,10 +14,25 @@
       "title": "OS Upgrade, Hangout, and Testing Stream| Cybersecurity,Rants,&Gaming on Linux|12-25-26",
       "link": "https://twitch.tv/chiefgyk3d",
       "viewers": 37
+    },
+    {
+      "platform": "youtube",
+      "name": "TheShyHat",
+      "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
+      "link": "https://www.youtube.com/watch?v=-h_-YV9NxTU",
+      "viewers": 3
     }
   ],
-  "viewers_total": 39,
+  "viewers_total": 42,
   "videos": [
+    {
+      "video_id": "7A9YfXIbpU4",
+      "channel": "mbcrump",
+      "title": "Offline ElNino WebKit Autoloader Installer for PS5 14.00-14.42",
+      "link": "https://www.youtube.com/watch?v=7A9YfXIbpU4",
+      "published_at": "2026-12-26T02:39:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7A9YfXIbpU4/hqdefault.jpg"
+    },
     {
       "video_id": "eAaOMEdBrTE",
       "channel": "mbcrump",
@@ -329,14 +344,6 @@
       "link": "https://www.youtube.com/watch?v=z1vLbHW_s9w",
       "published_at": "2026-12-24T12:56:58+00:00",
       "thumbnail": "https://i.ytimg.com/vi/z1vLbHW_s9w/hqdefault.jpg"
-    },
-    {
-      "video_id": "IhnpESiNcds",
-      "channel": "womaninredpresents",
-      "title": "Kimberly McKnight on Creative Cybersecurity Marketing @ Inspiring Ladies of Cyber Podcast",
-      "link": "https://www.youtube.com/watch?v=IhnpESiNcds",
-      "published_at": "2026-12-24T12:35:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IhnpESiNcds/hqdefault.jpg"
     }
   ]
 }
