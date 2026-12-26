@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T05:37:20Z",
+  "updated": "2026-12-26T05:47:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Get in here chooms, we doing Christmas in Night City!",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 13
+      "viewers": 9
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 6
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 43,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
