@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-26T14:47:20Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "irasakai",
-      "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
-      "link": "https://twitch.tv/irasakai",
-      "viewers": 3
-    }
-  ],
-  "viewers_total": 3,
+  "updated": "2026-12-26T15:07:21Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "dxCjlC9c4t4",
+      "channel": "TheGoodHackerTV",
+      "title": "Instala Kali Linux en menos de 5 minutos",
+      "link": "https://www.youtube.com/watch?v=dxCjlC9c4t4",
+      "published_at": "2026-12-26T15:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dxCjlC9c4t4/hqdefault.jpg"
+    },
     {
       "video_id": "Wi2gTsrpq-0",
       "channel": "GingerHacker",
@@ -322,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=yOzvlO3Ow7M",
       "published_at": "2026-12-24T16:57:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/yOzvlO3Ow7M/hqdefault.jpg"
-    },
-    {
-      "video_id": "6Wxq2WVEZdc",
-      "channel": "Critical_Thinking",
-      "title": "AI killed our passion for hacking? Of course not",
-      "link": "https://www.youtube.com/watch?v=6Wxq2WVEZdc",
-      "published_at": "2026-12-24T16:15:21+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6Wxq2WVEZdc/hqdefault.jpg"
     }
   ]
 }
