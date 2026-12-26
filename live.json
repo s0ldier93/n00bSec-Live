@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:57:20Z",
+  "updated": "2026-12-26T12:07:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "6OciJ8VjJuM",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 22 - Indirect Prompt Injection - Booby-Trapped Invite",
+      "link": "https://www.youtube.com/watch?v=6OciJ8VjJuM",
+      "published_at": "2026-12-26T12:00:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6OciJ8VjJuM/hqdefault.jpg"
+    },
     {
       "video_id": "7A9YfXIbpU4",
       "channel": "mbcrump",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=zC9p07Ac3g8",
       "published_at": "2026-12-24T13:06:34+00:00",
       "thumbnail": "https://i.ytimg.com/vi/zC9p07Ac3g8/hqdefault.jpg"
-    },
-    {
-      "video_id": "z1vLbHW_s9w",
-      "channel": "GingerHacker",
-      "title": "Breaking Into Cybersecurity? Start Networking Locally #shorts",
-      "link": "https://www.youtube.com/watch?v=z1vLbHW_s9w",
-      "published_at": "2026-12-24T12:56:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/z1vLbHW_s9w/hqdefault.jpg"
     }
   ]
 }
