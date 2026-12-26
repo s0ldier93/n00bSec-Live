@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26T17:16:34Z",
+  "updated": "2026-12-26T18:16:34Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "CtcA9Kjd3p4",
+      "channel": "GingerHacker",
+      "title": "Data Exfiltration Tracking: Why Incident Response Needs a Better Way #shorts",
+      "link": "https://www.youtube.com/watch?v=CtcA9Kjd3p4",
+      "published_at": "2026-12-26T18:02:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/CtcA9Kjd3p4/hqdefault.jpg"
+    },
     {
       "video_id": "CKuAnrnFWfc",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=eLpJ3i7UNjU",
       "published_at": "2026-12-24T18:00:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/eLpJ3i7UNjU/hqdefault.jpg"
-    },
-    {
-      "video_id": "1GZ0KZIJU7I",
-      "channel": "GingerHacker",
-      "title": "Users aren't the problem | Bryson Bort",
-      "link": "https://www.youtube.com/watch?v=1GZ0KZIJU7I",
-      "published_at": "2026-12-24T17:10:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1GZ0KZIJU7I/hqdefault.jpg"
     }
   ]
 }
