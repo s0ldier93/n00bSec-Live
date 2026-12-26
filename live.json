@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T07:27:20Z",
+  "updated": "2026-12-26T07:37:19Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "TheShyHat",
       "title": "CHRISTMAS HACKING SPECIAL LIVE! Advent of Cyber Finale & Puzzle Gaming",
       "link": "https://twitch.tv/TheShyHat",
-      "viewers": 22
+      "viewers": 18
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 7
     }
   ],
-  "viewers_total": 30,
+  "viewers_total": 26,
   "videos": [
     {
       "video_id": "7A9YfXIbpU4",
