@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-26T02:07:19Z",
+  "updated": "2026-12-26T02:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "OS Upgrade, Hangout, and Testing Stream| Cybersecurity,Rants,&Gaming on Linux|12-25-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 28
+      "viewers": 34
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "eAaOMEdBrTE",
+      "channel": "mbcrump",
+      "title": "PS5 14.42 Jailbreak: Failed Once, Then Worked",
+      "link": "https://www.youtube.com/watch?v=eAaOMEdBrTE",
+      "published_at": "2026-12-26T02:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/eAaOMEdBrTE/hqdefault.jpg"
+    },
     {
       "video_id": "C-0idR_kCfo",
       "channel": "HackerMentor",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=IhnpESiNcds",
       "published_at": "2026-12-24T12:35:00+00:00",
       "thumbnail": "https://i.ytimg.com/vi/IhnpESiNcds/hqdefault.jpg"
-    },
-    {
-      "video_id": "1jow8-sXc4g",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 20 - Nmap - Casing the Joint",
-      "link": "https://www.youtube.com/watch?v=1jow8-sXc4g",
-      "published_at": "2026-12-24T12:00:12+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1jow8-sXc4g/hqdefault.jpg"
     }
   ]
 }
