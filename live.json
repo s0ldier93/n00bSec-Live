@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T01:07:20Z",
+  "updated": "2026-12-27T02:16:44Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,10 +7,25 @@
       "title": "Laboratorio de hacking | PHP2Shell",
       "link": "https://twitch.tv/c04tl",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=6pkQh1Tsf1k",
+      "viewers": 4
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "6pkQh1Tsf1k",
+      "channel": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=6pkQh1Tsf1k",
+      "published_at": "2026-12-27T02:04:47+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6pkQh1Tsf1k/hqdefault.jpg"
+    },
     {
       "video_id": "BFC7mDLKhDQ",
       "channel": "HackerMentor",
@@ -322,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=2PBlji8LEHE",
       "published_at": "2026-12-24T21:03:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/2PBlji8LEHE/hqdefault.jpg"
-    },
-    {
-      "video_id": "3uTNV6em2nc",
-      "channel": "mbcrump",
-      "title": "Kraken Jailbreak with AniketosHEN (PS5 14.00-14.10)",
-      "link": "https://www.youtube.com/watch?v=3uTNV6em2nc",
-      "published_at": "2026-12-24T20:48:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/3uTNV6em2nc/hqdefault.jpg"
     }
   ]
 }
