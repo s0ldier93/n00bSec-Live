@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-27T19:27:20Z",
+  "updated": "2026-12-27T19:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hackin Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 37
+      "viewers": 43
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hackin Shiz",
       "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
-      "viewers": 20
+      "viewers": 17
     }
   ],
-  "viewers_total": 57,
+  "viewers_total": 60,
   "videos": [
     {
       "video_id": "NUVj_ZexBnc",
