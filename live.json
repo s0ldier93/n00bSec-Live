@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T18:57:21Z",
+  "updated": "2026-12-27T19:07:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 14
+      "viewers": 18
     },
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "pebl3",
       "title": "Hackin Shiz",
       "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
-      "viewers": 25
+      "viewers": 23
     }
   ],
-  "viewers_total": 73,
+  "viewers_total": 75,
   "videos": [
     {
       "video_id": "NUVj_ZexBnc",
