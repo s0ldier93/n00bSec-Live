@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T08:27:20Z",
+  "updated": "2026-12-27T08:37:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "WSdur-YV5dY",
+      "channel": "ElPinguinoDeMario",
+      "title": "Aprende a Analizar un Correo Electr\u00f3nico y saber si lleva Malware",
+      "link": "https://www.youtube.com/watch?v=WSdur-YV5dY",
+      "published_at": "2026-12-27T08:23:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WSdur-YV5dY/hqdefault.jpg"
+    },
     {
       "video_id": "fVD52x55qhk",
       "channel": "mbcrump",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=CKYE_DEe2FY",
       "published_at": "2026-12-24T22:02:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CKYE_DEe2FY/hqdefault.jpg"
-    },
-    {
-      "video_id": "0pxjLCGifs4",
-      "channel": "SecurityWeekly",
-      "title": "AI SBOMs - What's Inside Your AI? - Helen Oakley - PSW #958",
-      "link": "https://www.youtube.com/watch?v=0pxjLCGifs4",
-      "published_at": "2026-12-24T22:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0pxjLCGifs4/hqdefault.jpg"
     }
   ]
 }
