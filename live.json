@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-27T09:17:20Z",
+  "updated": "2026-12-27T12:06:25Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "TL68W-dU6I4",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 23 - AWS Security - IAM Home Alone",
+      "link": "https://www.youtube.com/watch?v=TL68W-dU6I4",
+      "published_at": "2026-12-27T12:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TL68W-dU6I4/hqdefault.jpg"
+    },
     {
       "video_id": "WSdur-YV5dY",
       "channel": "ElPinguinoDeMario",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=OLDPkPrcSyw",
       "published_at": "2026-12-24T23:00:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/OLDPkPrcSyw/hqdefault.jpg"
-    },
-    {
-      "video_id": "CKYE_DEe2FY",
-      "channel": "pebl3",
-      "title": "Two men took a car from a driveway in about a minute, and the key never left the house.",
-      "link": "https://www.youtube.com/watch?v=CKYE_DEe2FY",
-      "published_at": "2026-12-24T22:02:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CKYE_DEe2FY/hqdefault.jpg"
     }
   ]
 }
