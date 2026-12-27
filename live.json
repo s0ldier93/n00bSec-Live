@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-27T14:47:20Z",
+  "updated": "2026-12-27T14:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "alors ces f\u00eates ? ici on network et on ia",
       "link": "https://twitch.tv/topklean",
-      "viewers": 55
+      "viewers": 59
     }
   ],
-  "viewers_total": 55,
+  "viewers_total": 59,
   "videos": [
     {
       "video_id": "FO93qUvAick",
