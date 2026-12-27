@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T16:17:20Z",
+  "updated": "2026-12-27T16:27:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Petit live entre les f\u00eates | State of Mind #6",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 4
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 64
     }
   ],
-  "viewers_total": 68,
+  "viewers_total": 72,
   "videos": [
     {
       "video_id": "FO93qUvAick",
