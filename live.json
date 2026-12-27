@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-27T02:37:19Z",
+  "updated": "2026-12-27T02:47:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 43
+      "viewers": 42
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=6pkQh1Tsf1k",
-      "viewers": 5
+      "viewers": 7
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 49,
   "videos": [
+    {
+      "video_id": "fVD52x55qhk",
+      "channel": "mbcrump",
+      "title": "PS5 14.42 Jailbreak Guide: KStuff-NG 1.06, Offline Setup & Homebrew",
+      "link": "https://www.youtube.com/watch?v=fVD52x55qhk",
+      "published_at": "2026-12-27T02:29:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/fVD52x55qhk/hqdefault.jpg"
+    },
     {
       "video_id": "6pkQh1Tsf1k",
       "channel": "BlaiseBits",
@@ -329,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=0pxjLCGifs4",
       "published_at": "2026-12-24T22:00:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0pxjLCGifs4/hqdefault.jpg"
-    },
-    {
-      "video_id": "2PBlji8LEHE",
-      "channel": "CyberWarriorStudios",
-      "title": "Work's Done. Family Time. Merry Christmas Eve! \ud83c\udf84 #Shorts",
-      "link": "https://www.youtube.com/watch?v=2PBlji8LEHE",
-      "published_at": "2026-12-24T21:03:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2PBlji8LEHE/hqdefault.jpg"
     }
   ]
 }
