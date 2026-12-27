@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-27T05:36:45Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 35
-    }
-  ],
-  "viewers_total": 35,
+  "updated": "2026-12-27T05:37:20Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "fVD52x55qhk",
