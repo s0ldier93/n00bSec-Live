@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-27T17:06:58Z",
+  "updated": "2026-12-27T17:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Petit live entre les f\u00eates | State of Mind #6",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 8
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "pebl3",
       "title": "Hackin Shiz | !discord !youtube",
       "link": "https://twitch.tv/pebl3",
-      "viewers": 5
+      "viewers": 13
     },
     {
       "platform": "youtube",
       "name": "pebl3",
       "title": "Hackin Shiz",
       "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
-      "viewers": 12
+      "viewers": 14
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 50,
   "videos": [
     {
       "video_id": "_6-fVQfX7tQ",
@@ -40,6 +40,22 @@
       "link": "https://www.youtube.com/watch?v=0OAlkkKOiZ0",
       "published_at": "2026-12-27T17:00:24+00:00",
       "thumbnail": "https://i.ytimg.com/vi/0OAlkkKOiZ0/hqdefault.jpg"
+    },
+    {
+      "video_id": "hj_5jEs26Ic",
+      "channel": "HaxrByte",
+      "title": "Stuck on Hack The Box? Why You Shouldn't Give Up",
+      "link": "https://www.youtube.com/watch?v=hj_5jEs26Ic",
+      "published_at": "2026-12-27T17:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hj_5jEs26Ic/hqdefault.jpg"
+    },
+    {
+      "video_id": "Ip2Lpltz1kI",
+      "channel": "pebl3",
+      "title": "Hackin Shiz",
+      "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
+      "published_at": "2026-12-27T16:59:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ip2Lpltz1kI/hqdefault.jpg"
     },
     {
       "video_id": "FO93qUvAick",
@@ -328,22 +344,6 @@
       "link": "https://www.youtube.com/watch?v=gIqC7g0CVXc",
       "published_at": "2026-12-25T12:58:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/gIqC7g0CVXc/hqdefault.jpg"
-    },
-    {
-      "video_id": "SznU-zoln7Y",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 21 - Privilege Escalation - Top of the Stairs",
-      "link": "https://www.youtube.com/watch?v=SznU-zoln7Y",
-      "published_at": "2026-12-25T12:00:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SznU-zoln7Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "vklVHMT_S5M",
-      "channel": "mbcrump",
-      "title": "Merry Christmas! PS5 14.42 Jailbreak has ARRIVED!",
-      "link": "https://www.youtube.com/watch?v=vklVHMT_S5M",
-      "published_at": "2026-12-25T05:40:52+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vklVHMT_S5M/hqdefault.jpg"
     }
   ]
 }
