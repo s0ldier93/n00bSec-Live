@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-27T13:47:20Z",
+  "updated": "2026-12-27T13:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "alors ces f\u00eates ? ici on network et on ia",
       "link": "https://twitch.tv/topklean",
-      "viewers": 50
+      "viewers": 48
     }
   ],
-  "viewers_total": 50,
+  "viewers_total": 48,
   "videos": [
+    {
+      "video_id": "FO93qUvAick",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Career: How to Keep Up With Constant Change #shorts",
+      "link": "https://www.youtube.com/watch?v=FO93qUvAick",
+      "published_at": "2026-12-27T13:54:28+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FO93qUvAick/hqdefault.jpg"
+    },
     {
       "video_id": "TL68W-dU6I4",
       "channel": "TheShyHat",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=6Nwk8YIMBn4",
       "published_at": "2026-12-24T23:31:33+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6Nwk8YIMBn4/hqdefault.jpg"
-    },
-    {
-      "video_id": "OLDPkPrcSyw",
-      "channel": "SecurityWeekly",
-      "title": "AI Automation Is Outpacing Organizational Control",
-      "link": "https://www.youtube.com/watch?v=OLDPkPrcSyw",
-      "published_at": "2026-12-24T23:00:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/OLDPkPrcSyw/hqdefault.jpg"
     }
   ]
 }
