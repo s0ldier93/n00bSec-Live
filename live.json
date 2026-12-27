@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-27T16:27:20Z",
+  "updated": "2026-12-27T16:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Petit live entre les f\u00eates | State of Mind #6",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 8
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "alors ces f\u00eates ? ici on network et on ia",
       "link": "https://twitch.tv/topklean",
-      "viewers": 64
+      "viewers": 60
     }
   ],
-  "viewers_total": 72,
+  "viewers_total": 64,
   "videos": [
     {
       "video_id": "FO93qUvAick",
