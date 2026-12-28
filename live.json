@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:57:20Z",
+  "updated": "2026-12-28T15:07:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 16
+      "viewers": 21
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 23,
   "videos": [
+    {
+      "video_id": "2qX9-rYiJj4",
+      "channel": "SecurityWeekly",
+      "title": "Your DLP Can't Stop This AI Agent",
+      "link": "https://www.youtube.com/watch?v=2qX9-rYiJj4",
+      "published_at": "2026-12-28T15:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2qX9-rYiJj4/hqdefault.jpg"
+    },
     {
       "video_id": "nyqaPjdLOTk",
       "channel": "GingerHacker",
@@ -329,14 +337,6 @@
       "link": "https://www.youtube.com/watch?v=fE0G_OiaDM0",
       "published_at": "2026-12-25T23:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fE0G_OiaDM0/hqdefault.jpg"
-    },
-    {
-      "video_id": "IiTj5LIHv04",
-      "channel": "SecurityWeekly",
-      "title": "Your Encrypted Data May Already Be Stolen",
-      "link": "https://www.youtube.com/watch?v=IiTj5LIHv04",
-      "published_at": "2026-12-25T23:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/IiTj5LIHv04/hqdefault.jpg"
     }
   ]
 }
