@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-28T14:47:20Z",
+  "updated": "2026-12-28T14:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 20
+      "viewers": 16
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 18,
   "videos": [
     {
       "video_id": "nyqaPjdLOTk",
