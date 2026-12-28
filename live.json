@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-28T23:17:21Z",
+  "updated": "2026-12-28T23:27:20Z",
   "streams": [
     {
       "platform": "twitch",
-      "name": "0day_3301",
-      "title": "Hacking & News",
-      "link": "https://twitch.tv/0day_3301",
-      "viewers": 14
-    },
-    {
-      "platform": "twitch",
       "name": "goproslowyo",
-      "title": "hacksmarter labs and other stuff | ty: @blaisebits",
+      "title": "hacksmarter labs and other stuff | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 0
+      "viewers": 18
     },
     {
       "platform": "twitch",
@@ -30,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 22,
   "videos": [
     {
       "video_id": "UHyrpt7J3NI",
