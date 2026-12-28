@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-28T02:37:20Z",
+  "updated": "2026-12-28T02:47:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 12
+      "viewers": 10
     },
     {
       "platform": "twitch",
       "name": "c04tl",
       "title": "Laboratorio de hacking | PHP2Shell",
       "link": "https://twitch.tv/c04tl",
-      "viewers": 1
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 14
+      "viewers": 18
     },
     {
       "platform": "twitch",
@@ -34,7 +34,7 @@
       "name": "hack_smarter",
       "title": "Sunday Night Hacking!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 10
+      "viewers": 11
     },
     {
       "platform": "twitch",
@@ -48,17 +48,17 @@
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Sunday Night Hacking!",
       "link": "https://www.youtube.com/watch?v=DYfjULC7jRM",
-      "viewers": 26
+      "viewers": 33
     }
   ],
-  "viewers_total": 87,
+  "viewers_total": 101,
   "videos": [
     {
       "video_id": "DYfjULC7jRM",
