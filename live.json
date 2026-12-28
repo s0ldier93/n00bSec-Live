@@ -1,33 +1,33 @@
 {
-  "updated": "2026-12-28T04:07:20Z",
+  "updated": "2026-12-28T04:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 25
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 17
+      "viewers": 13
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 20
+      "viewers": 23
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Sunday Night Hacking!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 15
+      "viewers": 10
     },
     {
       "platform": "twitch",
@@ -48,10 +48,10 @@
       "name": "hack_smarter",
       "title": "Sunday Night Hacking!",
       "link": "https://www.youtube.com/watch?v=DYfjULC7jRM",
-      "viewers": 48
+      "viewers": 60
     }
   ],
-  "viewers_total": 134,
+  "viewers_total": 138,
   "videos": [
     {
       "video_id": "hjWuwAw7T-Y",
