@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-28T16:07:22Z",
+  "updated": "2026-12-28T17:06:33Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "-50g3oiU_jI",
+      "channel": "HackerMentor",
+      "title": "\u00bfTu IA puede leer tu correo? El caso de Gemini y la invitaci\u00f3n #shorts",
+      "link": "https://www.youtube.com/watch?v=-50g3oiU_jI",
+      "published_at": "2026-12-28T17:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/-50g3oiU_jI/hqdefault.jpg"
+    },
     {
       "video_id": "sPrJkbbNKzA",
       "channel": "Critical_Thinking",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=eAaOMEdBrTE",
       "published_at": "2026-12-26T02:00:37+00:00",
       "thumbnail": "https://i.ytimg.com/vi/eAaOMEdBrTE/hqdefault.jpg"
-    },
-    {
-      "video_id": "C-0idR_kCfo",
-      "channel": "HackerMentor",
-      "title": "Nunca pegues esto en tu computadora: as\u00ed enga\u00f1aron a una IA #shorts",
-      "link": "https://www.youtube.com/watch?v=C-0idR_kCfo",
-      "published_at": "2026-12-25T23:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/C-0idR_kCfo/hqdefault.jpg"
     }
   ]
 }
