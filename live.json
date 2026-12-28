@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T14:17:21Z",
+  "updated": "2026-12-28T14:27:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,17 +13,17 @@
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 10
+      "viewers": 17
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 28's Top Cyber News NOW! - Ep 1316",
       "link": "https://www.youtube.com/watch?v=BQ28xMG5CI8",
-      "viewers": 157
+      "viewers": 151
     }
   ],
-  "viewers_total": 171,
+  "viewers_total": 172,
   "videos": [
     {
       "video_id": "nyqaPjdLOTk",
