@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:07:19Z",
+  "updated": "2026-12-28T02:16:42Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,10 +27,17 @@
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 3
+    },
+    {
+      "platform": "youtube",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
+      "viewers": 1
     }
   ],
-  "viewers_total": 46,
+  "viewers_total": 48,
   "videos": [
     {
       "video_id": "0vk-ywAEgyM",
