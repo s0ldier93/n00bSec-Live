@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T23:47:20Z",
+  "updated": "2026-12-28T23:57:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 20
+      "viewers": 21
     },
     {
       "platform": "twitch",
@@ -20,7 +20,7 @@
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=pw8fJJOwVCw",
-      "viewers": 2
+      "viewers": 1
     }
   ],
   "viewers_total": 28,
