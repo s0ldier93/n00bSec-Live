@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-28T15:57:20Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "irasakai",
-      "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
-      "link": "https://twitch.tv/irasakai",
-      "viewers": 1
-    }
-  ],
-  "viewers_total": 1,
+  "updated": "2026-12-28T16:07:22Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "sPrJkbbNKzA",
+      "channel": "Critical_Thinking",
+      "title": "This was worse than 2023 vibe coded stuff",
+      "link": "https://www.youtube.com/watch?v=sPrJkbbNKzA",
+      "published_at": "2026-12-28T16:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sPrJkbbNKzA/hqdefault.jpg"
+    },
     {
       "video_id": "2qX9-rYiJj4",
       "channel": "SecurityWeekly",
@@ -322,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=C-0idR_kCfo",
       "published_at": "2026-12-25T23:00:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/C-0idR_kCfo/hqdefault.jpg"
-    },
-    {
-      "video_id": "fE0G_OiaDM0",
-      "channel": "mbcrump",
-      "title": "AniketosHEN Changes Your PS5 Home Screen",
-      "link": "https://www.youtube.com/watch?v=fE0G_OiaDM0",
-      "published_at": "2026-12-25T23:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fE0G_OiaDM0/hqdefault.jpg"
     }
   ]
 }
