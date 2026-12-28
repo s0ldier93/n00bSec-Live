@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:07:21Z",
+  "updated": "2026-12-28T10:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -18,6 +18,14 @@
       "link": "https://www.youtube.com/watch?v=flb35kpuNWA",
       "published_at": "2026-12-28T10:00:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/flb35kpuNWA/hqdefault.jpg"
+    },
+    {
+      "video_id": "qoq_L9joisM",
+      "channel": "SecurityWeekly",
+      "title": "End-of-Year Wrapup: 2026 was the longest year in the history of cybersecurity - ESW #491",
+      "link": "https://www.youtube.com/watch?v=qoq_L9joisM",
+      "published_at": "2026-12-28T10:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qoq_L9joisM/hqdefault.jpg"
     },
     {
       "video_id": "hjWuwAw7T-Y",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=MfKoD1RtHBc",
       "published_at": "2026-12-25T18:04:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/MfKoD1RtHBc/hqdefault.jpg"
-    },
-    {
-      "video_id": "1ZYOXfNyHj8",
-      "channel": "GingerHacker",
-      "title": "The cyber shortage is one rung up | Amanda Kollmorgan",
-      "link": "https://www.youtube.com/watch?v=1ZYOXfNyHj8",
-      "published_at": "2026-12-25T17:10:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1ZYOXfNyHj8/hqdefault.jpg"
     }
   ]
 }
