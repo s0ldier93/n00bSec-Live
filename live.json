@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-28T09:17:20Z",
+  "updated": "2026-12-28T10:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 5
+      "viewers": 6
     }
   ],
-  "viewers_total": 5,
+  "viewers_total": 6,
   "videos": [
+    {
+      "video_id": "flb35kpuNWA",
+      "channel": "jarnobaselier",
+      "title": "Human Attack vs Artex - Side-by-Side in AiSOC",
+      "link": "https://www.youtube.com/watch?v=flb35kpuNWA",
+      "published_at": "2026-12-28T10:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/flb35kpuNWA/hqdefault.jpg"
+    },
     {
       "video_id": "hjWuwAw7T-Y",
       "channel": "GingerHacker",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=1ZYOXfNyHj8",
       "published_at": "2026-12-25T17:10:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1ZYOXfNyHj8/hqdefault.jpg"
-    },
-    {
-      "video_id": "SYJjO2_gvGc",
-      "channel": "OALabsLive",
-      "title": "Cyber Violations For Thee But Not For Me",
-      "link": "https://www.youtube.com/watch?v=SYJjO2_gvGc",
-      "published_at": "2026-12-25T17:00:24+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/SYJjO2_gvGc/hqdefault.jpg"
     }
   ]
 }
