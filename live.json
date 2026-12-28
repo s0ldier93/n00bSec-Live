@@ -1,15 +1,29 @@
 {
-  "updated": "2026-12-28T00:47:20Z",
+  "updated": "2026-12-28T00:57:20Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "chiefgyk3d",
+      "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
+      "link": "https://twitch.tv/chiefgyk3d",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 22
+      "viewers": 24
+    },
+    {
+      "platform": "twitch",
+      "name": "irasakai",
+      "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
+      "link": "https://twitch.tv/irasakai",
+      "viewers": 1
     }
   ],
-  "viewers_total": 22,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "0vk-ywAEgyM",
