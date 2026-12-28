@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-28T17:56:26Z",
+  "updated": "2026-12-28T18:16:36Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "9l9jTsjAnWc",
+      "channel": "GingerHacker",
+      "title": "From Taking Apart Consoles to Discovering Cybersecurity #shorts",
+      "link": "https://www.youtube.com/watch?v=9l9jTsjAnWc",
+      "published_at": "2026-12-28T17:54:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/9l9jTsjAnWc/hqdefault.jpg"
+    },
     {
       "video_id": "VShPYu3RlI4",
       "channel": "JohnHammond010",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=subydKP82Y8",
       "published_at": "2026-12-26T17:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/subydKP82Y8/hqdefault.jpg"
-    },
-    {
-      "video_id": "NZjnoO8-8BY",
-      "channel": "OALabsLive",
-      "title": "Agentic Offensive Frameworks - Can Incident Response Keep Up With AI Agents?",
-      "link": "https://www.youtube.com/watch?v=NZjnoO8-8BY",
-      "published_at": "2026-12-26T17:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NZjnoO8-8BY/hqdefault.jpg"
     }
   ]
 }
