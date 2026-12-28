@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:17:20Z",
+  "updated": "2026-12-28T02:26:44Z",
   "streams": [
     {
       "platform": "twitch",
@@ -27,25 +27,47 @@
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 25
+      "viewers": 20
+    },
+    {
+      "platform": "twitch",
+      "name": "hack_smarter",
+      "title": "Sunday Night Hacking!",
+      "link": "https://twitch.tv/hack_smarter",
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 2
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
-      "viewers": 1
+      "viewers": 4
+    },
+    {
+      "platform": "youtube",
+      "name": "hack_smarter",
+      "title": "Sunday Night Hacking!",
+      "link": "https://www.youtube.com/watch?v=DYfjULC7jRM",
+      "viewers": 11
     }
   ],
-  "viewers_total": 48,
+  "viewers_total": 57,
   "videos": [
+    {
+      "video_id": "mqIo7C1nR9U",
+      "channel": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
+      "published_at": "2026-12-28T02:10:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mqIo7C1nR9U/hqdefault.jpg"
+    },
     {
       "video_id": "0vk-ywAEgyM",
       "channel": "HackerMentor",
@@ -357,14 +379,6 @@
       "link": "https://www.youtube.com/watch?v=tsJ0xzlImCw",
       "published_at": "2026-12-25T16:54:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tsJ0xzlImCw/hqdefault.jpg"
-    },
-    {
-      "video_id": "uX2XWZUaATg",
-      "channel": "Critical_Thinking",
-      "title": "Getting banned like this almost sounds like a compliment",
-      "link": "https://www.youtube.com/watch?v=uX2XWZUaATg",
-      "published_at": "2026-12-25T16:15:20+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/uX2XWZUaATg/hqdefault.jpg"
     }
   ]
 }
