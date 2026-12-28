@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-28T17:26:52Z",
+  "updated": "2026-12-28T17:36:27Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "AkamuQ0TRQ0",
+      "channel": "CyberWarriorStudios",
+      "title": "I Built a SIEM Onboarding Kit: SOW In, Project Docs Out",
+      "link": "https://www.youtube.com/watch?v=AkamuQ0TRQ0",
+      "published_at": "2026-12-28T17:32:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AkamuQ0TRQ0/hqdefault.jpg"
+    },
     {
       "video_id": "fhDTqq-djgk",
       "channel": "GingerHacker",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=dxCjlC9c4t4",
       "published_at": "2026-12-26T15:00:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dxCjlC9c4t4/hqdefault.jpg"
-    },
-    {
-      "video_id": "Wi2gTsrpq-0",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Networking: Build Your Brand and Stand Out #shorts",
-      "link": "https://www.youtube.com/watch?v=Wi2gTsrpq-0",
-      "published_at": "2026-12-26T13:57:31+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Wi2gTsrpq-0/hqdefault.jpg"
     }
   ]
 }
