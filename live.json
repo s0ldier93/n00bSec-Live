@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-28T04:27:20Z",
+  "updated": "2026-12-28T04:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 24
+      "viewers": 30
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 14
+      "viewers": 15
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 22
+      "viewers": 19
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
-      "viewers": 7
+      "viewers": 8
     }
   ],
-  "viewers_total": 69,
+  "viewers_total": 75,
   "videos": [
     {
       "video_id": "hjWuwAw7T-Y",
