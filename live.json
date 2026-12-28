@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:57:20Z",
+  "updated": "2026-12-28T22:06:49Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,9 +7,16 @@
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
       "viewers": 13
+    },
+    {
+      "platform": "youtube",
+      "name": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=pw8fJJOwVCw",
+      "viewers": 1
     }
   ],
-  "viewers_total": 13,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "9l9jTsjAnWc",
