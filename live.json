@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-28T10:47:20Z",
+  "updated": "2026-12-28T11:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 1,
   "videos": [
+    {
+      "video_id": "G-cqcSRn1xQ",
+      "channel": "DCCyberSec",
+      "title": "The Truth About AI Security: What You Need To Know Now",
+      "link": "https://www.youtube.com/watch?v=G-cqcSRn1xQ",
+      "published_at": "2026-12-28T11:00:14+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G-cqcSRn1xQ/hqdefault.jpg"
+    },
     {
       "video_id": "flb35kpuNWA",
       "channel": "jarnobaselier",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=DtQjJ7SvOrg",
       "published_at": "2026-12-25T19:54:59+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DtQjJ7SvOrg/hqdefault.jpg"
-    },
-    {
-      "video_id": "MfKoD1RtHBc",
-      "channel": "GingerHacker",
-      "title": "IT Career Paths: Skip Help Desk and Build Your Niche #shorts",
-      "link": "https://www.youtube.com/watch?v=MfKoD1RtHBc",
-      "published_at": "2026-12-25T18:04:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/MfKoD1RtHBc/hqdefault.jpg"
     }
   ]
 }
