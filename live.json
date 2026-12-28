@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-28T17:36:27Z",
+  "updated": "2026-12-28T17:56:26Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "VShPYu3RlI4",
+      "channel": "JohnHammond010",
+      "title": "Stripe Turned C2",
+      "link": "https://www.youtube.com/watch?v=VShPYu3RlI4",
+      "published_at": "2026-12-28T17:40:30+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VShPYu3RlI4/hqdefault.jpg"
+    },
     {
       "video_id": "AkamuQ0TRQ0",
       "channel": "CyberWarriorStudios",
@@ -314,14 +322,6 @@
       "link": "https://www.youtube.com/watch?v=NZjnoO8-8BY",
       "published_at": "2026-12-26T17:00:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NZjnoO8-8BY/hqdefault.jpg"
-    },
-    {
-      "video_id": "dxCjlC9c4t4",
-      "channel": "TheGoodHackerTV",
-      "title": "Instala Kali Linux en menos de 5 minutos",
-      "link": "https://www.youtube.com/watch?v=dxCjlC9c4t4",
-      "published_at": "2026-12-26T15:00:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dxCjlC9c4t4/hqdefault.jpg"
     }
   ]
 }
