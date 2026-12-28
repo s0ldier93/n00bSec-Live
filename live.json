@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-28T06:27:20Z",
+  "updated": "2026-12-28T06:37:20Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hacksmarter labs and other stuff | ty: @blaisebits",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 22
-    },
     {
       "platform": "twitch",
       "name": "irasakai",
@@ -16,7 +9,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 24,
+  "viewers_total": 2,
   "videos": [
     {
       "video_id": "hjWuwAw7T-Y",
