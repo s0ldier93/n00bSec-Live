@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-28T22:17:20Z",
+  "updated": "2026-12-28T22:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 15
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
-      "viewers": 2
+      "viewers": 3
     },
     {
       "platform": "youtube",
       "name": "ProfitzTV",
       "title": "FOREVER! | NA | Normal",
       "link": "https://www.youtube.com/watch?v=pw8fJJOwVCw",
-      "viewers": 1
+      "viewers": 2
     }
   ],
-  "viewers_total": 18,
+  "viewers_total": 19,
   "videos": [
     {
       "video_id": "9l9jTsjAnWc",
