@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T02:16:42Z",
+  "updated": "2026-12-28T02:17:20Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "BlaiseBits",
+      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
+      "link": "https://twitch.tv/BlaiseBits",
+      "viewers": 2
+    },
     {
       "platform": "twitch",
       "name": "c04tl",
@@ -13,7 +20,7 @@
       "name": "chiefgyk3d",
       "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 17
+      "viewers": 15
     },
     {
       "platform": "twitch",
