@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T04:17:20Z",
+  "updated": "2026-12-28T04:26:46Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,14 +20,7 @@
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 23
-    },
-    {
-      "platform": "twitch",
-      "name": "hack_smarter",
-      "title": "Sunday Night Hacking!",
-      "link": "https://twitch.tv/hack_smarter",
-      "viewers": 10
+      "viewers": 22
     },
     {
       "platform": "twitch",
@@ -42,16 +35,9 @@
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
       "viewers": 7
-    },
-    {
-      "platform": "youtube",
-      "name": "hack_smarter",
-      "title": "Sunday Night Hacking!",
-      "link": "https://www.youtube.com/watch?v=DYfjULC7jRM",
-      "viewers": 60
     }
   ],
-  "viewers_total": 138,
+  "viewers_total": 67,
   "videos": [
     {
       "video_id": "hjWuwAw7T-Y",
