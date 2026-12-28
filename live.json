@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:47:20Z",
+  "updated": "2026-12-28T01:57:19Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,14 +13,14 @@
       "name": "chiefgyk3d",
       "title": "my new website to troll | Fallout 4| Cybersecurity,Rants,&Gaming on Linux|12-27-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 24
+      "viewers": 18
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 26
+      "viewers": 27
     },
     {
       "platform": "twitch",
@@ -30,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 49,
   "videos": [
     {
       "video_id": "0vk-ywAEgyM",
