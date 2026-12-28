@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-28T11:57:20Z",
+  "updated": "2026-12-28T12:07:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 3
+      "viewers": 1
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 1,
   "videos": [
+    {
+      "video_id": "3wnEYJK6A-c",
+      "channel": "TheShyHat",
+      "title": "TryHackMe Advent of Cyber 2026 - Day 24 - Event Recap - Merry Christmas Ya Filthy Animal",
+      "link": "https://www.youtube.com/watch?v=3wnEYJK6A-c",
+      "published_at": "2026-12-28T12:00:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3wnEYJK6A-c/hqdefault.jpg"
+    },
     {
       "video_id": "KropiB8y5wc",
       "channel": "Khaos_Farbauti",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=lXdzf8Em1Tk",
       "published_at": "2026-12-25T22:00:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/lXdzf8Em1Tk/hqdefault.jpg"
-    },
-    {
-      "video_id": "fNjPgVHOYys",
-      "channel": "mbcrump",
-      "title": "PS5 14.42: What Actually Works?",
-      "link": "https://www.youtube.com/watch?v=fNjPgVHOYys",
-      "published_at": "2026-12-25T21:00:08+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fNjPgVHOYys/hqdefault.jpg"
     }
   ]
 }
