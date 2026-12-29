@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T13:06:55Z",
+  "updated": "2026-12-29T13:17:20Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 29's Top Cyber News NOW! - Ep 1317",
       "link": "https://www.youtube.com/watch?v=i6JoRrPn8a8",
-      "viewers": 116
+      "viewers": 190
     }
   ],
-  "viewers_total": 116,
+  "viewers_total": 190,
   "videos": [
+    {
+      "video_id": "Aza7PDFIh8Y",
+      "channel": "hadzah_fr",
+      "title": "EscapeTwo - Hack The Box (Write-up FR) : Grey box + Lateral Movement + ESC4 to ESC1",
+      "link": "https://www.youtube.com/watch?v=Aza7PDFIh8Y",
+      "published_at": "2026-12-29T13:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Aza7PDFIh8Y/hqdefault.jpg"
+    },
     {
       "video_id": "vskZNiV_J_U",
       "channel": "SecurityWeekly",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=CtcA9Kjd3p4",
       "published_at": "2026-12-26T18:02:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CtcA9Kjd3p4/hqdefault.jpg"
-    },
-    {
-      "video_id": "CKuAnrnFWfc",
-      "channel": "GingerHacker",
-      "title": "How to become a seasoned cyber pro | Evan Kirstein",
-      "link": "https://www.youtube.com/watch?v=CKuAnrnFWfc",
-      "published_at": "2026-12-26T17:10:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CKuAnrnFWfc/hqdefault.jpg"
     }
   ]
 }
