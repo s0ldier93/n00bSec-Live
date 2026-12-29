@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-29T17:06:25Z",
+  "updated": "2026-12-29T17:26:25Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "dQq_peRA7L4",
+      "channel": "GingerHacker",
+      "title": "Use the walkthrough. Then do it alone | Andrew Crotty",
+      "link": "https://www.youtube.com/watch?v=dQq_peRA7L4",
+      "published_at": "2026-12-29T17:10:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dQq_peRA7L4/hqdefault.jpg"
+    },
     {
       "video_id": "sVwrpFuAi7Q",
       "channel": "HaxrByte",
@@ -315,14 +323,6 @@
       "link": "https://www.youtube.com/watch?v=hj_5jEs26Ic",
       "published_at": "2026-12-27T17:00:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hj_5jEs26Ic/hqdefault.jpg"
-    },
-    {
-      "video_id": "Ip2Lpltz1kI",
-      "channel": "pebl3",
-      "title": "Hackin Shiz",
-      "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
-      "published_at": "2026-12-27T16:59:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ip2Lpltz1kI/hqdefault.jpg"
     }
   ]
 }
