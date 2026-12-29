@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-29T18:17:22Z",
+  "updated": "2026-12-29T18:27:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 31
+      "viewers": 35
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 1
+      "viewers": 10
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 45,
   "videos": [
     {
       "video_id": "IgLB7GKZf0Q",
