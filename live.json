@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:47:19Z",
+  "updated": "2026-12-29T00:56:45Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @0day_3301",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 23
+      "viewers": 27
     },
     {
       "platform": "twitch",
@@ -21,16 +21,9 @@
       "title": "FOREVER! | NA | Normal",
       "link": "https://twitch.tv/ProfitzTV",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "ProfitzTV",
-      "title": "FOREVER! | NA | Normal",
-      "link": "https://www.youtube.com/watch?v=pw8fJJOwVCw",
-      "viewers": 2
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 54,
   "videos": [
     {
       "video_id": "1cycMAezFOA",
