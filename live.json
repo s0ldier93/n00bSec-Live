@@ -1,16 +1,31 @@
 {
-  "updated": "2026-12-29T18:07:20Z",
+  "updated": "2026-12-29T18:17:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 35
+      "viewers": 31
+    },
+    {
+      "platform": "twitch",
+      "name": "overgrowncarrot1",
+      "title": "Hack Smarter Not Harder",
+      "link": "https://twitch.tv/overgrowncarrot1",
+      "viewers": 1
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "IgLB7GKZf0Q",
+      "channel": "GingerHacker",
+      "title": "From Taking Apart Consoles to a Career in Cybersecurity #shorts",
+      "link": "https://www.youtube.com/watch?v=IgLB7GKZf0Q",
+      "published_at": "2026-12-29T17:58:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/IgLB7GKZf0Q/hqdefault.jpg"
+    },
     {
       "video_id": "Jw5u1Fybkyw",
       "channel": "HackerMentor",
@@ -323,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=rrx9bRETfb8",
       "published_at": "2026-12-27T17:10:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rrx9bRETfb8/hqdefault.jpg"
-    },
-    {
-      "video_id": "_6-fVQfX7tQ",
-      "channel": "Cyber_Insecurity",
-      "title": "100 emails. 250,000 people. No crisis room.",
-      "link": "https://www.youtube.com/watch?v=_6-fVQfX7tQ",
-      "published_at": "2026-12-27T17:01:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/_6-fVQfX7tQ/hqdefault.jpg"
     }
   ]
 }
