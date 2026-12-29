@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:07:21Z",
+  "updated": "2026-12-29T16:27:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 3,
   "videos": [
+    {
+      "video_id": "6qQPtSuS7w0",
+      "channel": "Critical_Thinking",
+      "title": "Neat trick to make humans and LLM see different texts",
+      "link": "https://www.youtube.com/watch?v=6qQPtSuS7w0",
+      "published_at": "2026-12-29T16:15:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6qQPtSuS7w0/hqdefault.jpg"
+    },
     {
       "video_id": "dqvabOMTS7k",
       "channel": "LuNiZz",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=TL68W-dU6I4",
       "published_at": "2026-12-27T12:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/TL68W-dU6I4/hqdefault.jpg"
-    },
-    {
-      "video_id": "WSdur-YV5dY",
-      "channel": "ElPinguinoDeMario",
-      "title": "Aprende a Analizar un Correo Electr\u00f3nico y saber si lleva Malware",
-      "link": "https://www.youtube.com/watch?v=WSdur-YV5dY",
-      "published_at": "2026-12-27T08:23:50+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/WSdur-YV5dY/hqdefault.jpg"
     }
   ]
 }
