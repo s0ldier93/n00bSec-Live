@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T18:47:21Z",
+  "updated": "2026-12-29T18:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 40
+      "viewers": 38
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 14
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 52,
   "videos": [
     {
       "video_id": "IgLB7GKZf0Q",
