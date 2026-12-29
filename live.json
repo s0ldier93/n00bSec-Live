@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-29T22:27:20Z",
+  "updated": "2026-12-29T22:56:24Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "tgMu3f_IKOs",
+      "channel": "HackerMentor",
+      "title": "OSINT desde cero: qu\u00e9 informaci\u00f3n tuya ya est\u00e1 en internet",
+      "link": "https://www.youtube.com/watch?v=tgMu3f_IKOs",
+      "published_at": "2026-12-29T22:52:22+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tgMu3f_IKOs/hqdefault.jpg"
+    },
+    {
+      "video_id": "q7iGxASi19g",
+      "channel": "SecurityWeekly",
+      "title": "Who's Responsible When AI Shuts Down?",
+      "link": "https://www.youtube.com/watch?v=q7iGxASi19g",
+      "published_at": "2026-12-29T22:45:23+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/q7iGxASi19g/hqdefault.jpg"
+    },
     {
       "video_id": "qYKVsZ7O9YA",
       "channel": "SecurityWeekly",
@@ -307,22 +323,6 @@
       "link": "https://www.youtube.com/watch?v=hjWuwAw7T-Y",
       "published_at": "2026-12-28T03:21:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/hjWuwAw7T-Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "DYfjULC7jRM",
-      "channel": "hack_smarter",
-      "title": "Sunday Night Hacking!",
-      "link": "https://www.youtube.com/watch?v=DYfjULC7jRM",
-      "published_at": "2026-12-28T02:23:47+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DYfjULC7jRM/hqdefault.jpg"
-    },
-    {
-      "video_id": "mqIo7C1nR9U",
-      "channel": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
-      "published_at": "2026-12-28T02:10:39+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mqIo7C1nR9U/hqdefault.jpg"
     }
   ]
 }
