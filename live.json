@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T20:47:21Z",
+  "updated": "2026-12-29T20:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18 | ty: @whistleface",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 56
+      "viewers": 55
     }
   ],
-  "viewers_total": 56,
+  "viewers_total": 55,
   "videos": [
     {
       "video_id": "Q6wOfgX0eGg",
@@ -97,8 +97,7 @@
       "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
       "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
       "published_at": "2026-12-29T15:48:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg"
     },
     {
       "video_id": "l78Zo8VxTm8",
