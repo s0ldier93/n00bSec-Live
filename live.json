@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T20:37:20Z",
+  "updated": "2026-12-29T20:47:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18 | ty: @whistleface",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 61
+      "viewers": 56
     }
   ],
-  "viewers_total": 61,
+  "viewers_total": 56,
   "videos": [
+    {
+      "video_id": "Q6wOfgX0eGg",
+      "channel": "TheGoodHackerTV",
+      "title": "Kali Linux en Windows con 1 comando (sin m\u00e1quina virtual)",
+      "link": "https://www.youtube.com/watch?v=Q6wOfgX0eGg",
+      "published_at": "2026-12-29T20:39:10+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Q6wOfgX0eGg/hqdefault.jpg"
+    },
     {
       "video_id": "QqMKLgCH6LA",
       "channel": "thecybermentor",
@@ -89,7 +97,8 @@
       "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
       "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
       "published_at": "2026-12-29T15:48:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg",
+      "upcoming": true
     },
     {
       "video_id": "l78Zo8VxTm8",
@@ -322,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=Lstxzflee7E",
       "published_at": "2026-12-27T22:03:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Lstxzflee7E/hqdefault.jpg"
-    },
-    {
-      "video_id": "NUVj_ZexBnc",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Career: Why I Still Love the Work After Hours #shorts",
-      "link": "https://www.youtube.com/watch?v=NUVj_ZexBnc",
-      "published_at": "2026-12-27T18:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/NUVj_ZexBnc/hqdefault.jpg"
     }
   ]
 }
