@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T01:27:19Z",
+  "updated": "2026-12-29T01:37:19Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "New Yubikeys and Raspberry Pi 2350's to make our own?| Cybersecurity,Rants,&Gaming on Linux|12-28-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 38
+      "viewers": 30
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 27
     }
   ],
-  "viewers_total": 65,
+  "viewers_total": 57,
   "videos": [
     {
       "video_id": "1cycMAezFOA",
