@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T22:07:21Z",
+  "updated": "2026-12-29T22:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18 | ty: @djzendaddy @whistleface",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 56
+      "viewers": 52
     }
   ],
-  "viewers_total": 56,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "qYKVsZ7O9YA",
+      "channel": "SecurityWeekly",
+      "title": "The attack of the 50 Ft. Agentic AI, Brent Midwood, Ozymandias, and the end of 2026 - SWN #646",
+      "link": "https://www.youtube.com/watch?v=qYKVsZ7O9YA",
+      "published_at": "2026-12-29T22:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/qYKVsZ7O9YA/hqdefault.jpg"
+    },
     {
       "video_id": "c7BUK0yKy94",
       "channel": "HackerMentor",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=mqIo7C1nR9U",
       "published_at": "2026-12-28T02:10:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mqIo7C1nR9U/hqdefault.jpg"
-    },
-    {
-      "video_id": "0vk-ywAEgyM",
-      "channel": "HackerMentor",
-      "title": "\u00bfLa IA te quitar\u00e1 el trabajo en ciberseguridad? Lo que dice ISC2 #shorts",
-      "link": "https://www.youtube.com/watch?v=0vk-ywAEgyM",
-      "published_at": "2026-12-27T23:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/0vk-ywAEgyM/hqdefault.jpg"
     }
   ]
 }
