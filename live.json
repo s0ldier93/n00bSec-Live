@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T19:07:20Z",
+  "updated": "2026-12-29T19:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproflowyo",
       "title": "Regularly Scheduled Shenanigans #18",
       "link": "https://twitch.tv/goproflowyo",
-      "viewers": 37
+      "viewers": 39
     }
   ],
-  "viewers_total": 37,
+  "viewers_total": 39,
   "videos": [
+    {
+      "video_id": "QqMKLgCH6LA",
+      "channel": "thecybermentor",
+      "title": "Ask a CISO: The Principle of Least Privilege",
+      "link": "https://www.youtube.com/watch?v=QqMKLgCH6LA",
+      "published_at": "2026-12-29T19:08:49+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/QqMKLgCH6LA/hqdefault.jpg"
+    },
     {
       "video_id": "IgLB7GKZf0Q",
       "channel": "GingerHacker",
@@ -323,14 +331,6 @@
       "link": "https://www.youtube.com/watch?v=NUVj_ZexBnc",
       "published_at": "2026-12-27T18:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/NUVj_ZexBnc/hqdefault.jpg"
-    },
-    {
-      "video_id": "rrx9bRETfb8",
-      "channel": "GingerHacker",
-      "title": "He told me I had zero points | Sean Tufts",
-      "link": "https://www.youtube.com/watch?v=rrx9bRETfb8",
-      "published_at": "2026-12-27T17:10:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rrx9bRETfb8/hqdefault.jpg"
     }
   ]
 }
