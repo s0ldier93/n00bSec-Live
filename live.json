@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T10:07:20Z",
+  "updated": "2026-12-29T10:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "0day_3301",
       "title": "Hacking & News",
       "link": "https://twitch.tv/0day_3301",
-      "viewers": 6
+      "viewers": 4
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "vskZNiV_J_U",
+      "channel": "SecurityWeekly",
+      "title": "Interviews from the OWASP AppSec Global USA Conference 2026 - Scott Clinton, Anusha Va... - ASW #415",
+      "link": "https://www.youtube.com/watch?v=vskZNiV_J_U",
+      "published_at": "2026-12-29T10:00:18+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vskZNiV_J_U/hqdefault.jpg"
+    },
     {
       "video_id": "1cycMAezFOA",
       "channel": "HackerMentor",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=CKuAnrnFWfc",
       "published_at": "2026-12-26T17:10:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/CKuAnrnFWfc/hqdefault.jpg"
-    },
-    {
-      "video_id": "yyNe1Y0C93w",
-      "channel": "Infosec WIzard",
-      "title": "Make AI Explain Its Plan First",
-      "link": "https://www.youtube.com/watch?v=yyNe1Y0C93w",
-      "published_at": "2026-12-26T17:03:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/yyNe1Y0C93w/hqdefault.jpg"
     }
   ]
 }
