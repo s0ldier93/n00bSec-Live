@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-29T16:57:20Z",
+  "updated": "2026-12-29T17:06:25Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "sVwrpFuAi7Q",
+      "channel": "HaxrByte",
+      "title": "What Hack The Box Doesn't Teach You About Pentesting",
+      "link": "https://www.youtube.com/watch?v=sVwrpFuAi7Q",
+      "published_at": "2026-12-29T17:00:27+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sVwrpFuAi7Q/hqdefault.jpg"
+    },
+    {
+      "video_id": "T_hrasLcD5c",
+      "channel": "OALabsLive",
+      "title": "AI Reverse Engineering Harness Debate",
+      "link": "https://www.youtube.com/watch?v=T_hrasLcD5c",
+      "published_at": "2026-12-29T17:00:01+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/T_hrasLcD5c/hqdefault.jpg"
+    },
     {
       "video_id": "6qQPtSuS7w0",
       "channel": "Critical_Thinking",
@@ -307,22 +323,6 @@
       "link": "https://www.youtube.com/watch?v=Ip2Lpltz1kI",
       "published_at": "2026-12-27T16:59:16+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Ip2Lpltz1kI/hqdefault.jpg"
-    },
-    {
-      "video_id": "FO93qUvAick",
-      "channel": "GingerHacker",
-      "title": "Cybersecurity Career: How to Keep Up With Constant Change #shorts",
-      "link": "https://www.youtube.com/watch?v=FO93qUvAick",
-      "published_at": "2026-12-27T13:54:28+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FO93qUvAick/hqdefault.jpg"
-    },
-    {
-      "video_id": "TL68W-dU6I4",
-      "channel": "TheShyHat",
-      "title": "TryHackMe Advent of Cyber 2026 - Day 23 - AWS Security - IAM Home Alone",
-      "link": "https://www.youtube.com/watch?v=TL68W-dU6I4",
-      "published_at": "2026-12-27T12:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TL68W-dU6I4/hqdefault.jpg"
     }
   ]
 }
