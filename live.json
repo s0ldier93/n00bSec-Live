@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-29T14:07:21Z",
+  "updated": "2026-12-29T14:17:21Z",
   "streams": [
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 29's Top Cyber News NOW! - Ep 1317",
       "link": "https://www.youtube.com/watch?v=i6JoRrPn8a8",
-      "viewers": 187
+      "viewers": 167
     }
   ],
-  "viewers_total": 187,
+  "viewers_total": 167,
   "videos": [
+    {
+      "video_id": "xEqEORpOeyo",
+      "channel": "ElPinguinoDeMario",
+      "title": "As\u00ed Filtran Informaci\u00f3n en un Ciberataque con IA Ahora Mismo",
+      "link": "https://www.youtube.com/watch?v=xEqEORpOeyo",
+      "published_at": "2026-12-29T14:10:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xEqEORpOeyo/hqdefault.jpg"
+    },
     {
       "video_id": "Aza7PDFIh8Y",
       "channel": "hadzah_fr",
@@ -322,14 +330,6 @@
       "link": "https://www.youtube.com/watch?v=cxHadnssRmc",
       "published_at": "2026-12-26T22:02:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/cxHadnssRmc/hqdefault.jpg"
-    },
-    {
-      "video_id": "CtcA9Kjd3p4",
-      "channel": "GingerHacker",
-      "title": "Data Exfiltration Tracking: Why Incident Response Needs a Better Way #shorts",
-      "link": "https://www.youtube.com/watch?v=CtcA9Kjd3p4",
-      "published_at": "2026-12-26T18:02:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/CtcA9Kjd3p4/hqdefault.jpg"
     }
   ]
 }
