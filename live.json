@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T17:07:21Z",
+  "updated": "2026-12-30T17:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 43
+      "viewers": 51
     },
     {
       "platform": "youtube",
@@ -16,8 +16,24 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 44,
+  "viewers_total": 52,
   "videos": [
+    {
+      "video_id": "H2z2oVX_BF0",
+      "channel": "OALabsLive",
+      "title": "Your Job Interview Is Hacking You",
+      "link": "https://www.youtube.com/watch?v=H2z2oVX_BF0",
+      "published_at": "2026-12-30T17:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/H2z2oVX_BF0/hqdefault.jpg"
+    },
+    {
+      "video_id": "xS9MrrSqeZk",
+      "channel": "HackerMentor",
+      "title": "EchoLeak: el correo que robaba datos sin que lo abrieras #shorts",
+      "link": "https://www.youtube.com/watch?v=xS9MrrSqeZk",
+      "published_at": "2026-12-30T17:00:04+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xS9MrrSqeZk/hqdefault.jpg"
+    },
     {
       "video_id": "3WCnwlTFhHs",
       "channel": "Critical_Thinking",
@@ -323,22 +339,6 @@
       "link": "https://www.youtube.com/watch?v=fhDTqq-djgk",
       "published_at": "2026-12-28T17:10:17+00:00",
       "thumbnail": "https://i.ytimg.com/vi/fhDTqq-djgk/hqdefault.jpg"
-    },
-    {
-      "video_id": "TXLlh92Ua6k",
-      "channel": "CyberWarriorStudios",
-      "title": "Stop Saving Your Resolutions for Jan 1st: Start NOW \u23f0 #Shorts",
-      "link": "https://www.youtube.com/watch?v=TXLlh92Ua6k",
-      "published_at": "2026-12-28T17:06:42+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TXLlh92Ua6k/hqdefault.jpg"
-    },
-    {
-      "video_id": "1B3ZIHmd5Rk",
-      "channel": "OALabsLive",
-      "title": "Why Every AI Discussion Needs a Date",
-      "link": "https://www.youtube.com/watch?v=1B3ZIHmd5Rk",
-      "published_at": "2026-12-28T17:00:36+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1B3ZIHmd5Rk/hqdefault.jpg"
     }
   ]
 }
