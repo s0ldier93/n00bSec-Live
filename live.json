@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30T22:17:21Z",
+  "updated": "2026-12-30T22:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 247
+      "viewers": 303
     },
     {
       "platform": "twitch",
       "name": "BySepa",
       "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
       "link": "https://twitch.tv/BySepa",
-      "viewers": 8
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 25
+      "viewers": 26
     },
     {
       "platform": "youtube",
@@ -37,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 282,
+  "viewers_total": 338,
   "videos": [
     {
       "video_id": "Kc4OmPrd_zc",
