@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-30T18:27:21Z",
+  "updated": "2026-12-30T18:37:21Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "team_whoami",
-      "title": "Buffer Overflow Ltrace y Pwn",
-      "link": "https://twitch.tv/team_whoami",
-      "viewers": 2
-    },
     {
       "platform": "youtube",
       "name": "censoredHacker",
@@ -20,10 +13,10 @@
       "name": "IC_null",
       "title": "Clair obscur: expedition 33 is blind accessible now",
       "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
-      "viewers": 5
+      "viewers": 4
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 6,
   "videos": [
     {
       "video_id": "dVRq_GLSER0",
