@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T15:57:20Z",
+  "updated": "2026-12-30T16:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 74
+      "viewers": 73
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 75,
+  "viewers_total": 74,
   "videos": [
+    {
+      "video_id": "3WCnwlTFhHs",
+      "channel": "Critical_Thinking",
+      "title": "Steal a 600 char token instantly",
+      "link": "https://www.youtube.com/watch?v=3WCnwlTFhHs",
+      "published_at": "2026-12-30T16:15:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/3WCnwlTFhHs/hqdefault.jpg"
+    },
     {
       "video_id": "mFFa6M65Y3Y",
       "channel": "IC_null",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=DUwA7YficgU",
       "published_at": "2026-12-28T17:00:29+00:00",
       "thumbnail": "https://i.ytimg.com/vi/DUwA7YficgU/hqdefault.jpg"
-    },
-    {
-      "video_id": "-50g3oiU_jI",
-      "channel": "HackerMentor",
-      "title": "\u00bfTu IA puede leer tu correo? El caso de Gemini y la invitaci\u00f3n #shorts",
-      "link": "https://www.youtube.com/watch?v=-50g3oiU_jI",
-      "published_at": "2026-12-28T17:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-50g3oiU_jI/hqdefault.jpg"
     }
   ]
 }
