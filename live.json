@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30T07:27:21Z",
+  "updated": "2026-12-30T07:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 5
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 37
+      "viewers": 34
     },
     {
       "platform": "twitch",
@@ -23,8 +23,16 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 47,
+  "viewers_total": 45,
   "videos": [
+    {
+      "video_id": "k1e12LwaAEM",
+      "channel": "hack_smarter",
+      "title": "City Council // Active Directory Hacking",
+      "link": "https://www.youtube.com/watch?v=k1e12LwaAEM",
+      "published_at": "2026-12-30T06:53:02+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/k1e12LwaAEM/hqdefault.jpg"
+    },
     {
       "video_id": "6hdJZ7ciBPw",
       "channel": "hack_smarter",
@@ -337,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=KropiB8y5wc",
       "published_at": "2026-12-28T11:07:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/KropiB8y5wc/hqdefault.jpg"
-    },
-    {
-      "video_id": "G-cqcSRn1xQ",
-      "channel": "DCCyberSec",
-      "title": "The Truth About AI Security: What You Need To Know Now",
-      "link": "https://www.youtube.com/watch?v=G-cqcSRn1xQ",
-      "published_at": "2026-12-28T11:00:14+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/G-cqcSRn1xQ/hqdefault.jpg"
     }
   ]
 }
