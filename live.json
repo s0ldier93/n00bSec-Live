@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T20:56:51Z",
+  "updated": "2026-12-30T21:07:21Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "bashbunni",
+      "title": "cozy + chaotic overwatch gaming",
+      "link": "https://twitch.tv/bashbunni",
+      "viewers": 146
+    },
     {
       "platform": "youtube",
       "name": "censoredHacker",
@@ -9,7 +16,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 148,
   "videos": [
     {
       "video_id": "Ah8hIdPwmag",
