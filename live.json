@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T08:07:21Z",
+  "updated": "2026-12-30T08:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 20
+      "viewers": 19
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 8
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 27,
   "videos": [
     {
       "video_id": "k1e12LwaAEM",
