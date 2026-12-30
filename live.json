@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T18:17:21Z",
+  "updated": "2026-12-30T18:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "team_whoami",
       "title": "Buffer Overflow Ltrace y Pwn",
       "link": "https://twitch.tv/team_whoami",
-      "viewers": 4
+      "viewers": 2
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 5
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 9,
   "videos": [
     {
       "video_id": "dVRq_GLSER0",
