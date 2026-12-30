@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-30T17:47:21Z",
+  "updated": "2026-12-30T17:57:21Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "team_whoami",
+      "title": "Buffer Overflow Ltrace y Pwn",
+      "link": "https://twitch.tv/team_whoami",
+      "viewers": 3
+    },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 52
+      "viewers": 60
     },
     {
       "platform": "youtube",
@@ -16,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 54,
+  "viewers_total": 65,
   "videos": [
     {
       "video_id": "VHXhajqEItU",
