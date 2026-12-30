@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-30T15:07:21Z",
+  "updated": "2026-12-30T15:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 68
+      "viewers": 63
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
       "title": "Good Morning, Hack!",
       "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
-      "viewers": 4
+      "viewers": 3
     }
   ],
-  "viewers_total": 72,
+  "viewers_total": 66,
   "videos": [
+    {
+      "video_id": "KkhfaDmUpA8",
+      "channel": "SecurityWeekly",
+      "title": "Are Pure-Play Security Companies Dying?",
+      "link": "https://www.youtube.com/watch?v=KkhfaDmUpA8",
+      "published_at": "2026-12-30T15:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KkhfaDmUpA8/hqdefault.jpg"
+    },
     {
       "video_id": "wuqVBwGg1Qk",
       "channel": "GingerHacker",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=sPrJkbbNKzA",
       "published_at": "2026-12-28T16:00:09+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sPrJkbbNKzA/hqdefault.jpg"
-    },
-    {
-      "video_id": "2qX9-rYiJj4",
-      "channel": "SecurityWeekly",
-      "title": "Your DLP Can't Stop This AI Agent",
-      "link": "https://www.youtube.com/watch?v=2qX9-rYiJj4",
-      "published_at": "2026-12-28T15:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2qX9-rYiJj4/hqdefault.jpg"
     }
   ]
 }
