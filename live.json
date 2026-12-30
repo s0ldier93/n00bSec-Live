@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-30T10:17:20Z",
+  "updated": "2026-12-30T10:26:24Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "KTAyQYKT-Do",
+      "channel": "SecurityWeekly",
+      "title": "Security Money: The Index Hits a New Record as We Wrap-up 2026 - BSW #480",
+      "link": "https://www.youtube.com/watch?v=KTAyQYKT-Do",
+      "published_at": "2026-12-30T10:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KTAyQYKT-Do/hqdefault.jpg"
+    },
     {
       "video_id": "k1e12LwaAEM",
       "channel": "hack_smarter",
@@ -315,14 +323,6 @@
       "link": "https://www.youtube.com/watch?v=3wnEYJK6A-c",
       "published_at": "2026-12-28T12:00:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3wnEYJK6A-c/hqdefault.jpg"
-    },
-    {
-      "video_id": "KropiB8y5wc",
-      "channel": "Khaos_Farbauti",
-      "title": "L'ACCIDENT DE TAXI | State of Mind #6",
-      "link": "https://www.youtube.com/watch?v=KropiB8y5wc",
-      "published_at": "2026-12-28T11:07:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KropiB8y5wc/hqdefault.jpg"
     }
   ]
 }
