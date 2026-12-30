@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-30T01:07:20Z",
+  "updated": "2026-12-30T01:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 4
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 5
+      "viewers": 7
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 12,
   "videos": [
+    {
+      "video_id": "TRRzKaCclnE",
+      "channel": "Cyber_Insecurity",
+      "title": "The breaches have nothing to do with AI",
+      "link": "https://www.youtube.com/watch?v=TRRzKaCclnE",
+      "published_at": "2026-12-30T01:01:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/TRRzKaCclnE/hqdefault.jpg"
+    },
     {
       "video_id": "HAHEXta2RzI",
       "channel": "HackerMentor",
@@ -330,14 +338,6 @@
       "link": "https://www.youtube.com/watch?v=flb35kpuNWA",
       "published_at": "2026-12-28T10:00:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/flb35kpuNWA/hqdefault.jpg"
-    },
-    {
-      "video_id": "qoq_L9joisM",
-      "channel": "SecurityWeekly",
-      "title": "End-of-Year Wrapup: 2026 was the longest year in the history of cybersecurity - ESW #491",
-      "link": "https://www.youtube.com/watch?v=qoq_L9joisM",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qoq_L9joisM/hqdefault.jpg"
     }
   ]
 }
