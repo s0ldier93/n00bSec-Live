@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-30T17:57:21Z",
+  "updated": "2026-12-30T18:06:59Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "team_whoami",
       "title": "Buffer Overflow Ltrace y Pwn",
       "link": "https://twitch.tv/team_whoami",
-      "viewers": 3
-    },
-    {
-      "platform": "twitch",
-      "name": "topklean",
-      "title": "edge/studio en ia. en // je regarde firewall et nas",
-      "link": "https://twitch.tv/topklean",
-      "viewers": 60
+      "viewers": 4
     },
     {
       "platform": "youtube",
@@ -21,10 +14,25 @@
       "title": "Japan Walk tour | Jazz music",
       "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
       "viewers": 2
+    },
+    {
+      "platform": "youtube",
+      "name": "IC_null",
+      "title": "Clair obscur: expedition 33 is blind accessible now",
+      "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
+      "viewers": 3
     }
   ],
-  "viewers_total": 65,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "dVRq_GLSER0",
+      "channel": "GingerHacker",
+      "title": "Overcome Imposter Syndrome: Find Your Niche and Thrive #shorts",
+      "link": "https://www.youtube.com/watch?v=dVRq_GLSER0",
+      "published_at": "2026-12-30T18:01:43+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/dVRq_GLSER0/hqdefault.jpg"
+    },
     {
       "video_id": "VHXhajqEItU",
       "channel": "GingerHacker",
@@ -71,8 +79,7 @@
       "title": "Clair obscur: expedition 33 is blind accessible now",
       "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
       "published_at": "2026-12-30T15:22:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mFFa6M65Y3Y/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/mFFa6M65Y3Y/hqdefault.jpg"
     },
     {
       "video_id": "KkhfaDmUpA8",
@@ -338,14 +345,6 @@
       "link": "https://www.youtube.com/watch?v=VShPYu3RlI4",
       "published_at": "2026-12-28T17:40:30+00:00",
       "thumbnail": "https://i.ytimg.com/vi/VShPYu3RlI4/hqdefault.jpg"
-    },
-    {
-      "video_id": "AkamuQ0TRQ0",
-      "channel": "CyberWarriorStudios",
-      "title": "I Built a SIEM Onboarding Kit: SOW In, Project Docs Out",
-      "link": "https://www.youtube.com/watch?v=AkamuQ0TRQ0",
-      "published_at": "2026-12-28T17:32:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/AkamuQ0TRQ0/hqdefault.jpg"
     }
   ]
 }
