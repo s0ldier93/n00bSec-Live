@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-30T03:27:21Z",
+  "updated": "2026-12-30T03:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 1
+      "viewers": 2
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 16
+      "viewers": 14
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 4
+      "viewers": 6
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://www.youtube.com/watch?v=6hdJZ7ciBPw",
-      "viewers": 45
+      "viewers": 48
     }
   ],
-  "viewers_total": 66,
+  "viewers_total": 70,
   "videos": [
     {
       "video_id": "6hdJZ7ciBPw",
