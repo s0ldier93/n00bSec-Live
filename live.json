@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30T05:07:20Z",
+  "updated": "2026-12-30T05:17:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 1
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 4
+      "viewers": 7
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 24
+      "viewers": 22
     },
     {
       "platform": "twitch",
@@ -34,10 +34,10 @@
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://www.youtube.com/watch?v=6hdJZ7ciBPw",
-      "viewers": 60
+      "viewers": 44
     }
   ],
-  "viewers_total": 96,
+  "viewers_total": 80,
   "videos": [
     {
       "video_id": "6hdJZ7ciBPw",
