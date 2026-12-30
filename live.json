@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-30T08:17:21Z",
+  "updated": "2026-12-30T08:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 19
+      "viewers": 18
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 8
+      "viewers": 7
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 25,
   "videos": [
     {
       "video_id": "k1e12LwaAEM",
