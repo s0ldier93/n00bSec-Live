@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T13:47:20Z",
+  "updated": "2026-12-30T13:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 59
+      "viewers": 62
     },
     {
       "platform": "youtube",
@@ -20,10 +20,10 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 30's Top Cyber News NOW! - Ep 1318",
       "link": "https://www.youtube.com/watch?v=Y9WE0CZ-UDM",
-      "viewers": 223
+      "viewers": 237
     }
   ],
-  "viewers_total": 284,
+  "viewers_total": 301,
   "videos": [
     {
       "video_id": "tFhmEs7sadU",
