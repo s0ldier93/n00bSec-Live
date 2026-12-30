@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:27:20Z",
+  "updated": "2026-12-30T16:37:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -25,6 +25,14 @@
       "link": "https://www.youtube.com/watch?v=3WCnwlTFhHs",
       "published_at": "2026-12-30T16:15:06+00:00",
       "thumbnail": "https://i.ytimg.com/vi/3WCnwlTFhHs/hqdefault.jpg"
+    },
+    {
+      "video_id": "zKJKsCb9IW4",
+      "channel": "CyberWarriorStudios",
+      "title": "Only 10% Motivation? Give It 100% Anyway \ud83d\udd25 #Shorts",
+      "link": "https://www.youtube.com/watch?v=zKJKsCb9IW4",
+      "published_at": "2026-12-30T16:08:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/zKJKsCb9IW4/hqdefault.jpg"
     },
     {
       "video_id": "mFFa6M65Y3Y",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=1B3ZIHmd5Rk",
       "published_at": "2026-12-28T17:00:36+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1B3ZIHmd5Rk/hqdefault.jpg"
-    },
-    {
-      "video_id": "DUwA7YficgU",
-      "channel": "gerald_auger_simplycyber",
-      "title": "What If the Evidence Contradicts the Case? | DFIR Interview (5/5)",
-      "link": "https://www.youtube.com/watch?v=DUwA7YficgU",
-      "published_at": "2026-12-28T17:00:29+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/DUwA7YficgU/hqdefault.jpg"
     }
   ]
 }
