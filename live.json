@@ -1,26 +1,19 @@
 {
-  "updated": "2026-12-30T23:46:48Z",
+  "updated": "2026-12-30T23:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 244
+      "viewers": 237
     },
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 5
-    },
-    {
-      "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 20
+      "viewers": 19
     },
     {
       "platform": "youtube",
@@ -37,7 +30,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 272,
+  "viewers_total": 259,
   "videos": [
     {
       "video_id": "KxrIXGhEsFU",
