@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T01:57:20Z",
+  "updated": "2026-12-30T02:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "het_tanis",
       "title": "Talking about 2027 ProLUG. Teaching Linux and security topics.",
       "link": "https://twitch.tv/het_tanis",
-      "viewers": 10
+      "viewers": 21
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 3
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 28,
   "videos": [
     {
       "video_id": "TRRzKaCclnE",
