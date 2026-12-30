@@ -1,19 +1,33 @@
 {
-  "updated": "2026-12-30T21:57:22Z",
+  "updated": "2026-12-30T22:06:52Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 277
+      "viewers": 323
+    },
+    {
+      "platform": "twitch",
+      "name": "BySepa",
+      "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
+      "link": "https://twitch.tv/BySepa",
+      "viewers": 3
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 24
+      "viewers": 25
+    },
+    {
+      "platform": "youtube",
+      "name": "BySepa",
+      "title": "Charla de fin de a\u00f1o y resumen!",
+      "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
+      "viewers": 1
     },
     {
       "platform": "youtube",
@@ -23,7 +37,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 302,
+  "viewers_total": 353,
   "videos": [
     {
       "video_id": "Kc4OmPrd_zc",
@@ -296,8 +310,7 @@
       "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
       "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
       "published_at": "2026-12-29T15:48:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg",
-      "upcoming": true
+      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg"
     },
     {
       "video_id": "l78Zo8VxTm8",
