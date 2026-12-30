@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T14:47:20Z",
+  "updated": "2026-12-30T14:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 73
+      "viewers": 71
     },
     {
       "platform": "youtube",
@@ -16,7 +16,7 @@
       "viewers": 4
     }
   ],
-  "viewers_total": 77,
+  "viewers_total": 75,
   "videos": [
     {
       "video_id": "wuqVBwGg1Qk",
