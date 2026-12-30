@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:07:20Z",
+  "updated": "2026-12-30T19:17:21Z",
   "streams": [
     {
       "platform": "youtube",
@@ -18,6 +18,15 @@
   ],
   "viewers_total": 8,
   "videos": [
+    {
+      "video_id": "rAUgGvhKGNI",
+      "channel": "CyberWarriorStudios",
+      "title": "Full-Time or Consulting in Cybersecurity? Pros and Cons: Amber Wheeler | Security Happy Hour",
+      "link": "https://www.youtube.com/watch?v=rAUgGvhKGNI",
+      "published_at": "2026-12-30T18:58:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/rAUgGvhKGNI/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "dVRq_GLSER0",
       "channel": "GingerHacker",
@@ -330,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=9l9jTsjAnWc",
       "published_at": "2026-12-28T17:54:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/9l9jTsjAnWc/hqdefault.jpg"
-    },
-    {
-      "video_id": "VShPYu3RlI4",
-      "channel": "JohnHammond010",
-      "title": "Stripe Turned C2",
-      "link": "https://www.youtube.com/watch?v=VShPYu3RlI4",
-      "published_at": "2026-12-28T17:40:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VShPYu3RlI4/hqdefault.jpg"
     }
   ]
 }
