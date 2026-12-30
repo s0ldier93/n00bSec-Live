@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-30T01:27:21Z",
+  "updated": "2026-12-30T01:47:20Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "het_tanis",
+      "title": "Talking about 2027 ProLUG. Teaching Linux and security topics.",
+      "link": "https://twitch.tv/het_tanis",
+      "viewers": 5
+    },
     {
       "platform": "twitch",
       "name": "irasakai",
@@ -13,7 +20,7 @@
       "name": "overgrowncarrot1",
       "title": "Hack Smarter Not Harder",
       "link": "https://twitch.tv/overgrowncarrot1",
-      "viewers": 9
+      "viewers": 4
     }
   ],
   "viewers_total": 13,
