@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30T17:17:21Z",
+  "updated": "2026-12-30T17:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 51
+      "viewers": 55
     },
     {
       "platform": "youtube",
@@ -16,8 +16,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 52,
+  "viewers_total": 56,
   "videos": [
+    {
+      "video_id": "VHXhajqEItU",
+      "channel": "GingerHacker",
+      "title": "Changing careers into cyber is lonely | Derek Welski",
+      "link": "https://www.youtube.com/watch?v=VHXhajqEItU",
+      "published_at": "2026-12-30T17:10:05+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/VHXhajqEItU/hqdefault.jpg"
+    },
     {
       "video_id": "H2z2oVX_BF0",
       "channel": "OALabsLive",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=AkamuQ0TRQ0",
       "published_at": "2026-12-28T17:32:02+00:00",
       "thumbnail": "https://i.ytimg.com/vi/AkamuQ0TRQ0/hqdefault.jpg"
-    },
-    {
-      "video_id": "fhDTqq-djgk",
-      "channel": "GingerHacker",
-      "title": "The most secure system is useless | Janhavi Deshpande",
-      "link": "https://www.youtube.com/watch?v=fhDTqq-djgk",
-      "published_at": "2026-12-28T17:10:17+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/fhDTqq-djgk/hqdefault.jpg"
     }
   ]
 }
