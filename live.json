@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30T09:27:21Z",
+  "updated": "2026-12-30T09:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "Khaos_Farbauti",
       "title": "Live random",
       "link": "https://twitch.tv/Khaos_Farbauti",
-      "viewers": 6
+      "viewers": 4
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 4,
   "videos": [
     {
       "video_id": "k1e12LwaAEM",
