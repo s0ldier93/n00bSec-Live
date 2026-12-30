@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30T02:17:21Z",
+  "updated": "2026-12-30T02:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "het_tanis",
       "title": "Talking about 2027 ProLUG. Teaching Linux and security topics.",
       "link": "https://twitch.tv/het_tanis",
-      "viewers": 15
+      "viewers": 16
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 5
+      "viewers": 4
     }
   ],
   "viewers_total": 20,
