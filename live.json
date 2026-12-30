@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T18:06:59Z",
+  "updated": "2026-12-30T18:17:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -20,10 +20,10 @@
       "name": "IC_null",
       "title": "Clair obscur: expedition 33 is blind accessible now",
       "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
-      "viewers": 3
+      "viewers": 5
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "dVRq_GLSER0",
