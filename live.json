@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-30T15:17:21Z",
+  "updated": "2026-12-30T15:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 63
+      "viewers": 66
     },
     {
       "platform": "youtube",
       "name": "censoredHacker",
-      "title": "Good Morning, Hack!",
+      "title": "Japan Walk tour | Jazz music",
       "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
       "viewers": 3
     }
   ],
-  "viewers_total": 66,
+  "viewers_total": 69,
   "videos": [
+    {
+      "video_id": "mFFa6M65Y3Y",
+      "channel": "IC_null",
+      "title": "Clair obscur: expedition 33 is blind accessible now",
+      "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
+      "published_at": "2026-12-30T15:22:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/mFFa6M65Y3Y/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "KkhfaDmUpA8",
       "channel": "SecurityWeekly",
@@ -330,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=-50g3oiU_jI",
       "published_at": "2026-12-28T17:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/-50g3oiU_jI/hqdefault.jpg"
-    },
-    {
-      "video_id": "sPrJkbbNKzA",
-      "channel": "Critical_Thinking",
-      "title": "This was worse than 2023 vibe coded stuff",
-      "link": "https://www.youtube.com/watch?v=sPrJkbbNKzA",
-      "published_at": "2026-12-28T16:00:09+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sPrJkbbNKzA/hqdefault.jpg"
     }
   ]
 }
