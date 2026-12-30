@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-30T02:57:21Z",
+  "updated": "2026-12-30T03:07:21Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "freshforensics",
+      "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
+      "link": "https://twitch.tv/freshforensics",
+      "viewers": 0
+    },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 6
+      "viewers": 16
     },
     {
       "platform": "twitch",
@@ -20,11 +27,19 @@
       "name": "hack_smarter",
       "title": "Tuesdays are for Hack Smarter!",
       "link": "https://www.youtube.com/watch?v=6hdJZ7ciBPw",
-      "viewers": 32
+      "viewers": 33
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 53,
   "videos": [
+    {
+      "video_id": "6hdJZ7ciBPw",
+      "channel": "hack_smarter",
+      "title": "Tuesdays are for Hack Smarter!",
+      "link": "https://www.youtube.com/watch?v=6hdJZ7ciBPw",
+      "published_at": "2026-12-30T02:45:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6hdJZ7ciBPw/hqdefault.jpg"
+    },
     {
       "video_id": "TRRzKaCclnE",
       "channel": "Cyber_Insecurity",
@@ -337,14 +352,6 @@
       "link": "https://www.youtube.com/watch?v=G-cqcSRn1xQ",
       "published_at": "2026-12-28T11:00:14+00:00",
       "thumbnail": "https://i.ytimg.com/vi/G-cqcSRn1xQ/hqdefault.jpg"
-    },
-    {
-      "video_id": "flb35kpuNWA",
-      "channel": "jarnobaselier",
-      "title": "Human Attack vs Artex - Side-by-Side in AiSOC",
-      "link": "https://www.youtube.com/watch?v=flb35kpuNWA",
-      "published_at": "2026-12-28T10:00:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/flb35kpuNWA/hqdefault.jpg"
     }
   ]
 }
