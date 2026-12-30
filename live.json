@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T19:47:21Z",
+  "updated": "2026-12-30T20:07:22Z",
   "streams": [
     {
       "platform": "youtube",
@@ -13,11 +13,19 @@
       "name": "IC_null",
       "title": "Clair obscur: expedition 33 is blind accessible now",
       "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
-      "viewers": 4
+      "viewers": 2
     }
   ],
-  "viewers_total": 6,
+  "viewers_total": 4,
   "videos": [
+    {
+      "video_id": "Ah8hIdPwmag",
+      "channel": "Cyber_Insecurity",
+      "title": "Anthropic's red team became a paid propaganda arm",
+      "link": "https://www.youtube.com/watch?v=Ah8hIdPwmag",
+      "published_at": "2026-12-30T20:03:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Ah8hIdPwmag/hqdefault.jpg"
+    },
     {
       "video_id": "rAUgGvhKGNI",
       "channel": "CyberWarriorStudios",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=UHyrpt7J3NI",
       "published_at": "2026-12-28T23:00:15+00:00",
       "thumbnail": "https://i.ytimg.com/vi/UHyrpt7J3NI/hqdefault.jpg"
-    },
-    {
-      "video_id": "9l9jTsjAnWc",
-      "channel": "GingerHacker",
-      "title": "From Taking Apart Consoles to Discovering Cybersecurity #shorts",
-      "link": "https://www.youtube.com/watch?v=9l9jTsjAnWc",
-      "published_at": "2026-12-28T17:54:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/9l9jTsjAnWc/hqdefault.jpg"
     }
   ]
 }
