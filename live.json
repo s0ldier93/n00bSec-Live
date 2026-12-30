@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-30T21:07:21Z",
+  "updated": "2026-12-30T21:17:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 146
+      "viewers": 278
+    },
+    {
+      "platform": "twitch",
+      "name": "goproslowyo",
+      "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
+      "link": "https://twitch.tv/goproslowyo",
+      "viewers": 6
     },
     {
       "platform": "youtube",
@@ -16,8 +23,16 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 148,
+  "viewers_total": 286,
   "videos": [
+    {
+      "video_id": "Kc4OmPrd_zc",
+      "channel": "TheGoodHackerTV",
+      "title": "C\u00f3mo hackearon un casino en Las Vegas por una pecera",
+      "link": "https://www.youtube.com/watch?v=Kc4OmPrd_zc",
+      "published_at": "2026-12-30T21:00:07+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Kc4OmPrd_zc/hqdefault.jpg"
+    },
     {
       "video_id": "Ah8hIdPwmag",
       "channel": "Cyber_Insecurity",
@@ -331,14 +346,6 @@
       "link": "https://www.youtube.com/watch?v=1cycMAezFOA",
       "published_at": "2026-12-29T00:02:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/1cycMAezFOA/hqdefault.jpg"
-    },
-    {
-      "video_id": "UHyrpt7J3NI",
-      "channel": "HackerMentor",
-      "title": "Siete en la reuni\u00f3n y solo uno era real",
-      "link": "https://www.youtube.com/watch?v=UHyrpt7J3NI",
-      "published_at": "2026-12-28T23:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/UHyrpt7J3NI/hqdefault.jpg"
     }
   ]
 }
