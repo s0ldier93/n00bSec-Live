@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:37:21Z",
+  "updated": "2026-12-30T06:47:20Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,7 +13,7 @@
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 31
+      "viewers": 33
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 6
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 44,
   "videos": [
     {
       "video_id": "6hdJZ7ciBPw",
