@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T20:17:21Z",
+  "updated": "2026-12-30T20:56:51Z",
   "streams": [
     {
       "platform": "youtube",
@@ -7,16 +7,9 @@
       "title": "Japan Walk tour | Jazz music",
       "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
       "viewers": 2
-    },
-    {
-      "platform": "youtube",
-      "name": "IC_null",
-      "title": "Clair obscur: expedition 33 is blind accessible now",
-      "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
-      "viewers": 1
     }
   ],
-  "viewers_total": 3,
+  "viewers_total": 2,
   "videos": [
     {
       "video_id": "Ah8hIdPwmag",
