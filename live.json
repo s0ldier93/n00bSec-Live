@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30T21:47:20Z",
+  "updated": "2026-12-30T21:57:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 299
+      "viewers": 277
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 15
+      "viewers": 24
     },
     {
       "platform": "youtube",
@@ -23,7 +23,7 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 315,
+  "viewers_total": 302,
   "videos": [
     {
       "video_id": "Kc4OmPrd_zc",
