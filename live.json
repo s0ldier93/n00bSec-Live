@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-30T22:57:20Z",
+  "updated": "2026-12-30T23:06:50Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "bashbunni",
       "title": "cozy + chaotic overwatch gaming",
       "link": "https://twitch.tv/bashbunni",
-      "viewers": 293
+      "viewers": 300
+    },
+    {
+      "platform": "twitch",
+      "name": "BrakeSec",
+      "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
+      "link": "https://twitch.tv/BrakeSec",
+      "viewers": 2
     },
     {
       "platform": "twitch",
@@ -20,14 +27,21 @@
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 24
+      "viewers": 22
+    },
+    {
+      "platform": "youtube",
+      "name": "BrakeSec",
+      "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
+      "link": "https://www.youtube.com/watch?v=jWGlATQNrlw",
+      "viewers": 1
     },
     {
       "platform": "youtube",
       "name": "BySepa",
       "title": "Charla de fin de a\u00f1o y resumen!",
       "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
-      "viewers": 4
+      "viewers": 3
     },
     {
       "platform": "youtube",
@@ -37,8 +51,16 @@
       "viewers": 1
     }
   ],
-  "viewers_total": 331,
+  "viewers_total": 338,
   "videos": [
+    {
+      "video_id": "KxrIXGhEsFU",
+      "channel": "HackerMentor",
+      "title": "Linux casi fue hackeado desde adentro (el caso XZ) #shorts",
+      "link": "https://www.youtube.com/watch?v=KxrIXGhEsFU",
+      "published_at": "2026-12-30T23:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KxrIXGhEsFU/hqdefault.jpg"
+    },
     {
       "video_id": "jWGlATQNrlw",
       "channel": "BrakeSec",
@@ -351,14 +373,6 @@
       "link": "https://www.youtube.com/watch?v=Aza7PDFIh8Y",
       "published_at": "2026-12-29T13:00:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Aza7PDFIh8Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "vskZNiV_J_U",
-      "channel": "SecurityWeekly",
-      "title": "Interviews from the OWASP AppSec Global USA Conference 2026 - Scott Clinton, Anusha Va... - ASW #415",
-      "link": "https://www.youtube.com/watch?v=vskZNiV_J_U",
-      "published_at": "2026-12-29T10:00:18+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/vskZNiV_J_U/hqdefault.jpg"
     }
   ]
 }
