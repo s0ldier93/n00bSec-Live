@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30T06:27:20Z",
+  "updated": "2026-12-30T06:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Techniques So Powerful They Should Be Illegal! \u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 3
+      "viewers": 5
     },
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 32
+      "viewers": 31
     },
     {
       "platform": "twitch",
@@ -23,7 +23,7 @@
       "viewers": 6
     }
   ],
-  "viewers_total": 41,
+  "viewers_total": 42,
   "videos": [
     {
       "video_id": "6hdJZ7ciBPw",
