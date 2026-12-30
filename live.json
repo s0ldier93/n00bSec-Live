@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:37:20Z",
+  "updated": "2026-12-30T07:47:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -10,20 +10,13 @@
     },
     {
       "platform": "twitch",
-      "name": "goproslowyo",
-      "title": "hacksmarter labs and other stuff | ty: @lem_ur_ @lebkattz @hack_smarter",
-      "link": "https://twitch.tv/goproslowyo",
-      "viewers": 34
-    },
-    {
-      "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 5
+      "viewers": 6
     }
   ],
-  "viewers_total": 45,
+  "viewers_total": 12,
   "videos": [
     {
       "video_id": "k1e12LwaAEM",
