@@ -1,19 +1,12 @@
 {
-  "updated": "2026-12-31T00:07:21Z",
+  "updated": "2026-12-31T00:17:21Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "bashbunni",
-      "title": "cozy + chaotic overwatch gaming",
-      "link": "https://twitch.tv/bashbunni",
-      "viewers": 227
-    },
     {
       "platform": "twitch",
       "name": "BrakeSec",
       "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
       "link": "https://twitch.tv/BrakeSec",
-      "viewers": 16
+      "viewers": 14
     },
     {
       "platform": "youtube",
@@ -30,7 +23,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 246,
+  "viewers_total": 17,
   "videos": [
     {
       "video_id": "aZYbnG3zzrA",
