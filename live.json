@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-31T17:37:20Z",
+  "updated": "2026-12-31T17:47:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 68
+      "viewers": 62
     }
   ],
-  "viewers_total": 68,
+  "viewers_total": 62,
   "videos": [
+    {
+      "video_id": "hBdoUz_H6C0",
+      "channel": "HackerMentor",
+      "title": "\u00bfTe puede hackear quien est\u00e1 sentado a tu lado? #shorts",
+      "link": "https://www.youtube.com/watch?v=hBdoUz_H6C0",
+      "published_at": "2026-12-31T17:44:44+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/hBdoUz_H6C0/hqdefault.jpg"
+    },
     {
       "video_id": "vZ279nU6nPA",
       "channel": "GingerHacker",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=Q6wOfgX0eGg",
       "published_at": "2026-12-29T20:39:10+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Q6wOfgX0eGg/hqdefault.jpg"
-    },
-    {
-      "video_id": "QqMKLgCH6LA",
-      "channel": "thecybermentor",
-      "title": "Ask a CISO: The Principle of Least Privilege",
-      "link": "https://www.youtube.com/watch?v=QqMKLgCH6LA",
-      "published_at": "2026-12-29T19:08:49+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/QqMKLgCH6LA/hqdefault.jpg"
     }
   ]
 }
