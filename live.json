@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:37:21Z",
+  "updated": "2026-12-31T14:47:22Z",
   "streams": [
     {
       "platform": "twitch",
@@ -13,11 +13,19 @@
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 31's Top Cyber News NOW! - Ep 1319",
       "link": "https://www.youtube.com/watch?v=eh1uq2FMqB8",
-      "viewers": 171
+      "viewers": 169
     }
   ],
-  "viewers_total": 235,
+  "viewers_total": 233,
   "videos": [
+    {
+      "video_id": "2qrpAV24K8Q",
+      "channel": "CyberWarriorStudios",
+      "title": "New Year's Eve 2026: Watch This Before 2027 #Shorts",
+      "link": "https://www.youtube.com/watch?v=2qrpAV24K8Q",
+      "published_at": "2026-12-31T14:28:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/2qrpAV24K8Q/hqdefault.jpg"
+    },
     {
       "video_id": "G1N89OnR4wc",
       "channel": "GingerHacker",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=dQq_peRA7L4",
       "published_at": "2026-12-29T17:10:04+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dQq_peRA7L4/hqdefault.jpg"
-    },
-    {
-      "video_id": "sVwrpFuAi7Q",
-      "channel": "HaxrByte",
-      "title": "What Hack The Box Doesn't Teach You About Pentesting",
-      "link": "https://www.youtube.com/watch?v=sVwrpFuAi7Q",
-      "published_at": "2026-12-29T17:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sVwrpFuAi7Q/hqdefault.jpg"
     }
   ]
 }
