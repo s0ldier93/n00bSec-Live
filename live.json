@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-31T21:57:20Z",
+  "updated": "2026-12-31T22:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "ChrisTitusTech",
       "title": "\ud83d\udd34 2027 Linux Tier List, Winutil update, and t3os first look",
       "link": "https://twitch.tv/ChrisTitusTech",
-      "viewers": 219
+      "viewers": 221
     }
   ],
-  "viewers_total": 219,
+  "viewers_total": 221,
   "videos": [
+    {
+      "video_id": "8oU8Mg-P45A",
+      "channel": "SecurityWeekly",
+      "title": "Our Greatest Hacks Are Yet to Come - Gadi Evron - PSW #959",
+      "link": "https://www.youtube.com/watch?v=8oU8Mg-P45A",
+      "published_at": "2026-12-31T22:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/8oU8Mg-P45A/hqdefault.jpg"
+    },
     {
       "video_id": "4mM_IAzMEOk",
       "channel": "Cyber_Insecurity",
@@ -325,14 +333,6 @@
       "link": "https://www.youtube.com/watch?v=6hdJZ7ciBPw",
       "published_at": "2026-12-30T02:45:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6hdJZ7ciBPw/hqdefault.jpg"
-    },
-    {
-      "video_id": "TRRzKaCclnE",
-      "channel": "Cyber_Insecurity",
-      "title": "The breaches have nothing to do with AI",
-      "link": "https://www.youtube.com/watch?v=TRRzKaCclnE",
-      "published_at": "2026-12-30T01:01:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/TRRzKaCclnE/hqdefault.jpg"
     }
   ]
 }
