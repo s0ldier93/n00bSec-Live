@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T16:27:20Z",
+  "updated": "2026-12-31T16:37:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 30
+      "viewers": 32
     },
     {
       "platform": "twitch",
@@ -16,8 +16,16 @@
       "viewers": 70
     }
   ],
-  "viewers_total": 100,
+  "viewers_total": 102,
   "videos": [
+    {
+      "video_id": "XIGy7WsUr4w",
+      "channel": "Critical_Thinking",
+      "title": "Exploiting parsers to bypass access controls",
+      "link": "https://www.youtube.com/watch?v=XIGy7WsUr4w",
+      "published_at": "2026-12-31T16:15:39+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/XIGy7WsUr4w/hqdefault.jpg"
+    },
     {
       "video_id": "I5RG30hd8JE",
       "channel": "ElPinguinoDeMario",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=Jw5u1Fybkyw",
       "published_at": "2026-12-29T17:43:11+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Jw5u1Fybkyw/hqdefault.jpg"
-    },
-    {
-      "video_id": "jt1WReYBsEA",
-      "channel": "CyberWarriorStudios",
-      "title": "Rough Year? Look at What You DID Accomplish \ud83d\udcaa #Shorts",
-      "link": "https://www.youtube.com/watch?v=jt1WReYBsEA",
-      "published_at": "2026-12-29T17:40:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/jt1WReYBsEA/hqdefault.jpg"
     }
   ]
 }
