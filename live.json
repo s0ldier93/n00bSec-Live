@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-31T16:47:21Z",
+  "updated": "2026-12-31T16:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 34
     },
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 72
+      "viewers": 66
     }
   ],
-  "viewers_total": 105,
+  "viewers_total": 100,
   "videos": [
     {
       "video_id": "XIGy7WsUr4w",
