@@ -1,16 +1,25 @@
 {
-  "updated": "2026-12-31T00:57:21Z",
+  "updated": "2026-12-31T01:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "We Need Security... Modules | Lab Updates | Cybersecurity,Rants, Content Review and Chill|12-30-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 25
+      "viewers": 34
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "sNewP26mSH8",
+      "channel": "BrakeSec",
+      "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
+      "link": "https://www.youtube.com/watch?v=sNewP26mSH8",
+      "published_at": "2026-12-31T00:56:45+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/sNewP26mSH8/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "aZYbnG3zzrA",
       "channel": "mbcrump",
@@ -323,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=xEqEORpOeyo",
       "published_at": "2026-12-29T14:10:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/xEqEORpOeyo/hqdefault.jpg"
-    },
-    {
-      "video_id": "sbVSHBVqEeA",
-      "channel": "GingerHacker",
-      "title": "Game With The Boyz",
-      "link": "https://www.youtube.com/watch?v=sbVSHBVqEeA",
-      "published_at": "2026-12-29T14:00:37+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/sbVSHBVqEeA/hqdefault.jpg"
     }
   ]
 }
