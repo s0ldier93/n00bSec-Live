@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-31T13:57:20Z",
+  "updated": "2026-12-31T14:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 32
+      "viewers": 46
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 31's Top Cyber News NOW! - Ep 1319",
       "link": "https://www.youtube.com/watch?v=eh1uq2FMqB8",
-      "viewers": 209
+      "viewers": 213
     }
   ],
-  "viewers_total": 241,
+  "viewers_total": 259,
   "videos": [
+    {
+      "video_id": "G1N89OnR4wc",
+      "channel": "GingerHacker",
+      "title": "Cybersecurity Certifications: Resume Boost or Just an HR Checkbox? #shorts",
+      "link": "https://www.youtube.com/watch?v=G1N89OnR4wc",
+      "published_at": "2026-12-31T14:01:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/G1N89OnR4wc/hqdefault.jpg"
+    },
     {
       "video_id": "nPy4hJEA0Ew",
       "channel": "Critical_Thinking",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=sVwrpFuAi7Q",
       "published_at": "2026-12-29T17:00:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/sVwrpFuAi7Q/hqdefault.jpg"
-    },
-    {
-      "video_id": "T_hrasLcD5c",
-      "channel": "OALabsLive",
-      "title": "AI Reverse Engineering Harness Debate",
-      "link": "https://www.youtube.com/watch?v=T_hrasLcD5c",
-      "published_at": "2026-12-29T17:00:01+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/T_hrasLcD5c/hqdefault.jpg"
     }
   ]
 }
