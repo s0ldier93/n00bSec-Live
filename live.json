@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-31T08:07:21Z",
+  "updated": "2026-12-31T11:26:41Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "nPy4hJEA0Ew",
+      "channel": "Critical_Thinking",
+      "title": "Is Prompt Injection the new XSS w/ Monke (Ep. 206)",
+      "link": "https://www.youtube.com/watch?v=nPy4hJEA0Ew",
+      "published_at": "2026-12-31T11:00:26+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/nPy4hJEA0Ew/hqdefault.jpg"
+    },
     {
       "video_id": "ZkvfB7M1tIc",
       "channel": "censoredHacker",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=T_hrasLcD5c",
       "published_at": "2026-12-29T17:00:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/T_hrasLcD5c/hqdefault.jpg"
-    },
-    {
-      "video_id": "6qQPtSuS7w0",
-      "channel": "Critical_Thinking",
-      "title": "Neat trick to make humans and LLM see different texts",
-      "link": "https://www.youtube.com/watch?v=6qQPtSuS7w0",
-      "published_at": "2026-12-29T16:15:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/6qQPtSuS7w0/hqdefault.jpg"
     }
   ]
 }
