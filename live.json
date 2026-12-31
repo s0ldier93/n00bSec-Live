@@ -1,16 +1,24 @@
 {
-  "updated": "2026-12-31T01:47:20Z",
+  "updated": "2026-12-31T01:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "We Need Security... Modules | Lab Updates | Cybersecurity,Rants, Content Review and Chill|12-30-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 42
+      "viewers": 44
     }
   ],
-  "viewers_total": 42,
+  "viewers_total": 44,
   "videos": [
+    {
+      "video_id": "1VokS2raqH4",
+      "channel": "GingerHacker",
+      "title": "The Frontlines Need Detection Engineers | Kyle Barboza | GHI Con 2026",
+      "link": "https://www.youtube.com/watch?v=1VokS2raqH4",
+      "published_at": "2026-12-31T01:28:54+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/1VokS2raqH4/hqdefault.jpg"
+    },
     {
       "video_id": "sNewP26mSH8",
       "channel": "BrakeSec",
@@ -324,14 +332,6 @@
       "link": "https://www.youtube.com/watch?v=l78Zo8VxTm8",
       "published_at": "2026-12-29T14:51:01+00:00",
       "thumbnail": "https://i.ytimg.com/vi/l78Zo8VxTm8/hqdefault.jpg"
-    },
-    {
-      "video_id": "xEqEORpOeyo",
-      "channel": "ElPinguinoDeMario",
-      "title": "As\u00ed Filtran Informaci\u00f3n en un Ciberataque con IA Ahora Mismo",
-      "link": "https://www.youtube.com/watch?v=xEqEORpOeyo",
-      "published_at": "2026-12-29T14:10:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/xEqEORpOeyo/hqdefault.jpg"
     }
   ]
 }
