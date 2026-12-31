@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-31T23:36:29Z",
-  "streams": [],
-  "viewers_total": 0,
+  "updated": "2026-12-31T23:37:20Z",
+  "streams": [
+    {
+      "platform": "twitch",
+      "name": "ProfitzTV",
+      "title": "Scarf & Sword - LIVE Vibe Coding | Claude | Godot",
+      "link": "https://twitch.tv/ProfitzTV",
+      "viewers": 1
+    }
+  ],
+  "viewers_total": 1,
   "videos": [
     {
       "video_id": "AlTIEO_7UsM",
