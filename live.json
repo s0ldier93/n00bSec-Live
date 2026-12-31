@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-31T18:26:40Z",
+  "updated": "2026-12-31T18:56:49Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "xdzo40Jeq3k",
+      "channel": "gerald_auger_simplycyber",
+      "title": "Certs Won't Get You Hired in 2027",
+      "link": "https://www.youtube.com/watch?v=xdzo40Jeq3k",
+      "published_at": "2026-12-31T18:52:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/xdzo40Jeq3k/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "asvCQSIO1xU",
       "channel": "JohnHammond010",
@@ -316,14 +325,6 @@
       "link": "https://www.youtube.com/watch?v=q7iGxASi19g",
       "published_at": "2026-12-29T22:45:23+00:00",
       "thumbnail": "https://i.ytimg.com/vi/q7iGxASi19g/hqdefault.jpg"
-    },
-    {
-      "video_id": "qYKVsZ7O9YA",
-      "channel": "SecurityWeekly",
-      "title": "The attack of the 50 Ft. Agentic AI, Brent Midwood, Ozymandias, and the end of 2026 - SWN #646",
-      "link": "https://www.youtube.com/watch?v=qYKVsZ7O9YA",
-      "published_at": "2026-12-29T22:00:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/qYKVsZ7O9YA/hqdefault.jpg"
     }
   ]
 }
