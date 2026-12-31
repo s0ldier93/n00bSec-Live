@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:57:21Z",
+  "updated": "2026-12-31T08:06:54Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,17 +7,26 @@
       "title": "\ud83d\udd0dOSINT Tools So Powerful They Feel Illegal!\u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 9
-    },
-    {
-      "platform": "youtube",
-      "name": "censoredHacker",
-      "title": "Chatting and AI",
-      "link": "https://www.youtube.com/watch?v=ZkvfB7M1tIc",
-      "viewers": 1
     }
   ],
-  "viewers_total": 10,
+  "viewers_total": 9,
   "videos": [
+    {
+      "video_id": "ZkvfB7M1tIc",
+      "channel": "censoredHacker",
+      "title": "Chatting and AI",
+      "link": "https://www.youtube.com/watch?v=ZkvfB7M1tIc",
+      "published_at": "2026-12-31T07:00:32+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/ZkvfB7M1tIc/hqdefault.jpg"
+    },
+    {
+      "video_id": "Hh6RodQ0fWY",
+      "channel": "hack_smarter",
+      "title": "Live Hacking @ hacksmarter.org - (Last Stream of 2026!)",
+      "link": "https://www.youtube.com/watch?v=Hh6RodQ0fWY",
+      "published_at": "2026-12-31T02:59:57+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/Hh6RodQ0fWY/hqdefault.jpg"
+    },
     {
       "video_id": "XeZU6GXdSGE",
       "channel": "BlaiseBits",
@@ -323,22 +332,6 @@
       "link": "https://www.youtube.com/watch?v=6qQPtSuS7w0",
       "published_at": "2026-12-29T16:15:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/6qQPtSuS7w0/hqdefault.jpg"
-    },
-    {
-      "video_id": "dqvabOMTS7k",
-      "channel": "LuNiZz",
-      "title": "Yaz\u0131l\u0131m Bitecek Derken Kullan\u0131c\u0131 Bitti..",
-      "link": "https://www.youtube.com/watch?v=dqvabOMTS7k",
-      "published_at": "2026-12-29T16:00:15+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dqvabOMTS7k/hqdefault.jpg"
-    },
-    {
-      "video_id": "mydEzIoPT4U",
-      "channel": "BySepa",
-      "title": "Charla de fin de a\u00f1o y resumen! #hacktheplanet #teaminvierno",
-      "link": "https://www.youtube.com/watch?v=mydEzIoPT4U",
-      "published_at": "2026-12-29T15:48:54+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/mydEzIoPT4U/hqdefault.jpg"
     }
   ]
 }
