@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-31T23:16:40Z",
+  "updated": "2026-12-31T23:36:29Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "AlTIEO_7UsM",
+      "channel": "ProfitzTV",
+      "title": "FOREVER! | NA | Normal",
+      "link": "https://www.youtube.com/watch?v=AlTIEO_7UsM",
+      "published_at": "2026-12-31T23:35:25+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AlTIEO_7UsM/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "vA6mMbKZDsU",
       "channel": "HackerMentor",
@@ -317,14 +326,6 @@
       "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
       "published_at": "2026-12-30T12:59:48+00:00",
       "thumbnail": "https://i.ytimg.com/vi/tFhmEs7sadU/hqdefault.jpg"
-    },
-    {
-      "video_id": "R_1PO0GIoqU",
-      "channel": "overgrowncarrot1",
-      "title": "HackSmarter: Slayer",
-      "link": "https://www.youtube.com/watch?v=R_1PO0GIoqU",
-      "published_at": "2026-12-30T12:16:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/R_1PO0GIoqU/hqdefault.jpg"
     }
   ]
 }
