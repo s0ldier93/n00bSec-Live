@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-31T00:36:45Z",
+  "updated": "2026-12-31T00:37:20Z",
   "streams": [
+    {
+      "platform": "twitch",
+      "name": "chiefgyk3d",
+      "title": "We Need Security... Modules | Lab Updates | Cybersecurity,Rants, Content Review and Chill|12-30-26",
+      "link": "https://twitch.tv/chiefgyk3d",
+      "viewers": 2
+    },
     {
       "platform": "youtube",
       "name": "censoredHacker",
@@ -9,7 +16,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 2,
+  "viewers_total": 4,
   "videos": [
     {
       "video_id": "aZYbnG3zzrA",
