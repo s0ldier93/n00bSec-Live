@@ -1,23 +1,31 @@
 {
-  "updated": "2026-12-31T14:47:22Z",
+  "updated": "2026-12-31T14:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "topklean",
       "title": "edge/studio en ia. en // je regarde firewall et nas",
       "link": "https://twitch.tv/topklean",
-      "viewers": 64
+      "viewers": 68
     },
     {
       "platform": "youtube",
       "name": "gerald_auger_simplycyber",
       "title": "\ud83d\udd34 Dec 31's Top Cyber News NOW! - Ep 1319",
       "link": "https://www.youtube.com/watch?v=eh1uq2FMqB8",
-      "viewers": 169
+      "viewers": 164
     }
   ],
-  "viewers_total": 233,
+  "viewers_total": 232,
   "videos": [
+    {
+      "video_id": "I5RG30hd8JE",
+      "channel": "ElPinguinoDeMario",
+      "title": "C\u00f3mo Orquestar Agentes de Inteligencia Artificial para Hacking \u00c9tico",
+      "link": "https://www.youtube.com/watch?v=I5RG30hd8JE",
+      "published_at": "2026-12-31T14:49:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/I5RG30hd8JE/hqdefault.jpg"
+    },
     {
       "video_id": "2qrpAV24K8Q",
       "channel": "CyberWarriorStudios",
@@ -331,14 +339,6 @@
       "link": "https://www.youtube.com/watch?v=jt1WReYBsEA",
       "published_at": "2026-12-29T17:40:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jt1WReYBsEA/hqdefault.jpg"
-    },
-    {
-      "video_id": "dQq_peRA7L4",
-      "channel": "GingerHacker",
-      "title": "Use the walkthrough. Then do it alone | Andrew Crotty",
-      "link": "https://www.youtube.com/watch?v=dQq_peRA7L4",
-      "published_at": "2026-12-29T17:10:04+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dQq_peRA7L4/hqdefault.jpg"
     }
   ]
 }
