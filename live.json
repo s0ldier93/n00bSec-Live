@@ -1,20 +1,6 @@
 {
-  "updated": "2026-12-31T00:17:21Z",
+  "updated": "2026-12-31T00:36:45Z",
   "streams": [
-    {
-      "platform": "twitch",
-      "name": "BrakeSec",
-      "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
-      "link": "https://twitch.tv/BrakeSec",
-      "viewers": 14
-    },
-    {
-      "platform": "youtube",
-      "name": "BrakeSec",
-      "title": "end of the year, what's the forecast? Ivanti and google not having fun, AMA",
-      "link": "https://www.youtube.com/watch?v=jWGlATQNrlw",
-      "viewers": 1
-    },
     {
       "platform": "youtube",
       "name": "censoredHacker",
@@ -23,7 +9,7 @@
       "viewers": 2
     }
   ],
-  "viewers_total": 17,
+  "viewers_total": 2,
   "videos": [
     {
       "video_id": "aZYbnG3zzrA",
