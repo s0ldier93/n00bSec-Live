@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-31T02:47:21Z",
+  "updated": "2026-12-31T02:57:20Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 17
+      "viewers": 20
     },
     {
       "platform": "twitch",
       "name": "chiefgyk3d",
       "title": "We Need Security... Modules | Lab Updates | Cybersecurity,Rants, Content Review and Chill|12-30-26",
       "link": "https://twitch.tv/chiefgyk3d",
-      "viewers": 41
+      "viewers": 551
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=XeZU6GXdSGE",
-      "viewers": 4
+      "viewers": 5
     }
   ],
-  "viewers_total": 62,
+  "viewers_total": 576,
   "videos": [
     {
       "video_id": "XeZU6GXdSGE",
