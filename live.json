@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:47:20Z",
+  "updated": "2026-12-31T07:06:51Z",
   "streams": [
     {
       "platform": "twitch",
@@ -7,9 +7,16 @@
       "title": "\ud83d\udd0dOSINT Tools So Powerful They Feel Illegal!\u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
       "viewers": 9
+    },
+    {
+      "platform": "youtube",
+      "name": "censoredHacker",
+      "title": "Chatting and AI",
+      "link": "https://www.youtube.com/watch?v=ZkvfB7M1tIc",
+      "viewers": 4
     }
   ],
-  "viewers_total": 9,
+  "viewers_total": 13,
   "videos": [
     {
       "video_id": "XeZU6GXdSGE",
