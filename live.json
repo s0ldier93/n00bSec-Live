@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-31T18:06:44Z",
+  "updated": "2026-12-31T18:26:40Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "asvCQSIO1xU",
+      "channel": "JohnHammond010",
+      "title": "Hunting Seed Phrases",
+      "link": "https://www.youtube.com/watch?v=asvCQSIO1xU",
+      "published_at": "2026-12-31T18:00:38+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/asvCQSIO1xU/hqdefault.jpg"
+    },
     {
       "video_id": "9L1M8TW4Hfk",
       "channel": "GingerHacker",
@@ -316,14 +324,6 @@
       "link": "https://www.youtube.com/watch?v=qYKVsZ7O9YA",
       "published_at": "2026-12-29T22:00:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/qYKVsZ7O9YA/hqdefault.jpg"
-    },
-    {
-      "video_id": "c7BUK0yKy94",
-      "channel": "HackerMentor",
-      "title": "Hackearon a Google y se llevaron c\u00f3digo de Gemini #shorts",
-      "link": "https://www.youtube.com/watch?v=c7BUK0yKy94",
-      "published_at": "2026-12-29T21:41:58+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/c7BUK0yKy94/hqdefault.jpg"
     }
   ]
 }
