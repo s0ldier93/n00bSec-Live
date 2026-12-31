@@ -1,43 +1,43 @@
 {
-  "updated": "2026-12-31T04:17:21Z",
+  "updated": "2026-12-31T04:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 34
+      "viewers": 31
     },
     {
       "platform": "twitch",
       "name": "freshforensics",
       "title": "\ud83d\udd0dOSINT Tools So Powerful They Feel Illegal!\u26a0\ufe0f",
       "link": "https://twitch.tv/freshforensics",
-      "viewers": 2
+      "viewers": 4
     },
     {
       "platform": "twitch",
       "name": "hack_smarter",
       "title": "Live Hacking @ hacksmarter.org - (Last Stream of 2026!)",
       "link": "https://twitch.tv/hack_smarter",
-      "viewers": 18
+      "viewers": 22
     },
     {
       "platform": "youtube",
       "name": "BlaiseBits",
       "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
       "link": "https://www.youtube.com/watch?v=XeZU6GXdSGE",
-      "viewers": 6
+      "viewers": 5
     },
     {
       "platform": "youtube",
       "name": "hack_smarter",
       "title": "Live Hacking @ hacksmarter.org - (Last Stream of 2026!)",
       "link": "https://www.youtube.com/watch?v=Hh6RodQ0fWY",
-      "viewers": 68
+      "viewers": 69
     }
   ],
-  "viewers_total": 128,
+  "viewers_total": 131,
   "videos": [
     {
       "video_id": "XeZU6GXdSGE",
