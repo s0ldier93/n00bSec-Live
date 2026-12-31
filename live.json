@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-31T22:36:28Z",
+  "updated": "2026-12-31T23:16:40Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "vA6mMbKZDsU",
+      "channel": "HackerMentor",
+      "title": "4000 intentos en un minuto y ninguno era humano",
+      "link": "https://www.youtube.com/watch?v=vA6mMbKZDsU",
+      "published_at": "2026-12-31T23:00:35+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/vA6mMbKZDsU/hqdefault.jpg"
+    },
+    {
+      "video_id": "6RQE6A4cWqQ",
+      "channel": "SecurityWeekly",
+      "title": "AI Can't Replace What Makes Us Hackers",
+      "link": "https://www.youtube.com/watch?v=6RQE6A4cWqQ",
+      "published_at": "2026-12-31T23:00:33+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/6RQE6A4cWqQ/hqdefault.jpg"
+    },
     {
       "video_id": "RCzq0gJ7F5I",
       "channel": "mbcrump",
@@ -309,22 +325,6 @@
       "link": "https://www.youtube.com/watch?v=R_1PO0GIoqU",
       "published_at": "2026-12-30T12:16:27+00:00",
       "thumbnail": "https://i.ytimg.com/vi/R_1PO0GIoqU/hqdefault.jpg"
-    },
-    {
-      "video_id": "KTAyQYKT-Do",
-      "channel": "SecurityWeekly",
-      "title": "Security Money: The Index Hits a New Record as We Wrap-up 2026 - BSW #480",
-      "link": "https://www.youtube.com/watch?v=KTAyQYKT-Do",
-      "published_at": "2026-12-30T10:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KTAyQYKT-Do/hqdefault.jpg"
-    },
-    {
-      "video_id": "k1e12LwaAEM",
-      "channel": "hack_smarter",
-      "title": "City Council // Active Directory Hacking",
-      "link": "https://www.youtube.com/watch?v=k1e12LwaAEM",
-      "published_at": "2026-12-30T06:53:02+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/k1e12LwaAEM/hqdefault.jpg"
     }
   ]
 }
