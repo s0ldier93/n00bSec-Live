@@ -1,8 +1,16 @@
 {
-  "updated": "2027-01-01T01:57:21Z",
+  "updated": "2027-01-01T06:36:21Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "0poPyeSp5Z0",
+      "channel": "RedSiegeInfoSec",
+      "title": "Welcome to 2027! The time is now.",
+      "link": "https://www.youtube.com/watch?v=0poPyeSp5Z0",
+      "published_at": "2027-01-01T05:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/0poPyeSp5Z0/hqdefault.jpg"
+    },
     {
       "video_id": "AlTIEO_7UsM",
       "channel": "ProfitzTV",
@@ -318,14 +326,6 @@
       "link": "https://www.youtube.com/watch?v=wuqVBwGg1Qk",
       "published_at": "2026-12-30T14:00:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/wuqVBwGg1Qk/hqdefault.jpg"
-    },
-    {
-      "video_id": "tFhmEs7sadU",
-      "channel": "censoredHacker",
-      "title": "Good Morning, Hack!",
-      "link": "https://www.youtube.com/watch?v=tFhmEs7sadU",
-      "published_at": "2026-12-30T12:59:48+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/tFhmEs7sadU/hqdefault.jpg"
     }
   ]
 }
