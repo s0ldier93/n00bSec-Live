@@ -1,16 +1,24 @@
 {
-  "updated": "2027-01-01T21:57:21Z",
+  "updated": "2027-01-01T22:07:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 32
+      "viewers": 37
     }
   ],
-  "viewers_total": 32,
+  "viewers_total": 37,
   "videos": [
+    {
+      "video_id": "KyNX8NDofeY",
+      "channel": "SecurityWeekly",
+      "title": "The Will Come Soft Rains, Identity, Agentic AI, Brent Midwood, and More  - SWN #647",
+      "link": "https://www.youtube.com/watch?v=KyNX8NDofeY",
+      "published_at": "2027-01-01T22:00:17+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/KyNX8NDofeY/hqdefault.jpg"
+    },
     {
       "video_id": "yRyXupczDM0",
       "channel": "mbcrump",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=aZYbnG3zzrA",
       "published_at": "2026-12-31T00:04:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/aZYbnG3zzrA/hqdefault.jpg"
-    },
-    {
-      "video_id": "KxrIXGhEsFU",
-      "channel": "HackerMentor",
-      "title": "Linux casi fue hackeado desde adentro (el caso XZ) #shorts",
-      "link": "https://www.youtube.com/watch?v=KxrIXGhEsFU",
-      "published_at": "2026-12-30T23:00:35+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KxrIXGhEsFU/hqdefault.jpg"
     }
   ]
 }
