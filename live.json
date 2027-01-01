@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T09:47:21Z",
+  "updated": "2027-01-01T09:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "HNY zelda",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 5
+      "viewers": 8
     },
     {
       "platform": "twitch",
@@ -16,7 +16,7 @@
       "viewers": 6
     }
   ],
-  "viewers_total": 11,
+  "viewers_total": 14,
   "videos": [
     {
       "video_id": "0poPyeSp5Z0",
