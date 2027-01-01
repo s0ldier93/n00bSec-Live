@@ -1,16 +1,24 @@
 {
-  "updated": "2027-01-01T17:57:21Z",
+  "updated": "2027-01-01T18:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 32
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 32,
   "videos": [
+    {
+      "video_id": "_zG-y3IbFMg",
+      "channel": "GingerHacker",
+      "title": "Cyber Incident Response: Track Data Exfiltration with Honeypots #shorts",
+      "link": "https://www.youtube.com/watch?v=_zG-y3IbFMg",
+      "published_at": "2027-01-01T17:57:41+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/_zG-y3IbFMg/hqdefault.jpg"
+    },
     {
       "video_id": "-wOQ4Qw2lVg",
       "channel": "GingerHacker",
@@ -326,14 +334,6 @@
       "link": "https://www.youtube.com/watch?v=dVRq_GLSER0",
       "published_at": "2026-12-30T18:01:43+00:00",
       "thumbnail": "https://i.ytimg.com/vi/dVRq_GLSER0/hqdefault.jpg"
-    },
-    {
-      "video_id": "VHXhajqEItU",
-      "channel": "GingerHacker",
-      "title": "Changing careers into cyber is lonely | Derek Welski",
-      "link": "https://www.youtube.com/watch?v=VHXhajqEItU",
-      "published_at": "2026-12-30T17:10:05+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/VHXhajqEItU/hqdefault.jpg"
     }
   ]
 }
