@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T20:27:21Z",
+  "updated": "2027-01-01T20:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 27
+      "viewers": 31
     }
   ],
-  "viewers_total": 27,
+  "viewers_total": 31,
   "videos": [
     {
       "video_id": "yRyXupczDM0",
