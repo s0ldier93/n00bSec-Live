@@ -1,16 +1,24 @@
 {
-  "updated": "2027-01-01T19:17:22Z",
+  "updated": "2027-01-01T19:27:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 35
+      "viewers": 25
     }
   ],
-  "viewers_total": 35,
+  "viewers_total": 25,
   "videos": [
+    {
+      "video_id": "WmHhgXcYAPk",
+      "channel": "CyberWarriorStudios",
+      "title": "Don't Set Resolutions in 2027. Use the Hacker Mindset #Shorts",
+      "link": "https://www.youtube.com/watch?v=WmHhgXcYAPk",
+      "published_at": "2027-01-01T19:22:19+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/WmHhgXcYAPk/hqdefault.jpg"
+    },
     {
       "video_id": "oP1BcN46-48",
       "channel": "gerald_auger_simplycyber",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=Kc4OmPrd_zc",
       "published_at": "2026-12-30T21:00:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Kc4OmPrd_zc/hqdefault.jpg"
-    },
-    {
-      "video_id": "Ah8hIdPwmag",
-      "channel": "Cyber_Insecurity",
-      "title": "Anthropic's red team became a paid propaganda arm",
-      "link": "https://www.youtube.com/watch?v=Ah8hIdPwmag",
-      "published_at": "2026-12-30T20:03:38+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Ah8hIdPwmag/hqdefault.jpg"
     }
   ]
 }
