@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T13:17:21Z",
+  "updated": "2027-01-01T14:07:21Z",
   "streams": [
     {
       "platform": "twitch",
@@ -11,6 +11,14 @@
   ],
   "viewers_total": 5,
   "videos": [
+    {
+      "video_id": "h3TEwwuN3BY",
+      "channel": "GingerHacker",
+      "title": "My Certification Roadmap: SecurityX to CISSP #shorts",
+      "link": "https://www.youtube.com/watch?v=h3TEwwuN3BY",
+      "published_at": "2027-01-01T14:03:34+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/h3TEwwuN3BY/hqdefault.jpg"
+    },
     {
       "video_id": "uXQt7xLNhKo",
       "channel": "team_whoami",
@@ -326,14 +334,6 @@
       "link": "https://www.youtube.com/watch?v=mFFa6M65Y3Y",
       "published_at": "2026-12-30T15:22:07+00:00",
       "thumbnail": "https://i.ytimg.com/vi/mFFa6M65Y3Y/hqdefault.jpg"
-    },
-    {
-      "video_id": "KkhfaDmUpA8",
-      "channel": "SecurityWeekly",
-      "title": "Are Pure-Play Security Companies Dying?",
-      "link": "https://www.youtube.com/watch?v=KkhfaDmUpA8",
-      "published_at": "2026-12-30T15:00:16+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/KkhfaDmUpA8/hqdefault.jpg"
     }
   ]
 }
