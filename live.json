@@ -1,16 +1,24 @@
 {
-  "updated": "2027-01-01T19:57:21Z",
+  "updated": "2027-01-01T20:07:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 29
+      "viewers": 34
     }
   ],
-  "viewers_total": 29,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "7QAXt_dqe98",
+      "channel": "Cyber_Insecurity",
+      "title": "NVIDIA's model got caught protecting US companies in its own chain of thought",
+      "link": "https://www.youtube.com/watch?v=7QAXt_dqe98",
+      "published_at": "2027-01-01T20:00:50+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/7QAXt_dqe98/hqdefault.jpg"
+    },
     {
       "video_id": "WmHhgXcYAPk",
       "channel": "CyberWarriorStudios",
@@ -327,14 +335,6 @@
       "link": "https://www.youtube.com/watch?v=jWGlATQNrlw",
       "published_at": "2026-12-30T22:43:18+00:00",
       "thumbnail": "https://i.ytimg.com/vi/jWGlATQNrlw/hqdefault.jpg"
-    },
-    {
-      "video_id": "Kc4OmPrd_zc",
-      "channel": "TheGoodHackerTV",
-      "title": "C\u00f3mo hackearon un casino en Las Vegas por una pecera",
-      "link": "https://www.youtube.com/watch?v=Kc4OmPrd_zc",
-      "published_at": "2026-12-30T21:00:07+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Kc4OmPrd_zc/hqdefault.jpg"
     }
   ]
 }
