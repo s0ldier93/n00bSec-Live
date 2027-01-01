@@ -1,22 +1,22 @@
 {
-  "updated": "2027-01-01T09:57:21Z",
+  "updated": "2027-01-01T10:07:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "goproslowyo",
       "title": "HNY zelda",
       "link": "https://twitch.tv/goproslowyo",
-      "viewers": 8
+      "viewers": 6
     },
     {
       "platform": "twitch",
       "name": "irasakai",
       "title": "The Angry Alchemist Plays: Elite Dangerous w/@datadominatrix",
       "link": "https://twitch.tv/irasakai",
-      "viewers": 6
+      "viewers": 5
     }
   ],
-  "viewers_total": 14,
+  "viewers_total": 11,
   "videos": [
     {
       "video_id": "0poPyeSp5Z0",
