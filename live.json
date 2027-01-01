@@ -1,8 +1,17 @@
 {
-  "updated": "2027-01-01T23:16:25Z",
+  "updated": "2027-01-01T23:46:23Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "tUW2AQVhv0Q",
+      "channel": "TheShyHat",
+      "title": "WEB HACKING LIVE! OWASP Security Shepherd & Electronics Basics",
+      "link": "https://www.youtube.com/watch?v=tUW2AQVhv0Q",
+      "published_at": "2027-01-01T23:32:59+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/tUW2AQVhv0Q/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "XparSZzKQIg",
       "channel": "mbcrump",
@@ -318,14 +327,6 @@
       "link": "https://www.youtube.com/watch?v=Hh6RodQ0fWY",
       "published_at": "2026-12-31T02:59:57+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Hh6RodQ0fWY/hqdefault.jpg"
-    },
-    {
-      "video_id": "XeZU6GXdSGE",
-      "channel": "BlaiseBits",
-      "title": "Hack the planet! Hacking Westbridge University by Hack Smarter",
-      "link": "https://www.youtube.com/watch?v=XeZU6GXdSGE",
-      "published_at": "2026-12-31T02:12:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/XeZU6GXdSGE/hqdefault.jpg"
     }
   ]
 }
