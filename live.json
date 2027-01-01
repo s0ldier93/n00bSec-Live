@@ -1,16 +1,25 @@
 {
-  "updated": "2027-01-01T18:47:21Z",
+  "updated": "2027-01-01T18:57:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 28
+      "viewers": 25
     }
   ],
-  "viewers_total": 28,
+  "viewers_total": 25,
   "videos": [
+    {
+      "video_id": "AfznUDZxQxs",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Jan 6's Top Cyber News NOW! - Ep 1322",
+      "link": "https://www.youtube.com/watch?v=AfznUDZxQxs",
+      "published_at": "2027-01-01T18:50:15+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/AfznUDZxQxs/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "_zG-y3IbFMg",
       "channel": "GingerHacker",
@@ -326,14 +335,6 @@
       "published_at": "2026-12-30T18:58:19+00:00",
       "thumbnail": "https://i.ytimg.com/vi/rAUgGvhKGNI/hqdefault.jpg",
       "upcoming": true
-    },
-    {
-      "video_id": "dVRq_GLSER0",
-      "channel": "GingerHacker",
-      "title": "Overcome Imposter Syndrome: Find Your Niche and Thrive #shorts",
-      "link": "https://www.youtube.com/watch?v=dVRq_GLSER0",
-      "published_at": "2026-12-30T18:01:43+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/dVRq_GLSER0/hqdefault.jpg"
     }
   ]
 }
