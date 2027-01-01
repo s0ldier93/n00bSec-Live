@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T17:27:21Z",
+  "updated": "2027-01-01T17:37:21Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 33
+      "viewers": 37
     }
   ],
-  "viewers_total": 33,
+  "viewers_total": 37,
   "videos": [
     {
       "video_id": "-wOQ4Qw2lVg",
