@@ -1,16 +1,25 @@
 {
-  "updated": "2027-01-01T18:57:21Z",
+  "updated": "2027-01-01T19:07:22Z",
   "streams": [
     {
       "platform": "twitch",
       "name": "panekopanko",
       "title": "a chaotic creature appears | airtouch htb",
       "link": "https://twitch.tv/panekopanko",
-      "viewers": 25
+      "viewers": 34
     }
   ],
-  "viewers_total": 25,
+  "viewers_total": 34,
   "videos": [
+    {
+      "video_id": "oP1BcN46-48",
+      "channel": "gerald_auger_simplycyber",
+      "title": "\ud83d\udd34 Jan 8's Top Cyber News NOW! - Ep 1324",
+      "link": "https://www.youtube.com/watch?v=oP1BcN46-48",
+      "published_at": "2027-01-01T18:57:48+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/oP1BcN46-48/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "AfznUDZxQxs",
       "channel": "gerald_auger_simplycyber",
@@ -326,15 +335,6 @@
       "link": "https://www.youtube.com/watch?v=Ah8hIdPwmag",
       "published_at": "2026-12-30T20:03:38+00:00",
       "thumbnail": "https://i.ytimg.com/vi/Ah8hIdPwmag/hqdefault.jpg"
-    },
-    {
-      "video_id": "rAUgGvhKGNI",
-      "channel": "CyberWarriorStudios",
-      "title": "Full-Time or Consulting in Cybersecurity? Pros and Cons: Amber Wheeler | Security Happy Hour",
-      "link": "https://www.youtube.com/watch?v=rAUgGvhKGNI",
-      "published_at": "2026-12-30T18:58:19+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/rAUgGvhKGNI/hqdefault.jpg",
-      "upcoming": true
     }
   ]
 }
