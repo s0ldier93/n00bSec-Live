@@ -1,8 +1,16 @@
 {
-  "updated": "2027-01-02T09:17:21Z",
+  "updated": "2027-01-02T13:06:31Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "iJEn8tLalj8",
+      "channel": "GingerHacker",
+      "title": "I Asked a CISO How to Become One",
+      "link": "https://www.youtube.com/watch?v=iJEn8tLalj8",
+      "published_at": "2027-01-02T13:00:24+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/iJEn8tLalj8/hqdefault.jpg"
+    },
     {
       "video_id": "kxIoeCi0QkA",
       "channel": "mbcrump",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=G1N89OnR4wc",
       "published_at": "2026-12-31T14:01:35+00:00",
       "thumbnail": "https://i.ytimg.com/vi/G1N89OnR4wc/hqdefault.jpg"
-    },
-    {
-      "video_id": "nPy4hJEA0Ew",
-      "channel": "Critical_Thinking",
-      "title": "Is Prompt Injection the new XSS w/ Monke (Ep. 206)",
-      "link": "https://www.youtube.com/watch?v=nPy4hJEA0Ew",
-      "published_at": "2026-12-31T11:00:26+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/nPy4hJEA0Ew/hqdefault.jpg"
     }
   ]
 }
