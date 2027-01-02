@@ -1,8 +1,16 @@
 {
-  "updated": "2027-01-02T14:16:37Z",
+  "updated": "2027-01-02T15:16:38Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "yGHCo4lOFbg",
+      "channel": "GingerHacker",
+      "title": "So You Want to Be a SOC Analyst? 12 Questions",
+      "link": "https://www.youtube.com/watch?v=yGHCo4lOFbg",
+      "published_at": "2027-01-02T15:00:11+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/yGHCo4lOFbg/hqdefault.jpg"
+    },
     {
       "video_id": "GlDV3NFfJMI",
       "channel": "GingerHacker",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=XIGy7WsUr4w",
       "published_at": "2026-12-31T16:15:39+00:00",
       "thumbnail": "https://i.ytimg.com/vi/XIGy7WsUr4w/hqdefault.jpg"
-    },
-    {
-      "video_id": "I5RG30hd8JE",
-      "channel": "ElPinguinoDeMario",
-      "title": "C\u00f3mo Orquestar Agentes de Inteligencia Artificial para Hacking \u00c9tico",
-      "link": "https://www.youtube.com/watch?v=I5RG30hd8JE",
-      "published_at": "2026-12-31T14:49:53+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/I5RG30hd8JE/hqdefault.jpg"
     }
   ]
 }
