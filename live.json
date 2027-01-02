@@ -1,8 +1,17 @@
 {
-  "updated": "2027-01-01T23:46:23Z",
+  "updated": "2027-01-02T00:16:26Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "FuW4ak80gQA",
+      "channel": "TheShyHat",
+      "title": "FINDING EVERY CYBERSECURITY LEARNING PLATFORM LIVE! + Web Hacking",
+      "link": "https://www.youtube.com/watch?v=FuW4ak80gQA",
+      "published_at": "2027-01-02T00:07:53+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/FuW4ak80gQA/hqdefault.jpg",
+      "upcoming": true
+    },
     {
       "video_id": "tUW2AQVhv0Q",
       "channel": "TheShyHat",
@@ -319,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=ZkvfB7M1tIc",
       "published_at": "2026-12-31T07:00:32+00:00",
       "thumbnail": "https://i.ytimg.com/vi/ZkvfB7M1tIc/hqdefault.jpg"
-    },
-    {
-      "video_id": "Hh6RodQ0fWY",
-      "channel": "hack_smarter",
-      "title": "Live Hacking @ hacksmarter.org - (Last Stream of 2026!)",
-      "link": "https://www.youtube.com/watch?v=Hh6RodQ0fWY",
-      "published_at": "2026-12-31T02:59:57+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/Hh6RodQ0fWY/hqdefault.jpg"
     }
   ]
 }
