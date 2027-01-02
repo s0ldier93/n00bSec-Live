@@ -1,8 +1,16 @@
 {
-  "updated": "2027-01-02T13:16:40Z",
+  "updated": "2027-01-02T14:16:37Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "GlDV3NFfJMI",
+      "channel": "GingerHacker",
+      "title": "Electrician to Cybersecurity: From Building Networks to Defending Them #shorts",
+      "link": "https://www.youtube.com/watch?v=GlDV3NFfJMI",
+      "published_at": "2027-01-02T13:56:31+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GlDV3NFfJMI/hqdefault.jpg"
+    },
     {
       "video_id": "iJEn8tLalj8",
       "channel": "GingerHacker",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=I5RG30hd8JE",
       "published_at": "2026-12-31T14:49:53+00:00",
       "thumbnail": "https://i.ytimg.com/vi/I5RG30hd8JE/hqdefault.jpg"
-    },
-    {
-      "video_id": "2qrpAV24K8Q",
-      "channel": "CyberWarriorStudios",
-      "title": "New Year's Eve 2026: Watch This Before 2027 #Shorts",
-      "link": "https://www.youtube.com/watch?v=2qrpAV24K8Q",
-      "published_at": "2026-12-31T14:28:13+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/2qrpAV24K8Q/hqdefault.jpg"
     }
   ]
 }
