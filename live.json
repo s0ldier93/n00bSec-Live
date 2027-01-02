@@ -1,15 +1,7 @@
 {
-  "updated": "2027-01-02T06:37:22Z",
-  "streams": [
-    {
-      "platform": "twitch",
-      "name": "BlaiseBits",
-      "title": "Hacker plays Cyberpunk 2077 for the first time",
-      "link": "https://twitch.tv/BlaiseBits",
-      "viewers": 14
-    }
-  ],
-  "viewers_total": 14,
+  "updated": "2027-01-02T06:57:21Z",
+  "streams": [],
+  "viewers_total": 0,
   "videos": [
     {
       "video_id": "kxIoeCi0QkA",
