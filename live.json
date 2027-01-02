@@ -1,8 +1,16 @@
 {
-  "updated": "2027-01-02T00:16:26Z",
+  "updated": "2027-01-02T02:16:24Z",
   "streams": [],
   "viewers_total": 0,
   "videos": [
+    {
+      "video_id": "kxIoeCi0QkA",
+      "channel": "mbcrump",
+      "title": "Q-HEN Portal: Switch USB Hub from DualSense to USB-C",
+      "link": "https://www.youtube.com/watch?v=kxIoeCi0QkA",
+      "published_at": "2027-01-02T02:00:13+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kxIoeCi0QkA/hqdefault.jpg"
+    },
     {
       "video_id": "FuW4ak80gQA",
       "channel": "TheShyHat",
@@ -320,14 +328,6 @@
       "link": "https://www.youtube.com/watch?v=nPy4hJEA0Ew",
       "published_at": "2026-12-31T11:00:26+00:00",
       "thumbnail": "https://i.ytimg.com/vi/nPy4hJEA0Ew/hqdefault.jpg"
-    },
-    {
-      "video_id": "ZkvfB7M1tIc",
-      "channel": "censoredHacker",
-      "title": "Chatting and AI",
-      "link": "https://www.youtube.com/watch?v=ZkvfB7M1tIc",
-      "published_at": "2026-12-31T07:00:32+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/ZkvfB7M1tIc/hqdefault.jpg"
     }
   ]
 }
